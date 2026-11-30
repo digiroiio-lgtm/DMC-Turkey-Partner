@@ -169,7 +169,7 @@ def render(p, identity, header, footer):
 
 FORM = dict(
     h2="Anfrage senden",
-    lede="Nennen Sie uns Zielort, Gruppengröße und Reisedaten. Wir melden uns innerhalb von 24 Stunden.",
+    lede="Nennen Sie uns Zielort, Gruppengröße und Reisedaten. Wir melden uns innerhalb eines Werktags.",
     name_l="Ihr Name", company_l="Unternehmen", email_l="Geschäftliche E-Mail", dest_l="Zielort",
     dest_ph="Zielort auswählen", group_l="Ungefähre Gruppengröße", group_ph="Größe auswählen",
     type_l="Projektart", type_ph="Projektart auswählen", dates_l="Reise- / Veranstaltungsdaten", start="Startdatum",
@@ -177,7 +177,7 @@ FORM = dict(
     brief_ph="3-tägiges Incentive-Programm für rund 120 Gäste in Antalya ...",
     privacy='Wir verwenden Ihre Kontaktdaten, um Ihre Anfrage zu beantworten, wie in unserer <a href="/privacy-policy/">Datenschutzerklärung</a> (Englisch) beschrieben. Ein Angebot ist keine Buchung. Bitte senden Sie keine Pass-, Zahlungskarten- oder sensiblen personenbezogenen Daten.',
     submit="Anfrage senden", ok_h="Vielen Dank – wir haben Ihre Anfrage erhalten.",
-    ok_p="Wir melden uns innerhalb von 24 Stunden und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
+    ok_p="Wir melden uns innerhalb eines Werktags und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
     s0="Unter 20", s_nc="Noch nicht bestätigt", cappadocia="Kappadokien", multi="Mehrere Zielorte", nd="Noch nicht entschieden",
     t_conf="Meeting / Konferenz", t_inc="Incentive-Reise", t_corp="Firmenevent", t_grp="Gruppenreise",
     t_wl="White-Label-DMC-Unterstützung", t_oth="Sonstiges",
@@ -190,7 +190,7 @@ FORM = dict(
         "modalClose": "Schließen",
         "modalTitle": "Vielen Dank!",
         "modalSub": "Wir haben Ihre Anfrage erhalten.",
-        "modalDesc": "Wir melden uns innerhalb von 24 Stunden und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
+        "modalDesc": "Wir melden uns innerhalb eines Werktags und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
         "modalFasterTitle": "Schneller eine Antwort?",
         "modalFasterText": "Bei dringenden Anfragen oder für ein schnelleres Gespräch erreichen Sie unser Team auch direkt über WhatsApp.",
         "modalWhatsapp": "Weiter auf WhatsApp",
@@ -198,7 +198,7 @@ FORM = dict(
         "modalNote": "Ihre Anfrage wurde bereits gesendet. Sie müssen sie nicht erneut senden.",
         "whatsappMessage": "Hallo DMC Turkey Partner, ich habe soeben über Ihre Website eine Event-Anfrage gesendet. Ich möchte meine Anforderungen gerne mit Ihrem Team besprechen.",
     },
-    expect="<li>Antwort innerhalb von 24 Stunden</li><li>Detailliertes Angebot in 3–5 Werktagen</li><li>Feste Ansprechperson nach Bestätigung</li>",
+    expect="<li>Antwort innerhalb eines Werktags</li><li>Detailliertes Angebot in 3–5 Werktagen</li><li>Feste Ansprechperson nach Bestätigung</li>",
 )
 
 AGENCY = ("DMC Turkey Partner wird betrieben von ANTALYA GOLF MCD TRAVEL (PMR Turizm İnşaat Ticaret Ltd. Şti.), "
@@ -429,7 +429,7 @@ PAGES.append(dict(
          "Mit demselben Bestuhlungsplan, demselben Technik-Footprint und demselben Ablauf. Eine maximale Raumkapazität "
          "sagt noch nichts über die Kapazität für Ihr Event mit Bühne, Gängen und Catering aus."),
         ("Wie schnell erhalten wir ein Angebot?",
-         "Wir melden uns innerhalb von 24 Stunden und senden ein detailliertes Angebot innerhalb von 3–5 Werktagen."),
+         "Wir melden uns innerhalb eines Werktags und senden ein detailliertes Angebot innerhalb von 3–5 Werktagen."),
     ],
 ))
 

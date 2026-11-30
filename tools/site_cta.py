@@ -34,7 +34,7 @@ PROMISE = "We reply within 1 business day."
 CLOSE_BEGIN, CLOSE_END = "<!-- site-cta-close:begin -->", "<!-- site-cta-close:end -->"
 HERO_BEGIN, HERO_END = "<!-- site-cta-hero:begin -->", "<!-- site-cta-hero:end -->"
 
-EXCLUDE = re.compile(r"^(cs|de|cop31-[^/]+|cookie-policy|privacy-policy|terms|request-proposal|group-hotel-offers-turkey|agency-fam-trip-2027|antalya-fam-trip-2027|antalya-transfer-prices)(/|$)")
+EXCLUDE = re.compile(r"^(cs|de|pl|cop31-[^/]+|cookie-policy|privacy-policy|terms|request-proposal|group-hotel-offers-turkey|agency-fam-trip-2027|antalya-fam-trip-2027|antalya-transfer-prices)(/|$)")
 HERO_PAGES = re.compile(
     r"^(mice-turkey|incentive-travel-turkey|corporate-events-turkey|group-travel-turkey|about|"
     r"event-costs(/[^/]+)?|destinations(/[^/]+)?|events(/[^/]+)?|insights/[^/]+)$"
@@ -90,12 +90,25 @@ def hero(text):
     return text[:m.end()] + block + text[m.end():]
 
 
+def built_insights():
+    """Insight articles rebuilt in full by tools/insights_build.py (they carry their own CTA)."""
+    import json
+    out = set()
+    for spec in glob.glob(os.path.join(ROOT, "content", "insights", "*.json")):
+        with open(spec, encoding="utf-8") as handle:
+            data = json.load(handle)
+        if data.get("lang") == "en" and data.get("slug"):
+            out.add("insights/" + data["slug"])
+    return out
+
+
 def main():
     changed = 0
+    generated = built_insights()
     for path in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True)):
         rel = os.path.relpath(os.path.dirname(path), ROOT)
         rel = "" if rel == "." else rel
-        if "node_modules" in path or EXCLUDE.match(rel):
+        if "node_modules" in path or EXCLUDE.match(rel) or rel in generated:
             continue
         with open(path, encoding="utf-8") as handle:
             original = handle.read()

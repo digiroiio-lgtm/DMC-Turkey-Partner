@@ -30,7 +30,7 @@ HUB_FAQ = [
      "A familiarisation (fam) trip lets agency and corporate buyers see hotels, venues and suppliers in person before "
      "they recommend a destination to clients. A local DMC builds the itinerary and runs the logistics on the ground."),
     ("Can you organise a fam trip for our own agency or client group?",
-     "Yes. Send us the destination, the number of guests and the dates you have in mind. We reply within 24 hours and "
+     "Yes. Send us the destination, the number of guests and the dates you have in mind. We reply within 1 business day and "
      "send an itemised proposal within 3–5 business days. Scope, inclusions and costs are agreed in writing before "
      "anything is booked."),
     ("Which destinations can a fam trip cover?",

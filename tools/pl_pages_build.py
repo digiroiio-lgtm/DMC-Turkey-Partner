@@ -120,7 +120,7 @@ def section(h2, *inner):
 FORM = dict(
     anchor="zapytanie", honeypot="Strona firmy (proszę nie wypełniać)",
     h2="Wyślij zapytanie",
-    lede="Prosimy podać destynację, wielkość grupy i termin. Odpowiadamy w ciągu 24 godzin.",
+    lede="Prosimy podać destynację, wielkość grupy i termin. Odpowiadamy w ciągu 1 dnia roboczego.",
     name_l="Imię i nazwisko", company_l="Firma", email_l="Służbowy e-mail", dest_l="Destynacja",
     dest_ph="Wybierz destynację", group_l="Przybliżona wielkość grupy", group_ph="Wybierz wielkość",
     type_l="Rodzaj projektu", type_ph="Wybierz rodzaj projektu", dates_l="Termin wyjazdu / eventu", start="Data rozpoczęcia",
@@ -128,7 +128,7 @@ FORM = dict(
     brief_ph="3-dniowy wyjazd motywacyjny dla ok. 120 osób w Antalyi ...",
     privacy='Dane kontaktowe wykorzystamy do odpowiedzi na zapytanie, zgodnie z <a href="/privacy-policy/">polityką prywatności</a> (w języku angielskim). Oferta nie jest rezerwacją. Prosimy nie przesyłać kopii paszportów, danych kart płatniczych ani danych wrażliwych.',
     submit="Wyślij zapytanie", ok_h="Dziękujemy – otrzymaliśmy Państwa zapytanie.",
-    ok_p="Odpowiemy w ciągu 24 godzin, a szczegółową ofertę prześlemy w ciągu 3–5 dni roboczych.",
+    ok_p="Odpowiemy w ciągu 1 dnia roboczego, a szczegółową ofertę prześlemy w ciągu 3–5 dni roboczych.",
     s0="Poniżej 20", s_nc="Jeszcze nie wiadomo", cappadocia="Kapadocja", multi="Kilka destynacji", nd="Jeszcze nie wybrano",
     t_conf="Spotkanie / konferencja", t_inc="Wyjazd motywacyjny", t_corp="Event firmowy", t_grp="Wyjazd grupowy",
     t_wl="Wsparcie white-label DMC", t_oth="Inne",
@@ -142,7 +142,7 @@ FORM = dict(
         "modalClose": "Zamknij",
         "modalTitle": "Dziękujemy!",
         "modalSub": "Otrzymaliśmy Państwa zapytanie.",
-        "modalDesc": "Odpowiemy w ciągu 24 godzin, a szczegółową ofertę prześlemy w ciągu 3–5 dni roboczych.",
+        "modalDesc": "Odpowiemy w ciągu 1 dnia roboczego, a szczegółową ofertę prześlemy w ciągu 3–5 dni roboczych.",
         "modalFasterTitle": "Potrzebują Państwo szybszej odpowiedzi?",
         "modalFasterText": "W pilnych sprawach można skontaktować się z naszym zespołem bezpośrednio przez WhatsApp.",
         "modalWhatsapp": "Przejdź do WhatsApp",
@@ -152,7 +152,7 @@ FORM = dict(
         "fieldRequired": "Prosimy wypełnić to pole.",
         "emailInvalid": "Prosimy podać poprawny adres e-mail.",
     },
-    expect="<li>Odpowiedź w ciągu 24 godzin</li><li>Szczegółowa oferta w 3–5 dni roboczych</li><li>Stała osoba kontaktowa po potwierdzeniu</li>",
+    expect="<li>Odpowiedź w ciągu 1 dnia roboczego</li><li>Szczegółowa oferta w 3–5 dni roboczych</li><li>Stała osoba kontaktowa po potwierdzeniu</li>",
 )
 
 AGENCY = ("Operatorem DMC Turkey Partner jest ANTALYA GOLF MCD TRAVEL (PMR Turizm İnşaat Ticaret Ltd. Şti.), "
@@ -255,7 +255,7 @@ PAGES.append(dict(
         section("Jak przebiega współpraca",
                 mp.steps([
                     ("Zapytanie", "Destynacja, termin, wielkość grupy i rodzaj projektu."),
-                    ("Odpowiedź w 24 godziny", "Sprawdzamy, co jest możliwe, i zadajemy właściwe pytania."),
+                    ("Odpowiedź w ciągu 1 dnia roboczego", "Sprawdzamy, co jest możliwe, i zadajemy właściwe pytania."),
                     ("Szczegółowa oferta", "W ciągu 3–5 dni roboczych."),
                     ("Opiekun i realizacja", "Po potwierdzeniu projektem zajmuje się stała osoba kontaktowa na miejscu."),
                 ])),
@@ -269,7 +269,7 @@ PAGES.append(dict(
         ("W jakich miejscach Turcji działacie?",
          "W Antalyi, Beleku, Stambule, Kapadocji i Bodrum. W Turcji działamy od 2006 roku."),
         ("Jak szybko dostaniemy ofertę?",
-         "Odpowiadamy w ciągu 24 godzin, a szczegółową ofertę przesyłamy w ciągu 3–5 dni roboczych."),
+         "Odpowiadamy w ciągu 1 dnia roboczego, a szczegółową ofertę przesyłamy w ciągu 3–5 dni roboczych."),
         ("Czy możecie pracować dla naszej agencji jako partner white-label?",
          "Tak. Agencja zachowuje relację z klientem, a my odpowiadamy za realizację w Turcji."),
     ],
@@ -475,7 +475,7 @@ PAGES.append(dict(
          "Stambuł dla konferencji w mieście, Antalya i Belek dla programów w resortach i większych grup, Kapadocja i "
          "Bodrum dla mniejszych spotkań i programów incentive."),
         ("Jak szybko otrzymamy ofertę?",
-         "Odpowiadamy w ciągu 24 godzin, a szczegółową ofertę przesyłamy w ciągu 3–5 dni roboczych."),
+         "Odpowiadamy w ciągu 1 dnia roboczego, a szczegółową ofertę przesyłamy w ciągu 3–5 dni roboczych."),
     ],
 ))
 

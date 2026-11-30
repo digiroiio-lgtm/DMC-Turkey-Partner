@@ -404,3 +404,11 @@ COP31 ended on 20 November. The site does not claim it delivered COP31 work.
 | `gsc_quickwins.py` | Titles and headings for queries already ranking 10–30 (Antalya AV rental, Bodrum incentive, Turkey incentive travel). |
 | `site_footer.py` | New "Planning Guides" column; Deutsch · Čeština · Polski links in the brand column. |
 | `legal_pages.py` | Privacy notice covers Calendly and Google Meet and UK/EU GDPR rights; review date is per notice. |
+
+## Sprint 2 — FAQs, conference organizer, corporate events (30 November 2026)
+
+| Tool | What it does |
+|---|---|
+| `aeo_faqs.py` (`HUBS`) | FAQ + FAQPage JSON-LD on request-proposal, contact, event-cost-calculator, selected-works, events, guides and insights. Answers restate what those pages, the contact page or the terms already say. |
+| `sprint2_pages.py` | Meetings & Conferences retitled for "conference organizer turkey" (keyword_map owner) with a by-destination section; corporate events gets by-destination and by-sector sections; two FAQ items each. |
+| Reply promise | One promise site-wide: "We reply within 1 business day" (EN), "innerhalb eines Werktags" (DE), "do 1 pracovního dne" (CS); itemised proposal in 3–5 business days. |
