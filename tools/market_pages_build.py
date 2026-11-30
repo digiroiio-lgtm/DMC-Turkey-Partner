@@ -218,6 +218,9 @@ def localise_chrome(fragment):
     fragment = re.sub(r">([^<>]+)<", text_node, fragment)
     for english, german in ARIA_DE.items():
         fragment = fragment.replace('"%s"' % english, '"%s"' % german)
+    # The partner call is an English-language Calendly booking; translated pages
+    # keep the contact page instead (tests/test_header_cta.py).
+    fragment = fragment.replace('href="https://calendly.com/digiroiio/dmc-turkey-partner-30-min-partner-call" target="_blank" rel="noopener" data-partner-call', 'href="/contact/"')
     return fragment.replace(
         '<li><a href="/terms/">Nutzungsbedingungen</a></li>',
         '<li><a href="/terms/">Nutzungsbedingungen</a></li>\n          <li><a href="%s" hreflang="en" lang="en">English</a></li>' % EN_PEER)
@@ -234,7 +237,7 @@ UK_FAQ = [
      "Yes, where appropriate. The agency keeps the client relationship and we handle local execution, with "
      "communication kept agency-oriented."),
     ("How quickly will we get a proposal?",
-     "We reply within 24 hours and send an itemised proposal within 3–5 business days. Once you confirm, a named "
+     "We reply within 1 business day and send an itemised proposal within 3–5 business days. Once you confirm, a named "
      "coordinator is assigned."),
     ("How do UK groups get to Turkey?",
      "From London there are daily flights to Istanbul (about 3.5–4 hours) with Turkish Airlines, British Airways and "
@@ -254,7 +257,7 @@ def render_uk():
         ["Bodrum", "Milas-Bodrum Airport (BJV)", "Scheduled routes, about 3.5 hours", "30–45 minutes"],
         ["Cappadocia", "Nevşehir Kapadokya (NAV); Kayseri (ASR)", "See the Cappadocia destination guide", "NAV: 45–60 minutes; ASR: 75–90 minutes"],
     ])
-    L = dict(h2="Send Your Brief", lede="Tell us the destination, group size and dates. We reply within 24 hours.",
+    L = dict(h2="Send Your Brief", lede="Tell us the destination, group size and dates. We reply within 1 business day.",
              name="uk-agency-brief", name_l="Your Name", company_l="Company", email_l="Work Email", dest_l="Destination",
              dest_ph="Select a destination", group_l="Approx. Group Size", group_ph="Select an approximate size",
              type_l="Project Type", type_ph="Select a project type", dates_l="Travel / Event Dates", start="Start date",
@@ -262,11 +265,11 @@ def render_uk():
              brief_ph="3-night incentive programme for approximately 120 guests in Antalya...",
              privacy='We use your contact details to respond to this enquiry, as explained in our <a href="/privacy-policy/">Privacy Policy</a>. A proposal is not a booking. Please do not include passport, payment card or sensitive personal details.',
              submit="Send My Brief", ok_h="Thank you — we’ve received your brief.",
-             ok_p="We will reply within 24 hours and send your itemised proposal within 3–5 business days.",
+             ok_p="We will reply within 1 business day and send your itemised proposal within 3–5 business days.",
              s0="Under 20", s_nc="Not Confirmed Yet", cappadocia="Cappadocia", multi="Multiple Destinations", nd="Not Decided Yet",
              t_conf="Meeting / Conference", t_inc="Incentive Travel", t_corp="Corporate Event", t_grp="Group Travel",
              t_wl="White-Label DMC Support", t_oth="Other",
-             expect="<li>Reply within 24 hours</li><li>Itemised proposal in 3–5 business days</li><li>Named coordinator once you confirm</li>")
+             expect="<li>Reply within 1 business day</li><li>Itemised proposal in 3–5 business days</li><li>Named coordinator once you confirm</li>")
     body = "\n".join([
         crumbs_html(crumbs),
         '    <section class="page-section" data-cta-location="hero">',
@@ -346,7 +349,7 @@ DE_FAQ = [
     ("In welchen Zielorten arbeiten Sie?",
      "In Istanbul, Antalya, Belek, Kappadokien und Bodrum. Wir sind seit 2006 in der Türkei tätig."),
     ("Wie schnell erhalten wir ein Angebot?",
-     "Wir melden uns innerhalb von 24 Stunden und senden ein detailliertes Angebot innerhalb von 3–5 Werktagen. Nach "
+     "Wir melden uns innerhalb eines Werktags und senden ein detailliertes Angebot innerhalb von 3–5 Werktagen. Nach "
      "Ihrer Bestätigung übernimmt eine feste Ansprechperson die Betreuung."),
     ("Können Sie als White-Label-Partner für unsere Agentur arbeiten?",
      "Ja, wo es passt. Die Agentur behält die Kundenbeziehung, wir übernehmen die lokale Umsetzung in der Türkei."),
@@ -368,7 +371,7 @@ def render_de():
         ["Frankfurt", "Täglich, 3–4 Flüge, rund 3 Stunden", "Direktflüge, saisonal", "Turkish Airlines, Lufthansa, SunExpress"],
         ["Zürich", "Täglich", "Direktflüge, saisonal", "Turkish Airlines, SWISS"],
     ])
-    L = dict(h2="Anfrage senden", lede="Nennen Sie uns Zielort, Gruppengröße und Reisedaten. Wir melden uns innerhalb von 24 Stunden.",
+    L = dict(h2="Anfrage senden", lede="Nennen Sie uns Zielort, Gruppengröße und Reisedaten. Wir melden uns innerhalb eines Werktags.",
              name="de-landing-brief", name_l="Ihr Name", company_l="Unternehmen", email_l="Geschäftliche E-Mail", dest_l="Zielort",
              dest_ph="Zielort auswählen", group_l="Ungefähre Gruppengröße", group_ph="Größe auswählen",
              type_l="Projektart", type_ph="Projektart auswählen", dates_l="Reise- / Veranstaltungsdaten", start="Startdatum",
@@ -376,7 +379,7 @@ def render_de():
              brief_ph="3-tägiges Incentive-Programm für rund 120 Gäste in Antalya ...",
              privacy='Wir verwenden Ihre Kontaktdaten, um Ihre Anfrage zu beantworten, wie in unserer <a href="/privacy-policy/">Datenschutzerklärung</a> (Englisch) beschrieben. Ein Angebot ist keine Buchung. Bitte senden Sie keine Pass-, Zahlungskarten- oder sensiblen personenbezogenen Daten.',
              submit="Anfrage senden", ok_h="Vielen Dank – wir haben Ihre Anfrage erhalten.",
-             ok_p="Wir melden uns innerhalb von 24 Stunden und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
+             ok_p="Wir melden uns innerhalb eines Werktags und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
              s0="Unter 20", s_nc="Noch nicht bestätigt", cappadocia="Kappadokien", multi="Mehrere Zielorte", nd="Noch nicht entschieden",
              t_conf="Meeting / Konferenz", t_inc="Incentive-Reise", t_corp="Firmenevent", t_grp="Gruppenreise",
              t_wl="White-Label-DMC-Unterstützung", t_oth="Sonstiges",
@@ -389,7 +392,7 @@ def render_de():
                  "modalClose": "Schließen",
                  "modalTitle": "Vielen Dank!",
                  "modalSub": "Wir haben Ihre Anfrage erhalten.",
-                 "modalDesc": "Wir melden uns innerhalb von 24 Stunden und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
+                 "modalDesc": "Wir melden uns innerhalb eines Werktags und senden Ihr detailliertes Angebot innerhalb von 3–5 Werktagen.",
                  "modalFasterTitle": "Schneller eine Antwort?",
                  "modalFasterText": "Bei dringenden Anfragen oder für ein schnelleres Gespräch erreichen Sie unser Team auch direkt über WhatsApp.",
                  "modalWhatsapp": "Weiter auf WhatsApp",
@@ -397,7 +400,7 @@ def render_de():
                  "modalNote": "Ihre Anfrage wurde bereits gesendet. Sie müssen sie nicht erneut senden.",
                  "whatsappMessage": "Hallo DMC Turkey Partner, ich habe soeben über Ihre Website eine Event-Anfrage gesendet. Ich möchte meine Anforderungen gerne mit Ihrem Team besprechen.",
              },
-             expect="<li>Antwort innerhalb von 24 Stunden</li><li>Detailliertes Angebot in 3–5 Werktagen</li><li>Feste Ansprechperson nach Bestätigung</li>")
+             expect="<li>Antwort innerhalb eines Werktags</li><li>Detailliertes Angebot in 3–5 Werktagen</li><li>Feste Ansprechperson nach Bestätigung</li>")
     body = "\n".join([
         crumbs_html(crumbs),
         '    <section class="page-section" data-cta-location="hero">',
@@ -452,7 +455,7 @@ def render_de():
         "      <h2>So läuft ein Projekt ab</h2>",
         "      " + steps([
             ("Anfrage", "Zielort, Termine, Gruppengröße und Projektart."),
-            ("Antwort in 24 Stunden", "Wir klären, was möglich ist, und stellen die richtigen Fragen."),
+            ("Antwort innerhalb eines Werktags", "Wir klären, was möglich ist, und stellen die richtigen Fragen."),
             ("Detailliertes Angebot", "Innerhalb von 3–5 Werktagen."),
             ("Ansprechperson und Umsetzung", "Nach Ihrer Bestätigung betreut eine feste Ansprechperson das Programm vor Ort."),
         ]),

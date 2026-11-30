@@ -349,7 +349,7 @@
     modalClose: "Close",
     modalTitle: "Thank you!",
     modalSub: "We\u2019ve received your brief.",
-    modalDesc: "We will reply within 24 hours and send your side-by-side proposal within 3\u20135 business days.",
+    modalDesc: "We will reply within 1 business day and send your side-by-side proposal within 3\u20135 business days.",
     modalFasterTitle: "Need a faster response?",
     modalFasterText: "For urgent requests or a quicker discussion, you can also reach our team directly on WhatsApp.",
     modalWhatsapp: "Continue on WhatsApp",
