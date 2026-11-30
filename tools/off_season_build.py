@@ -90,7 +90,7 @@ CAPPADOCIA_REFERENCE = [
 
 EXPECT = (
     '<ul class="cta-expect" aria-label="What happens after you send a brief">'
-    "<li>Reply within 24 hours</li>"
+    "<li>Reply within 1 business day</li>"
     "<li>Side-by-side proposal in 3–5 business days</li>"
     "<li>Named coordinator once you confirm</li></ul>"
 )
@@ -271,7 +271,7 @@ def form_html(fixed_destination=None):
       </form>
       <section class="proposal-success" data-proposal-success hidden aria-live="polite">
         <h2>Thank you — we’ve received your brief.</h2>
-        <p>We will reply within 24 hours and send your side-by-side proposal within 3–5 business days.</p>
+        <p>We will reply within 1 business day and send your side-by-side proposal within 3–5 business days.</p>
       </section>
       %s
     </section>''' % (dest, EXPECT)

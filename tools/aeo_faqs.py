@@ -22,6 +22,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://dmcturkeypartner.com"
 TODAY = ("2026-11-10", "10 November 2026")
+HUB_TODAY = ("2026-11-30", "30 November 2026")
 BEGIN, END = "<!-- aeo-faq:begin -->", "<!-- aeo-faq:end -->"
 LD_BEGIN, LD_END = "<!-- aeo-faq-schema:begin -->", "<!-- aeo-faq-schema:end -->"
 
@@ -164,6 +165,115 @@ def apply(rel, faqs):
     write(rel, text)
 
 
+# Hub and utility pages (Sprint 2, November 2026). Answers restate what each
+# page, the contact page or the terms already say; nothing new is promised.
+REPLY = ("We reply within 1 business day, and send an itemised proposal within 3–5 business days. "
+         "Once you confirm, a named coordinator is assigned to the programme.")
+HUBS = {
+    "request-proposal": [
+        ("How quickly will you reply to my brief?", REPLY),
+        ("What should I include in my brief?",
+         "The destination or preferred region, programme dates, expected group size, programme type, hotel "
+         "requirements, meeting or venue requirements, transportation needs, production or event requirements "
+         "and budget parameters, if available. The clearer the brief, the faster we can define the local scope."),
+        ("Is the proposal a binding quote or booking?",
+         "No. An acknowledgement confirms that we received your enquiry, not a booking. A booking or service "
+         "commitment is confirmed only through a written agreement; the proposal sets out the currency, included "
+         "services, exclusions, taxes, validity and assumptions."),
+        ("I do not have a budget yet. Can I still send a brief?",
+         "Yes. Budget is optional. If you want a starting figure first, the event cost calculator gives an "
+         "indicative range by destination, group size, duration and programme level."),
+    ],
+    "contact": [
+        ("Which contact route should I use?",
+         "For a live project, send your dates, destination, group size and requirements through Request a "
+         "Proposal. For a partnership or white-label conversation, book a partner call. For supplier or general "
+         "business enquiries, email hello@dmcturkeypartner.com."),
+        ("How does a partner call work?",
+         "It is a 30-minute call on Google Meet, booked through Calendly from the Book a Partner Call button. "
+         "It suits agencies and planners exploring a Turkey partnership or white-label support."),
+        ("How quickly do you reply?", REPLY),
+        ("Who operates DMC Turkey Partner?",
+         "DMC Turkey Partner is operated by a registered Turkish travel agency, TÜRSAB Agency No. 12434, based "
+         "in Muratpaşa, Antalya. The registered details are listed at the bottom of every page."),
+    ],
+    "event-cost-calculator": [
+        ("What does the calculator estimate include?",
+         "Accommodation, food and beverage, transfers and local transport, meeting and production requirements, "
+         "hosted experiences, gala components where relevant, and local DMC operations — adjusted by "
+         "destination, group size, duration and programme level."),
+        ("Do I need to give my email to use it?",
+         "No. The calculator works without an email address. You can choose to email yourself the estimate or "
+         "turn it into a proposal request."),
+        ("How accurate is the estimate?",
+         "It is an indicative range for early planning, not a binding quote. Final pricing depends on dates, "
+         "group size, supplier availability, scope, currency and taxes."),
+        ("How do I turn my estimate into a proposal?",
+         "Use the proposal button under your result: your assumptions are carried into the request, so you do "
+         "not enter the same information twice. " + REPLY),
+    ],
+    "selected-works": [
+        ("What kind of projects are listed?",
+         "Meetings and conferences, corporate events, incentives and dealer meetings, brand and experiential "
+         "events, entertainment and special projects delivered across Turkey, mostly in Antalya and Belek."),
+        ("Do the projects include agency partnerships?",
+         "Yes. The list covers direct projects and agency partnerships. Each project page states our local scope "
+         "and the services we delivered."),
+        ("Can I see a project similar to my brief?",
+         "Yes. Filter the list by event type, or send your brief and we will point you to the closest projects "
+         "we have delivered."),
+    ],
+    "events": [
+        ("What does the MICE events calendar cover?",
+         "Major MICE trade shows, incentive travel events, business travel events and international conferences "
+         "that are useful to MICE agencies, incentive buyers and event planners."),
+        ("How are the dates checked?",
+         "Every event is verified against official or organiser sources, and each event page names its source."),
+        ("When will 2027 dates be listed?",
+         "As soon as organisers announce them. Where a future edition has not been officially announced, we say "
+         "so rather than estimate it."),
+    ],
+    "guides": [
+        ("Who are these guides for?",
+         "MICE agencies, incentive travel companies, corporate event planners, meeting planners and conference "
+         "organisers who are evaluating or planning a programme in Turkey."),
+        ("Where can I find event costs for Turkey?",
+         "The Turkey event cost guide publishes indicative per-person budgets by destination, and the event cost "
+         "calculator lets you model your own programme."),
+        ("What if my question is not covered?",
+         "Send us your brief or book a partner call. We reply within 1 business day."),
+    ],
+    "insights": [
+        ("What does the Insights section cover?",
+         "Practical planning intelligence for international agencies and event professionals working in Turkey: "
+         "costs, destination choice, programme trends and operational considerations."),
+        ("Are the figures in the insights current?",
+         "Each article shows its publication or update date. Cost figures are indicative and dated; check the "
+         "event cost guide for the latest published ranges."),
+        ("What if my question is not covered?",
+         "Send us your brief or book a partner call. We reply within 1 business day."),
+    ],
+}
+
+
+def apply_hub(rel, faqs):
+    """FAQ before the page's closing call-to-action (or at the end of <main>)."""
+    text = read(rel)
+    for b, e in ((BEGIN, END), (LD_BEGIN, LD_END)):
+        text = re.sub(r"[ \t]*" + re.escape(b) + r".*?" + re.escape(e) + r"\n", "", text, flags=re.S)
+    start = text.index('<main id="main-content"')
+    stop = text.index("</main>", start)
+    main = text[start:stop]
+    banners = [m.start() for m in re.finditer(r"[ \t]*<section\b[^>]*>", main)
+               if "cta-banner" in main[m.start():m.start() + 400]]
+    at = start + banners[-1] if banners else stop
+    faq = faq_html(faqs).replace(TODAY[0], HUB_TODAY[0]).replace(TODAY[1], HUB_TODAY[1])
+    text = text[:at] + faq + text[at:]
+    schema = faq_schema(rel, faqs).replace('"dateModified": "%s"' % TODAY[0], '"dateModified": "%s"' % HUB_TODAY[0])
+    text = text.replace("</head>", schema + "</head>", 1)
+    write(rel, text)
+
+
 def main():
     for rel, faqs in COSTS.items():
         apply(rel, faqs)
@@ -172,7 +282,9 @@ def main():
         if len(faqs) < 3:
             raise SystemExit("Too few facts for an FAQ on %s" % rel)
         apply(rel, faqs)
-    print("FAQ blocks on %d pages" % (len(COSTS) + len(EVENTS)))
+    for rel, faqs in HUBS.items():
+        apply_hub(rel, faqs)
+    print("FAQ blocks on %d pages" % (len(COSTS) + len(EVENTS) + len(HUBS)))
 
 
 if __name__ == "__main__":

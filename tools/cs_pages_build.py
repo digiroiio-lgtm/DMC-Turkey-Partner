@@ -88,6 +88,9 @@ def localise_chrome_cs(fragment):
         fragment = fragment.replace('"%s"' % english, '"%s"' % czech)
     fragment = fragment.replace('href="/privacy-policy/"', 'href="%s"' % legal.PRIVACY_PATH)
     fragment = fragment.replace('href="/cookie-policy/"', 'href="%s"' % legal.COOKIES_PATH)
+    # The partner call is an English-language Calendly booking; translated pages
+    # keep the contact page instead (tests/test_header_cta.py).
+    fragment = fragment.replace('href="https://calendly.com/digiroiio/dmc-turkey-partner-30-min-partner-call" target="_blank" rel="noopener" data-partner-call', 'href="/contact/"')
     return fragment.replace(
         '<li><a href="/terms/">Podmínky</a></li>',
         '<li><a href="/terms/">Podmínky</a></li>\n          <li><a href="%s" hreflang="en" lang="en">English</a></li>'
@@ -101,7 +104,7 @@ CS_FAQ = [
     ("V jakých destinacích působíte?",
      "V Istanbulu, Antalyi, Beleku, Kappadokii a Bodrumu. V Turecku působíme od roku 2006."),
     ("Jak rychle dostaneme nabídku?",
-     "Ozveme se Vám do 24 hodin a podrobnou nabídku zašleme do 3–5 pracovních dnů. Po Vašem potvrzení se projektu ujme "
+     "Ozveme se Vám do 1 pracovního dne a podrobnou nabídku zašleme do 3–5 pracovních dnů. Po Vašem potvrzení se projektu ujme "
      "stálá kontaktní osoba."),
     ("Můžete pro naši agenturu pracovat jako white-label partner?",
      "Ano, pokud to dává smysl. Agentura si ponechává vztah s klientem a my zajišťujeme místní realizaci v Turecku."),
@@ -118,7 +121,7 @@ def form_labels():
              'inputmode="tel" pattern="^\\+?[0-9][0-9 \\-]{5,22}$" maxlength="24"></div>')
     return dict(
         anchor="poptavka", honeypot="Webová stránka společnosti (nevyplňujte)", h2="Odeslat poptávku",
-        lede="Sdělte nám destinaci, velikost skupiny a termíny. Odpovíme do 24 hodin.",
+        lede="Sdělte nám destinaci, velikost skupiny a termíny. Odpovíme do 1 pracovního dne.",
         name="cs-landing-brief", name_l="Vaše jméno", company_l="Společnost", email_l="Pracovní e-mail", dest_l="Destinace",
         dest_ph="Vyberte destinaci", group_l="Přibližná velikost skupiny", group_ph="Vyberte velikost",
         type_l="Typ projektu", type_ph="Vyberte typ projektu", dates_l="Termín cesty / akce", start="Datum zahájení",
@@ -127,7 +130,7 @@ def form_labels():
         privacy=('Vaše kontaktní údaje použijeme k vyřízení poptávky, jak je popsáno v <a href="%s">Zásadách ochrany osobních údajů</a>. '
                  'Nabídka není rezervace. Neposílejte prosím kopie pasů, údaje o platebních kartách ani citlivé osobní údaje.' % legal.PRIVACY_PATH),
         submit="Odeslat poptávku", ok_h="Děkujeme – Vaši poptávku jsme přijali.",
-        ok_p="Odpovíme do 24 hodin a podrobnou nabídku zašleme do 3–5 pracovních dnů.",
+        ok_p="Odpovíme do 1 pracovního dne a podrobnou nabídku zašleme do 3–5 pracovních dnů.",
         s0="Do 20", s_nc="Zatím nepotvrzeno", cappadocia="Kappadokie", multi="Více destinací", nd="Zatím nerozhodnuto",
         t_conf="Schůzka / konference", t_inc="Incentivní cesta", t_corp="Firemní akce", t_grp="Skupinová cesta",
         t_wl="White-label podpora DMC", t_oth="Jiné",
@@ -143,7 +146,7 @@ def form_labels():
             "modalClose": "Zavřít",
             "modalTitle": "Děkujeme!",
             "modalSub": "Vaši poptávku jsme přijali.",
-            "modalDesc": "Odpovíme do 24 hodin a podrobnou nabídku zašleme do 3–5 pracovních dnů.",
+            "modalDesc": "Odpovíme do 1 pracovního dne a podrobnou nabídku zašleme do 3–5 pracovních dnů.",
             "modalFasterTitle": "Potřebujete rychlejší odpověď?",
             "modalFasterText": "Pro rychlejší vyřízení nás můžete okamžitě kontaktovat na WhatsApp.",
             "modalWhatsapp": "Napsat na WhatsApp",
@@ -155,7 +158,7 @@ def form_labels():
             "emailInvalid": "Zadejte prosím platnou e-mailovou adresu.",
             "phoneInvalid": "Zadejte prosím telefonní číslo ve tvaru +420 123 456 789.",
         },
-        expect="<li>Odpověď do 24 hodin</li><li>Podrobná nabídka do 3–5 pracovních dnů</li><li>Stálá kontaktní osoba po potvrzení</li>")
+        expect="<li>Odpověď do 1 pracovního dne</li><li>Podrobná nabídka do 3–5 pracovních dnů</li><li>Stálá kontaktní osoba po potvrzení</li>")
 
 
 def render_cs():
@@ -219,7 +222,7 @@ def render_cs():
         "      <h2>Jak projekt probíhá</h2>",
         "      " + mp.steps([
             ("Poptávka", "Destinace, termíny, velikost skupiny a typ projektu."),
-            ("Odpověď do 24 hodin", "Upřesníme, co je možné, a položíme správné otázky."),
+            ("Odpověď do 1 pracovního dne", "Upřesníme, co je možné, a položíme správné otázky."),
             ("Podrobná nabídka", "Do 3–5 pracovních dnů."),
             ("Kontaktní osoba a realizace", "Po Vašem potvrzení se programu na místě ujme stálá kontaktní osoba."),
         ]),

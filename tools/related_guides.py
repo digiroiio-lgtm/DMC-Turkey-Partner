@@ -82,7 +82,7 @@ TARGETS = {
 
 def block(rel):
     links = "".join('<a href="%s">%s</a>' % G[k] for k in TARGETS[rel] if G[k][0] != "/" + rel + "/")
-    return ('    %s\n    <section class="page-section related-guides">\n      <h2>Planning Guides</h2>\n'
+    return ('    %s\n    <section class="page-section related-guides">\n      <h2>Related Planning Guides</h2>\n'
             '      <div class="cluster-links">%s</div>\n    </section>\n    %s\n') % (BEGIN, links, END)
 
 
