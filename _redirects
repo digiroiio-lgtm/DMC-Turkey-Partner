@@ -9,8 +9,8 @@ http://www.dmcturkeypartner.com/* https://dmcturkeypartner.com/:splat 301!
 
 # The original single COP31 page has been superseded by the /cop31-antalya/
 # cluster, which covers the same intent in depth. Consolidate its equity.
-/cop31-antalya-services/* /cop31-antalya/ 301!
-/cop31-antalya-services /cop31-antalya/ 301!
+/cop31-antalya-services/* /destinations/antalya/ 301!
+/cop31-antalya-services /destinations/antalya/ 301!
 
 # Three near-identical COP31 urgency pages consolidated into one primary URL.
 /cop31-rapid-response-services/* /last-minute-event-services-antalya/ 301!
@@ -23,22 +23,22 @@ http://www.dmcturkeypartner.com/* https://dmcturkeypartner.com/:splat 301!
 /events/germany /events/imex-frankfurt/ 301!
 
 # COP31 cluster consolidation (Nov 2026): satellite pages folded into their main page.
-/cop31-antalya-dates/* /cop31-antalya/ 301!
-/cop31-antalya-dates /cop31-antalya/ 301!
-/cop31-antalya-program/* /cop31-antalya/ 301!
-/cop31-antalya-program /cop31-antalya/ 301!
-/cop31-antalya-registration/* /cop31-antalya/ 301!
-/cop31-antalya-registration /cop31-antalya/ 301!
-/cop31-antalya-expo-center/* /cop31-antalya-venue/ 301!
-/cop31-antalya-expo-center /cop31-antalya-venue/ 301!
-/cop31-antalya-accommodation/* /cop31-antalya-hotels/ 301!
-/cop31-antalya-accommodation /cop31-antalya-hotels/ 301!
+/cop31-antalya-dates/* /destinations/antalya/ 301!
+/cop31-antalya-dates /destinations/antalya/ 301!
+/cop31-antalya-program/* /destinations/antalya/ 301!
+/cop31-antalya-program /destinations/antalya/ 301!
+/cop31-antalya-registration/* /destinations/antalya/ 301!
+/cop31-antalya-registration /destinations/antalya/ 301!
+/cop31-antalya-expo-center/* /destinations/antalya/ 301!
+/cop31-antalya-expo-center /destinations/antalya/ 301!
+/cop31-antalya-accommodation/* /group-hotel-offers-turkey/ 301!
+/cop31-antalya-accommodation /group-hotel-offers-turkey/ 301!
 /cop31-antalya-airport-transfer/* /antalya-airport-transfers-group-transport/ 301!
 /cop31-antalya-airport-transfer /antalya-airport-transfers-group-transport/ 301!
 /cop31-private-transfers/* /antalya-airport-transfers-group-transport/ 301!
 /cop31-private-transfers /antalya-airport-transfers-group-transport/ 301!
-/cop31-antalya-restaurants/* /cop31-antalya-participant-guide/ 301!
-/cop31-antalya-restaurants /cop31-antalya-participant-guide/ 301!
+/cop31-antalya-restaurants/* /destinations/antalya/ 301!
+/cop31-antalya-restaurants /destinations/antalya/ 301!
 /cop31-exhibition-stands/* /exhibition-stands-antalya/ 301!
 /cop31-exhibition-stands /exhibition-stands-antalya/ 301!
 /cop31-booth-builder-antalya/* /exhibition-stands-antalya/ 301!
@@ -153,3 +153,29 @@ http://www.dmcturkeypartner.com/* https://dmcturkeypartner.com/:splat 301!
 /cop31-antalya-transport/* /antalya-airport-transfers-group-transport/ 301
 /cop31-last-minute-services /last-minute-event-services-antalya/ 301
 /cop31-last-minute-services/* /last-minute-event-services-antalya/ 301
+
+# COP31 (9-20 Nov 2026) is over: the whole cluster is retired to permanent Antalya pages.
+/cop31-news/cop31-antalya-expo-preparations/* /exhibition-stands-antalya/ 301!
+/cop31-news/cop31-antalya-expo-preparations /exhibition-stands-antalya/ 301!
+/cop31-news/cop31-blue-zone-green-zone-exhibitor-guide/* /exhibition-stands-antalya/ 301!
+/cop31-news/cop31-blue-zone-green-zone-exhibitor-guide /exhibition-stands-antalya/ 301!
+/cop31-news/cop31-antalya-hotels-accommodation-update/* /group-hotel-offers-turkey/ 301!
+/cop31-news/cop31-antalya-hotels-accommodation-update /group-hotel-offers-turkey/ 301!
+/cop31-news/cop31-antalya-transport-infrastructure-update/* /antalya-airport-transfers-group-transport/ 301!
+/cop31-news/cop31-antalya-transport-infrastructure-update /antalya-airport-transfers-group-transport/ 301!
+/cop31-news/cop31-thematic-days-programme/* /destinations/antalya/ 301!
+/cop31-news/cop31-thematic-days-programme /destinations/antalya/ 301!
+/cop31-news/* /insights/ 301!
+/cop31-news /insights/ 301!
+/insights/cop31-exhibitor-guide-2026/* /exhibition-stands-antalya/ 301!
+/insights/cop31-exhibitor-guide-2026 /exhibition-stands-antalya/ 301!
+/cop31-antalya-hotels/* /group-hotel-offers-turkey/ 301!
+/cop31-antalya-hotels /group-hotel-offers-turkey/ 301!
+/cop31-antalya-participant-guide/* /destinations/antalya/ 301!
+/cop31-antalya-participant-guide /destinations/antalya/ 301!
+/cop31-antalya-venue/* /destinations/antalya/ 301!
+/cop31-antalya-venue /destinations/antalya/ 301!
+/cop31-event-services/* /antalya-event-production/ 301!
+/cop31-event-services /antalya-event-production/ 301!
+/cop31-antalya/* /destinations/antalya/ 301!
+/cop31-antalya /destinations/antalya/ 301!

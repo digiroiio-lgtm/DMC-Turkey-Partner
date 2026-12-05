@@ -54,7 +54,9 @@ class MarketPageStaticTests(unittest.TestCase):
     def test_no_new_price_or_saving_claims(self):
         allowed_euro = {"€500–750", "€500–650", "€350–500"}
         for slug in PAGES.values():
-            text = visible_text(read(slug))
+            # News-hub cards are fact-locked to cited sources (tests/test_insights_hub.py).
+            page = re.sub(r"<!-- news-hub-de:begin -->.*?<!-- news-hub-de:end -->", "", read(slug), flags=re.S)
+            text = visible_text(page)
             self.assertTrue(set(re.findall(r"€\d[\d,–]*", text)) <= allowed_euro, slug)
             self.assertEqual(re.findall(r"\d+\s?%", text), ["25 %"] if slug.startswith("de") else ["25%"])
 

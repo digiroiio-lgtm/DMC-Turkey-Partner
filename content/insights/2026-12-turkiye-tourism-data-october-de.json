@@ -1,0 +1,178 @@
+{
+  "key": "2026-12-turkiye-tourism-data-october",
+  "lang": "de",
+  "slug": "tuerkei-tourismuszahlen-oktober-2026-gruppenplaner",
+  "type": "Marktanalyse",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "title": "Türkei Tourismuszahlen Oktober 2026: Was Gruppenplaner wissen",
+  "description": "Die Türkei verzeichnete im Oktober 2026 {{oct_change}} weniger Gäste; Antalya lag mit {{antalya_oct}} Besuchern vorn. Was die Zahlen für MICE bedeuten.",
+  "h1": "Türkei-Tourismuszahlen Oktober 2026: Was sie für Gruppen- und MICE-Planer bedeuten",
+  "crumb": "Tourismuszahlen Oktober 2026",
+  "card": "Die Ankünfte sanken im Oktober um {{oct_change}}, doch Antalya empfing weiterhin {{antalya_oct}} ausländische Gäste. Was das für Gruppenbuchungen 2027 bedeutet.",
+  "lede": "Die Türkei empfing im Oktober 2026 {{oct_total}} ausländische Besucher, {{oct_change}} weniger als ein Jahr zuvor, so die Zahlen des Kultur- und Tourismusministeriums. Von Januar bis Oktober kamen {{jan_oct_total}} ausländische Gäste, ein Rückgang um {{jan_oct_change}}. Für Agenturen und Firmenplaner ist die wichtigere Frage, was das für Hotelverfügbarkeit, Preise und die Märkte bedeutet, die Antalya und Istanbul füllen.",
+  "facts": {
+    "oct_total": {
+      "value": "5,4 Millionen",
+      "claim": "Foreign tourists to Türkiye in October 2026",
+      "source": "dailysabah-oct"
+    },
+    "oct_change": {
+      "value": "5,2 %",
+      "claim": "Year-on-year decline in October 2026 foreign arrivals",
+      "source": "dailysabah-oct"
+    },
+    "jan_oct_total": {
+      "value": "46,3 Millionen",
+      "claim": "Foreign tourists to Türkiye, January–October 2026",
+      "source": "dailysabah-oct"
+    },
+    "jan_oct_change": {
+      "value": "knapp 2 %",
+      "claim": "Decline in January–October 2026 foreign arrivals versus a year earlier",
+      "source": "dailysabah-oct"
+    },
+    "antalya_oct": {
+      "value": "1,9 Millionen",
+      "claim": "Foreign visitors to Antalya province in October 2026 (first among provinces)",
+      "source": "dailysabah-oct"
+    },
+    "istanbul_oct": {
+      "value": "1,8 Millionen",
+      "claim": "Foreign visitors to Istanbul in October 2026 (second among provinces)",
+      "source": "dailysabah-oct"
+    },
+    "de_share": {
+      "value": "17,3 %",
+      "claim": "German share of October 2026 foreign visitors",
+      "source": "dailysabah-oct"
+    },
+    "de_count": {
+      "value": "933.165",
+      "claim": "German visitors in October 2026",
+      "source": "dailysabah-oct"
+    },
+    "ru_share": {
+      "value": "14,8 %",
+      "claim": "Russian share of October 2026 foreign visitors",
+      "source": "dailysabah-oct"
+    },
+    "uk_share": {
+      "value": "8,3 %",
+      "claim": "British share of October 2026 foreign visitors",
+      "source": "dailysabah-oct"
+    },
+    "uk_count": {
+      "value": "444.108",
+      "claim": "British visitors in October 2026",
+      "source": "dailysabah-oct"
+    },
+    "record_2025": {
+      "value": "52,78 Millionen",
+      "claim": "Record foreign tourists to Türkiye in 2025",
+      "source": "dailysabah-oct"
+    },
+    "rev_9m": {
+      "value": "51,3 Mrd. US-Dollar",
+      "claim": "Tourism income, first nine months of 2026",
+      "source": "dailysabah-oct"
+    },
+    "rev_9m_change": {
+      "value": "2,4 %",
+      "claim": "Growth in tourism income, first nine months of 2026",
+      "source": "dailysabah-oct"
+    },
+    "rev_2025": {
+      "value": "65,2 Mrd. US-Dollar",
+      "claim": "Record tourism revenue in 2025",
+      "source": "dailysabah-oct"
+    }
+  },
+  "own_figures": [
+    "€500–750",
+    "15–25 %"
+  ],
+  "sources": [
+    {
+      "id": "dailysabah-oct",
+      "name": "Daily Sabah with Anadolu Agency, \"Foreign arrivals in Türkiye slip 5.2% in October\", citing Culture and Tourism Ministry data",
+      "url": "https://www.dailysabah.com/business/economy/foreign-arrivals-in-turkiye-slip-52-in-october",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "independent-fcdo",
+      "name": "The Independent, \"Is it safe to travel to Turkey? Foreign Office updates advice\"",
+      "url": "https://www.independent.co.uk/travel/news-and-advice/url-turkey-safe-travel-fcdo-advice-us-iran-b3087891.html",
+      "published": "19 November 2026",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Die wichtigsten Zahlen",
+      "list": [
+        "Oktober 2026: {{oct_total}} ausländische Besucher, {{oct_change}} weniger als im Vorjahr.",
+        "Januar–Oktober 2026: {{jan_oct_total}} ausländische Besucher, ein Minus von {{jan_oct_change}}.",
+        "Antalya lag im Oktober mit {{antalya_oct}} ausländischen Besuchern an der Spitze aller Provinzen, gefolgt von Istanbul mit {{istanbul_oct}}.",
+        "Größte Herkunftsmärkte im Oktober: Deutschland ({{de_share}}, {{de_count}} Besucher), Russland ({{ru_share}}) und Großbritannien ({{uk_share}}, {{uk_count}}).",
+        "Die Tourismuseinnahmen stiegen in den ersten neun Monaten 2026 um {{rev_9m_change}} auf rund {{rev_9m}}, nach einem Rekord von {{rev_2025}} im Jahr 2025."
+      ]
+    },
+    {
+      "h2": "Warum die Ankünfte nachgelassen haben",
+      "paragraphs": [
+        "Der Bericht führt die schwächere Nachfrage auf den Krieg mit Beteiligung des Iran zurück, der Reisen zu den historischen Stätten und an die Mittelmeerküste der Türkei belastet hat. Der Vergleich bezieht sich allerdings auf ein Rekordjahr: 2025 kamen {{record_2025}} ausländische Gäste, ein leichter Rückgang liegt also weiterhin nahe am bisherigen Höchststand.",
+        "Zu Reisehinweisen berichtete The Independent im November 2026, dass das britische Außenministerium nicht von Reisen in die Türkei abrät und dass Istanbul, Antalya und Bodrum weit von den Grenzen zu Syrien und Iran entfernt liegen. Prüfen Sie vor der Bestätigung einer Gruppe dennoch die aktuellen Hinweise Ihres eigenen Außenministeriums."
+      ]
+    },
+    {
+      "h2": "Was das für MICE- und Incentive-Planung bedeutet",
+      "paragraphs": [
+        "Antalya bleibt selbst in einem schwächeren Monat die meistbesuchte Provinz. Für Planer heißt das: Flugkapazität und Resort-Angebot für Gruppen sind vorhanden, aber Gruppen konkurrieren weiterhin mit der Urlaubsnachfrage aus Deutschland, Russland und Großbritannien um Zimmer. Wer Termine früh festlegt, behält die größte Auswahl an Tagungsresorts in Lara und Belek.",
+        "Ein ruhigerer Markt kann Hotels gesprächsbereiter für Gruppenkonditionen machen, besonders in der Zwischensaison. Das ist eine Möglichkeit, die man im Angebot prüft, kein garantierter Rabatt: Unser veröffentlichter Richtwert für ein Incentive mit vier Nächten in einem Fünf-Sterne-All-inclusive-Resort in Antalya liegt weiterhin bei €500–750 pro Person, und für Juli–August gilt ein Aufschlag von 15–25 %.",
+        "Deutschland ist der größte einzelne Herkunftsmarkt. Deutschsprachige Incentive-Häuser und Agenturen haben damit bereits starke Direktverbindungen nach Antalya, was kurze Incentive- und Händlertagungsformate aus Deutschland, Österreich und der Schweiz ohne Umsteigen möglich macht."
+      ]
+    },
+    {
+      "h2": "Praktische Schritte für Programme 2027",
+      "list": [
+        "Lassen Sie Options- und Freigabefristen im Angebot schriftlich festhalten, damit ein ruhigerer Markt Ihnen Zeit verschafft, statt die Entscheidungsfrist zu verkürzen.",
+        "Vergleichen Sie Termine in der Zwischensaison (April–Juni, September–November) mit der Hochsaison, bevor Sie das Programm fixieren.",
+        "Planen Sie Ankunftstransfers nach Flugwellen: Der Resort-Korridor von Antalya bewältigt an denselben Tagen große Urlauberströme.",
+        "Vermerken Sie im Kundenangebot kurz die aktuellen Reisehinweise und das Datum der Prüfung."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Wie viele ausländische Touristen besuchten die Türkei im Oktober 2026?",
+      "{{oct_total}}, ein Rückgang um {{oct_change}} gegenüber Oktober 2025, laut Daten des Kultur- und Tourismusministeriums."
+    ],
+    [
+      "Welche Provinz hatte im Oktober 2026 die meisten Besucher?",
+      "Antalya mit {{antalya_oct}} ausländischen Besuchern, gefolgt von Istanbul mit {{istanbul_oct}}."
+    ],
+    [
+      "Ist die Türkei 2027 weiterhin eine gute Wahl für ein Incentive oder eine Konferenz?",
+      "Die Daten zeigen eine Nachfrage leicht unter einem Rekordjahr, keinen Einbruch, und Antalya lag weiterhin an der Spitze. Prüfen Sie die aktuellen Reisehinweise für Ihren Markt und vergleichen Sie Angebote für die Zwischensaison."
+    ]
+  ],
+  "related": [
+    [
+      "DMC Antalya",
+      "/de/dmc-antalya/"
+    ],
+    [
+      "Eventkosten Antalya",
+      "/de/eventkosten-antalya/"
+    ],
+    [
+      "Incentive-Reisen Türkei",
+      "/de/incentive-reisen-tuerkei/"
+    ],
+    [
+      "Antalya Flughafen Transfer",
+      "/de/antalya-flughafen-transfer/"
+    ]
+  ]
+}

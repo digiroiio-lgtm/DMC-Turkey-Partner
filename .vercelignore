@@ -1,0 +1,4 @@
+# Internal files: kept in the repository, never deployed to the public site.
+docs/
+tools/
+tests/

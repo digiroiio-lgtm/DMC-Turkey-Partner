@@ -28,7 +28,7 @@ SLUG = "production-showcase"
 URL = SITE + "/" + SLUG + "/"
 IMG = "/assets/img/showcase/"
 TITLE = "Event Production Showcase Türkiye | Stages, LED &amp; Branding"
-H1 = "Event Production Showcase"
+H1 = "Event Production Showcase: Stages, LED &amp; Branding in Türkiye"
 DESCRIPTION = (
     "Stages, LED walls, LED tunnels, registration desks, 3D lettering and venue branding "
     "built by DMC Turkey Partner for corporate events, dealer meetings and summits in "
@@ -82,7 +82,7 @@ def homepage_section():
         '      <div class="showcase-home__panel">\n'
         '        <div class="showcase-home__header">\n'
         '          <p class="showcase-home__eyebrow">Production Capabilities</p>\n'
-        '          <h2 id="showcase-home-title">What We Build</h2>\n'
+        '          <h2 id="showcase-home-title">What We Build: Event Production in Turkey</h2>\n'
         '          <p class="showcase-home__lede">Stages, LED tunnels, show lighting and venue '
         "branding — designed, built and run on site by our team across Türkiye.</p>\n"
         "        </div>\n"

@@ -44,6 +44,8 @@ def main():
     for path in pages:
         rel = os.path.relpath(os.path.dirname(path), ROOT)
         rel = "" if rel == "." else rel + "/"
+        if rel.startswith(("de/", "cs/")):
+            continue  # translations are hreflang alternates of the owner, not competitors
         lead = re.split(r"\s[|:–—-]\s", title(path))[0]
         for keyword, owner in OWNER.items():
             if lead == keyword and rel != owner:

@@ -53,7 +53,6 @@ COLUMNS = (
         ("/event-staff-antalya/", "Event Staff"),
         ("/antalya-airport-transfers-group-transport/", "Airport Transfers & Transport"),
         ("/last-minute-event-services-antalya/", "Last-Minute Support"),
-        ("/cop31-antalya/", "COP31 2026 Archive"),
     )),
 )
 
@@ -67,7 +66,7 @@ def render():
         )
         columns.append(
             '        <div class="site-footer__col">\n'
-            f'          <h2 class="site-footer__heading">{escape(title)}</h2>\n'
+            f'          <p class="site-footer__heading">{escape(title)}</p>\n'
             f'          <ul>\n{items}\n          </ul>\n'
             '        </div>'
         )

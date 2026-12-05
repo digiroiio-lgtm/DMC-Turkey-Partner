@@ -1,0 +1,109 @@
+# News Hub (Tavily) — runbook
+
+## Özet (Türkçe)
+
+Sektör haberleri Tavily ile taranır; rakamlar kaynağına kilitlenir; DMC Turkey
+Partner'a özgü bir analiz/rehber yazılır (önce İngilizce, sonra Almanca); site
+araçlarıyla sayfa üretilir, testler çalışır ve **taslak PR** açılır. Yayına
+almak = PR'ı birleştirmek (insan onayı). Hiçbir şey otomatik yayınlanmaz.
+
+| Takvim | Ne üretir |
+| --- | --- |
+| Haftalık (Salı) | 1 haber analizi (EN + DE) — son 7 günün en önemli gelişmesi |
+| Aylık (ayın 2'si) | 1 veri rehberi (EN + DE) — resmi aylık turizm verisi + eski yazılardaki rakamların kontrolü |
+| Günlük | Kullanılmıyor: günlük yapay zekâ yazısı "ince içerik" riski taşır; tarama haftalık çalışmanın içinde yapılır |
+
+---
+
+The rest of this file is the instruction set for the scheduled runs.
+
+## Files
+
+| Path | Role |
+| --- | --- |
+| `content/news-hub/sources.json` | Allowed / blocked source domains, research themes and queries, cadence |
+| `content/insights/*.json` | One spec per article per language (`key` pairs translations) |
+| `tools/insights_build.py` | Validates (fact lock) and renders specs; updates hubs, `sitemap-insights.xml`, `llms.txt` |
+| `tests/test_insights_hub.py` | Enforces the rules below |
+
+## Tavily access
+
+Use the Tavily MCP tools (`tavily_search`, `tavily_extract`) when the session
+has them. Scheduled sessions usually do not: use `tools/tavily_client.py`
+(`search`, `extract`, `theme <id>`). The environment's network proxy adds the
+API key for `api.tavily.com`; never write a key into the repository.
+
+## Rules (non-negotiable)
+
+1. **Figures are fact-locked.** Every number from outside the site is a `facts`
+   entry (`value`, `claim`, `source`) and appears in prose only as `{{fact_id}}`.
+   Other digits are allowed only for years and `own_figures` that are already
+   published on this site (e.g. `€500–750`). Write "five-star", not "5-star".
+2. **Confirm every figure on the source page itself** with `tavily_extract`.
+   A search snippet is not a source. If the page cannot be read, drop the figure.
+3. **Sources only from `allowed` domains**; never social media, forums or
+   competitor DMC sites. Prefer the primary source (ministry, TurkStat, airport
+   operator) over a report about it.
+4. **Original work, not rewriting.** Each article adds our own angle: what the
+   news means for group, MICE and incentive planners in Türkiye, linked to our
+   published services and reference ranges. No copied sentences; short quotes
+   only, attributed.
+5. **No personal data.** Do not name private individuals or the people behind
+   buyer/partner "intent" signals; write about trends and topics only.
+6. **No forecasts or promises** presented as fact; label possibilities as such.
+7. **Never merge, never push to `main`.** Open a draft pull request.
+8. If nothing newsworthy and verifiable came out, publish nothing and say so in
+   the run summary. A skipped week is better than a thin article.
+
+## Weekly run (news analysis)
+
+1. Read this file, `content/news-hub/sources.json` and the existing
+   `content/insights/*.json` (do not repeat a topic from the last 8 weeks).
+2. Research: for each theme in `sources.json`, run its queries with
+   `tavily_search` (`time_range: "week"`, `exclude_domains`: the blocked list,
+   `include_published_date: true`). Replace `{year}`, `{next_year}`, `{month}`.
+   Retry thin themes with `include_domains` set to the allowed list.
+3. Choose **one** story that a group/MICE buyer for Türkiye would care about
+   (arrivals data, new air routes to AYT/IST/BJV, hotel or venue openings,
+   congress news, travel advice changes, buyer-trend reports).
+4. Read the sources with `tavily_extract`; record each figure as a fact.
+5. Write the English spec (`content/insights/YYYY-MM-<topic>-en.json`):
+   type `News Analysis`; 600–1,100 words; title ≤ 65 characters; description
+   70–160 characters; H2s that use the search terms a buyer would type;
+   sections: headline figures → context → *What this means for group and MICE
+   planning* → practical steps; 2–4 FAQs; `related` links to the matching
+   service pages (buyer intent) — the page footer adds the agency-partner link
+   (partner intent).
+6. Write the German spec with the same `key` (`lang: "de"`, German slug,
+   German number formats in `facts[*].value`, links to `/de/` pages).
+7. Build and check:
+   ```
+   python3 tools/insights_build.py --check
+   python3 tools/insights_build.py
+   python3 tools/sitemaps.py
+   python3 tools/llms_full_build.py
+   python3 tools/seo_audit.py
+   cd tests && python3 -m unittest test_insights_hub test_seo_structure test_german_pages
+   ```
+8. Branch `claude/news-hub-YYYY-MM-DD` from `main`, commit, push, open a
+   **draft** PR titled `News hub: <headline>` with a table of every fact, its
+   value and its source URL, so the reviewer can check them in one place.
+
+## Monthly run (data guide)
+
+As the weekly run, plus:
+
+- Topic: the latest official monthly figures (Ministry of Culture and Tourism
+  arrivals, TurkStat, DHMİ airport traffic) turned into a guide for planners:
+  source markets, Antalya/Istanbul/Muğla volumes, seasonality, what to book when.
+  Type `Data Guide`.
+- Review older specs: if a newer official figure supersedes a fact, add the
+  new fact and source, adjust the text, and set `updated` to today. Never
+  silently change a published number.
+
+## Adding a language
+
+Add an entry to `LANGS` and `HUB_MARKERS` in `tools/insights_build.py`
+(chrome template, path prefix, breadcrumbs, labels), then write specs with
+that `lang`. Czech (`cs`) is the next candidate; its chrome is
+`cs/dmc-turecko/index.html`.

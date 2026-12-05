@@ -40,7 +40,7 @@ class HeaderCtaStaticTests(unittest.TestCase):
     def test_header_is_in_sync_on_every_page(self):
         on = json.loads((ROOT / "campaign/uk-fam-trip.json").read_text())["enabled"]
         pages = site_header_cta.pages()
-        self.assertGreater(len(pages), 100)
+        self.assertGreater(len(pages), 90)  # 98 after the COP31 cluster was retired (Dec 2026)
         for path in pages:
             source = open(path, encoding="utf-8").read()
             current = os.path.relpath(path, ROOT) == "agency-fam-trip-2027/index.html"

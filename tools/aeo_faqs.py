@@ -101,7 +101,7 @@ def event_faqs(text):
     """Questions answered from the event page's own facts."""
     name = plain(re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S).group(1))
     source = re.search(r'Official event source: <a[^>]*href="([^"]+)"', text)
-    overview = re.search(r"<h2>Event Overview</h2>\s*<p>(.*?)</p>", text, re.S)
+    overview = re.search(r"<h2>[^<]*Event Overview</h2>\s*<p>(.*?)</p>", text, re.S)
     facts = dict((plain(k), plain(v)) for k, v in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", text, re.S))
     faqs = []
     if facts.get("Dates"):
@@ -125,13 +125,13 @@ def event_faqs(text):
     return faqs
 
 
-def faq_html(faqs):
+def faq_html(faqs, heading="Frequently Asked Questions"):
     items = "".join('<div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (html.escape(q), html.escape(a))
                     for q, a in faqs)
-    return ("    %s\n    <section class=\"page-section\" id=\"faq\">\n      <h2>Frequently Asked Questions</h2>\n"
+    return ("    %s\n    <section class=\"page-section\" id=\"faq\">\n      <h2>%s</h2>\n"
             "      <div class=\"faq-list\">%s</div>\n"
             "      <p class=\"reviewed-note\">Last updated: <time datetime=\"%s\">%s</time></p>\n"
-            "    </section>\n    %s\n") % (BEGIN, items, TODAY[0], TODAY[1], END)
+            "    </section>\n    %s\n") % (BEGIN, heading, items, TODAY[0], TODAY[1], END)
 
 
 def faq_schema(rel, faqs):
@@ -151,6 +151,9 @@ BEFORE = ["Related Events", "Source &amp; Verification", "Relevant Selected Work
 
 def apply(rel, faqs):
     text = read(rel)
+    # Keep a keyword-specific FAQ heading set by seo_copy_dec2026.py (e.g. "WTM London FAQ").
+    kept = re.search(re.escape(BEGIN) + r'\s*<section class="page-section" id="faq">\s*<h2>([^<]+)</h2>', text)
+    heading_text = kept.group(1) if kept else "Frequently Asked Questions"
     for b, e in ((BEGIN, END), (LD_BEGIN, LD_END)):
         text = re.sub(r"[ \t]*" + re.escape(b) + r".*?" + re.escape(e) + r"\n", "", text, flags=re.S)
     for heading in BEFORE:
@@ -159,7 +162,7 @@ def apply(rel, faqs):
             break
     else:
         raise SystemExit("No insertion point on %s" % rel)
-    text = text[:m.start()] + faq_html(faqs) + text[m.start():]
+    text = text[:m.start()] + faq_html(faqs, heading_text) + text[m.start():]
     text = text.replace("</head>", faq_schema(rel, faqs) + "</head>", 1)
     write(rel, text)
 
