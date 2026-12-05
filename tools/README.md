@@ -22,6 +22,7 @@ All scripts are idempotent: re-running them is a no-op when nothing changed.
 | `python3 tools/related_services.py` | "Related Services" link block on 36 commercial pages (see `TARGETS`); anchor text = the target's primary keyword. Re-run after `market_pages_build.py` (it rebuilds `/dmc-turkey-uk-agencies/`). |
 | `python3 tools/llms_full_build.py` | Regenerates `llms-full.txt` from the published English pages. Run after any content change; a test fails if it is stale. |
 | `python3 tools/notfound_build.py` | Writes `/404.html` (noindex) with the site header/footer. |
+| `python3 tools/de_pages_build.py` | Nine German service pages under `/de/` (transfer, DMC Antalya, MICE, incentives, group travel, corporate events, Belek, white-label, Antalya costs), chosen by Semrush "de" volume. German chrome is taken from `/de/dmc-tuerkei/`; writes reciprocal hreflang into the English originals (`<!-- hreflang:begin/end -->`) and the link block on the hub. Run `sitemaps.py` afterwards for new pages. Copy should get a native-speaker review. Do **not** re-run `market_pages_build.py` blindly: it rebuilds the hub/UK page without the later post-processing (icons, footer, CTA). Tested by `tests/test_german_pages.py`. |
 | `python3 tools/seo_copy_dec2026.py` | Record of the December 2026 Semrush-led title/description/H1/H2 changes; idempotent. |
 
 ## COP31 retired (December 2026)

@@ -424,8 +424,8 @@ def render_de():
         "      <h2>Unsere Zielorte</h2>",
         "      " + cards([
             ('<a href="/destinations/istanbul/">Istanbul</a>', "Meetings, Konferenzen, Firmenevents, Incentives und Premium-Gruppen."),
-            ('<a href="/destinations/antalya/">Antalya</a>', "Große Gruppen, Konferenzen, Incentives, Resorts und Corporate Hospitality."),
-            ('<a href="/destinations/belek/">Belek</a>', "Resort-Meetings, Konferenzen, Golf-Incentives und große Unterkunftsbedarfe."),
+            ('<a href="/de/dmc-antalya/">Antalya</a>', "Große Gruppen, Konferenzen, Incentives, Resorts und Corporate Hospitality."),
+            ('<a href="/de/dmc-belek/">Belek</a>', "Resort-Meetings, Konferenzen, Golf-Incentives und große Unterkunftsbedarfe."),
             ('<a href="/destinations/cappadocia/">Kappadokien</a>', "Incentives, Führungsgruppen und besondere Erlebnisprogramme."),
             ('<a href="/destinations/bodrum/">Bodrum</a>', "Premium-Incentives, Corporate Hospitality und private Gruppen."),
         ]),

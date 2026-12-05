@@ -27,6 +27,7 @@ PAGES = [
     "/event-staff-antalya/", "/antalya-event-production/", "/selected-works/",
     "/insights/", "/event-costs/", "/request-proposal/", "/contact/", "/about/",
     "/de/dmc-tuerkei/", "/cs/dmc-turecko/",
+    "/de/antalya-flughafen-transfer/", "/de/dmc-antalya/", "/de/mice-tuerkei/", "/de/eventkosten-antalya/",
 ]
 
 
@@ -81,7 +82,7 @@ class SmokeTests(unittest.TestCase):
                 self.assertEqual(errors, [])
 
     def test_no_horizontal_scroll_on_phones(self):
-        for path in ("/", "/destinations/antalya/", "/dmc-turkey/", "/mice-turkey/"):
+        for path in ("/", "/destinations/antalya/", "/dmc-turkey/", "/mice-turkey/", "/de/antalya-flughafen-transfer/"):
             with self.subTest(path=path):
                 page, _, _ = self.open(path, width=375)
                 self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 375)
