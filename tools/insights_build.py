@@ -50,6 +50,12 @@ MONTHS = {
            "November", "December"],
     "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
            "November", "Dezember"],
+    "pl": ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień",
+           "październik", "listopad", "grudzień"],
+}
+MONTHS_GENITIVE = {
+    "pl": ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września",
+           "października", "listopada", "grudnia"],
 }
 
 LANGS = {
@@ -75,11 +81,25 @@ LANGS = {
         partner=('Agentur oder Incentive-Haus? Siehe <a href="/de/white-label-dmc-tuerkei/">White-Label-DMC Türkei</a>.'),
         note="Die Zahlen stammen aus den unten genannten Quellen und wurden am angegebenen Datum geprüft; sie sind keine Daten von DMC Turkey Partner, sofern nicht anders angegeben.",
         lead="News Hub DE", english_link='<a href="/dmc-turkey/" hreflang="en" lang="en">English</a>',
+        hub_h2="Neueste Beiträge", hub_anchor='    <section class="page-section">\n      <h2>Unsere Zielorte</h2>',
+    ),
+    "pl": dict(
+        prefix="/pl/analizy/", chrome="pl/dmc-turcja/index.html",
+        crumbs=[("Strona główna", "/"), ("DMC Turcja", "/pl/dmc-turcja/")], hub_file="pl/dmc-turcja/index.html",
+        published="Opublikowano", updated="Aktualizacja", sources_h="Źródła", faq_h="Najczęstsze pytania",
+        cta_h="Planują Państwo wyjazd firmowy lub event w Turcji?",
+        cta_p="Prosimy podać termin, wielkość grupy i destynację. Odpowiadamy w ciągu 24 godzin, a szczegółową ofertę przesyłamy w ciągu 3–5 dni roboczych.",
+        cta_btn=("Wyślij zapytanie", "/pl/dmc-turcja/#zapytanie"),
+        partner=('Agencja lub organizator incentive? Zob. <a href="/pl/white-label-dmc-turcja/">white-label DMC w Turcji</a>.'),
+        note="Liczby pochodzą z wymienionych niżej źródeł i zostały sprawdzone we wskazanym dniu; nie są danymi DMC Turkey Partner, chyba że zaznaczono inaczej.",
+        lead="News Hub PL", english_link='<a href="/dmc-turkey/" hreflang="en" lang="en">English</a>',
+        hub_h2="Najnowsze artykuły", hub_anchor='    <section class="page-section">\n      <h2>Najczęstsze pytania</h2>',
     ),
 }
 
 HUB_MARKERS = {"en": ("<!-- news-hub:begin -->", "<!-- news-hub:end -->"),
-               "de": ("<!-- news-hub-de:begin -->", "<!-- news-hub-de:end -->")}
+               "de": ("<!-- news-hub-de:begin -->", "<!-- news-hub-de:end -->"),
+               "pl": ("<!-- news-hub-pl:begin -->", "<!-- news-hub-pl:end -->")}
 
 
 # --- loading and validation ----------------------------------------------------
@@ -182,6 +202,8 @@ def validate(spec, allowed, blocked):
 
 def human_date(iso, lang):
     d = date.fromisoformat(iso)
+    if lang in MONTHS_GENITIVE:
+        return "%d %s %d" % (d.day, MONTHS_GENITIVE[lang][d.month - 1], d.year)
     return "%d %s %d" % (d.day, MONTHS[lang][d.month - 1], d.year) if lang == "en" else \
         "%d. %s %d" % (d.day, MONTHS[lang][d.month - 1], d.year)
 
@@ -313,9 +335,9 @@ def update_hub(lang, specs):
             anchor = text.index('<div class="card-grid">', text.index("<h2>Latest Insights</h2>")) + len('<div class="card-grid">\n')
             text = text[:anchor] + "        %s\n%s        %s\n" % (begin, cards, end) + text[anchor:]
         else:
-            block = ('    %s\n    <section class="page-section">\n      <h2>Neueste Beiträge</h2>\n'
-                     '      <div class="card-grid">\n%s      </div>\n    </section>\n    %s\n') % (begin, cards, end)
-            anchor = text.index("    <section class=\"page-section\">\n      <h2>Unsere Zielorte</h2>")
+            block = ('    %s\n    <section class="page-section">\n      <h2>%s</h2>\n'
+                     '      <div class="card-grid">\n%s      </div>\n    </section>\n    %s\n') % (begin, LANGS[lang]["hub_h2"], cards, end)
+            anchor = text.index(LANGS[lang]["hub_anchor"])
             text = text[:anchor] + block + text[anchor:]
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(text)

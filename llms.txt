@@ -62,6 +62,18 @@
 - [DMC Belek](https://dmcturkeypartner.com/de/dmc-belek/): German version of https://dmcturkeypartner.com/destinations/belek/
 - [White-Label-DMC Türkei](https://dmcturkeypartner.com/de/white-label-dmc-tuerkei/): German version of https://dmcturkeypartner.com/white-label-dmc-turkey/
 - [Eventkosten Antalya](https://dmcturkeypartner.com/de/eventkosten-antalya/): German version of https://dmcturkeypartner.com/event-costs/antalya/
+- [DMC Turcja (Polski)](https://dmcturkeypartner.com/pl/dmc-turcja/): Polish-language overview of DMC services, destinations, flights from Poland and budget references.
+- [Wyjazdy integracyjne](https://dmcturkeypartner.com/pl/wyjazdy-integracyjne-turcja/): Polish page on corporate team trips (wyjazdy integracyjne) to Türkiye: destinations, scope and budgets.
+- [Wyjazdy motywacyjne](https://dmcturkeypartner.com/pl/wyjazdy-motywacyjne-turcja/): Polish version of https://dmcturkeypartner.com/incentive-travel-turkey/
+- [Eventy firmowe](https://dmcturkeypartner.com/pl/eventy-firmowe-turcja/): Polish version of https://dmcturkeypartner.com/corporate-events-turkey/
+- [MICE Turcja](https://dmcturkeypartner.com/pl/mice-turcja/): Polish version of https://dmcturkeypartner.com/mice-turkey/
+- [Wyjazdy grupowe](https://dmcturkeypartner.com/pl/wyjazdy-grupowe-turcja/): Polish version of https://dmcturkeypartner.com/group-travel-turkey/
+- [DMC Antalya](https://dmcturkeypartner.com/pl/dmc-antalya/): Polish version of https://dmcturkeypartner.com/destinations/antalya/
+- [Transfer z lotniska Antalya](https://dmcturkeypartner.com/pl/transfer-lotnisko-antalya/): Polish version of https://dmcturkeypartner.com/antalya-airport-transfers-group-transport/
+- [Koszty eventów Antalya](https://dmcturkeypartner.com/pl/koszty-eventow-antalya/): Polish version of https://dmcturkeypartner.com/event-costs/antalya/
+- [DMC Kapadocja](https://dmcturkeypartner.com/pl/dmc-kapadocja/): Polish version of https://dmcturkeypartner.com/destinations/cappadocia/
+- [DMC Bodrum](https://dmcturkeypartner.com/pl/dmc-bodrum/): Polish version of https://dmcturkeypartner.com/destinations/bodrum/
+- [White-label DMC](https://dmcturkeypartner.com/pl/white-label-dmc-turcja/): Polish version of https://dmcturkeypartner.com/white-label-dmc-turkey/
 - [DMC Turecko (Čeština)](https://dmcturkeypartner.com/cs/dmc-turecko/): Czech-language overview of DMC services, destinations, budget references and how a project runs, for Czech travel agencies and MICE planners.
 - [Venue Sourcing](https://dmcturkeypartner.com/services/venue-sourcing/)
 - [Event Production](https://dmcturkeypartner.com/services/event-production/)
@@ -81,6 +93,8 @@
 
 ## Guides & Insights
 <!-- news-hub:begin -->
+- [Lotnisko w Stambule znów największe w Europie: co ruch z października 2026 oznacza dla wyjazdów grupowych](https://dmcturkeypartner.com/pl/analizy/lotnisko-stambul-pazdziernik-2026-wyjazdy-grupowe/): Lotnisko w Stambule pozostało w październiku największym w Europie (7,52 mln pasażerów), a Sabiha Gökçen urosło o 5,6%. Co to oznacza dla przelotów grup.
+- [Turcja, dane turystyczne za październik 2026: co oznaczają dla wyjazdów firmowych i MICE](https://dmcturkeypartner.com/pl/analizy/turcja-dane-turystyczne-pazdziernik-2026-organizatorzy-grup/): W październiku liczba zagranicznych turystów spadła o 5,2% rok do roku, ale Antalya przyjęła 1,9 mln gości. Co to oznacza dla grup na 2027 rok.
 - [Istanbul Airport Is Europe's Busiest Again: What October 2026 Traffic Means for Group Travel](https://dmcturkeypartner.com/insights/istanbul-airport-europe-busiest-october-2026-group-travel/): Istanbul Airport stayed Europe's busiest in October with 7.52 million passengers, while Sabiha Gökçen grew 5.6%. What it means for flying groups to Türkiye.
 - [Türkiye Tourism Data, October 2026: What It Means for Group and MICE Planners](https://dmcturkeypartner.com/insights/turkiye-tourism-data-october-2026-group-planners/): October arrivals fell 5.2% year on year, but Antalya still received 1.9 million foreign visitors. What the figures mean for groups booking 2027.
 - [Flughafen Istanbul wieder Europas größter: Was der Oktober 2026 für Gruppenreisen bedeutet](https://dmcturkeypartner.com/de/einblicke/flughafen-istanbul-oktober-2026-gruppenreisen/): Der Flughafen Istanbul blieb im Oktober mit 7,52 Millionen Passagieren Europas größter, Sabiha Gökçen wuchs um 5,6 %. Was das für Gruppenflüge in die Türkei bedeutet.

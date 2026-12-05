@@ -2,7 +2,7 @@
 
 Checks the things that make a translated page work for search and for the
 visitor: German language and SEO fields, reciprocal hreflang with the English
-original, German menu pointing at German pages, the proposal form, links from
+original (and every other translation in tools/hreflang_clusters.py), German menu pointing at German pages, the proposal form, links from
 the /de/dmc-tuerkei/ hub, sitemap listing, and that rebuilding changes nothing.
 """
 
@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import de_pages_build as de  # noqa: E402
+import hreflang_clusters as hc  # noqa: E402
 import seo_audit  # noqa: E402
 
 SITE = "https://dmcturkeypartner.com"
@@ -48,7 +49,9 @@ class GermanPages(unittest.TestCase):
     def test_hreflang_is_reciprocal_with_english(self):
         for p in de.PAGES:
             with self.subTest(page=p["path"]):
-                expected = {"de": p["path"], "en": p["en"], "x-default": p["en"]}
+                expected = dict(hc.cluster_of(p["path"]), **{"x-default": p["en"]})
+                self.assertEqual(expected["de"], p["path"])
+                self.assertEqual(expected["en"], p["en"])
                 self.assertEqual(alternates(read(p["path"])), expected)
                 self.assertEqual(alternates(read(p["en"])), expected)
 

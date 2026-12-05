@@ -38,6 +38,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import ROOT, table  # noqa: E402
+import hreflang_clusters as hc  # noqa: E402
 import market_pages_build as mp  # noqa: E402
 
 UPDATED_ISO = "2026-12-05"
@@ -103,11 +104,8 @@ def chrome():
 # --- page parts ------------------------------------------------------------------
 
 def hreflang(de, en):
-    return "\n".join([
-        '  <link rel="alternate" hreflang="de" href="%s%s">' % (SITE, de),
-        '  <link rel="alternate" hreflang="en" href="%s%s">' % (SITE, en),
-        '  <link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, en),
-    ])
+    """Full cluster from tools/hreflang_clusters.py (de, en and any other translation)."""
+    return hc.block(de).rstrip("\n")
 
 
 def schema(p, crumbs):
@@ -758,15 +756,7 @@ PAGES.append(dict(
 
 def patch_english(en, de):
     path = os.path.join(ROOT, en.strip("/"), "index.html")
-    text = _read(path)
-    text = re.sub(r"[ \t]*" + re.escape(HB) + r".*?" + re.escape(HE) + r"\n", "", text, flags=re.S)
-    block = "  %s\n%s\n  %s\n" % (HB, "\n".join([
-        '  <link rel="alternate" hreflang="en" href="%s%s">' % (SITE, en),
-        '  <link rel="alternate" hreflang="de" href="%s%s">' % (SITE, de),
-        '  <link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, en),
-    ]), HE)
-    m = re.search(r'[ \t]*<link rel="canonical"[^>]*>\n', text)
-    text = text[: m.end()] + block + text[m.end():]
+    text = hc.apply(_read(path), en)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(text)
 

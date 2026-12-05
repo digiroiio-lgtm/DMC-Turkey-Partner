@@ -9,8 +9,8 @@ almak = PR'ı birleştirmek (insan onayı). Hiçbir şey otomatik yayınlanmaz.
 
 | Takvim | Ne üretir |
 | --- | --- |
-| Haftalık (Salı) | 1 haber analizi (EN + DE) — son 7 günün en önemli gelişmesi |
-| Aylık (ayın 2'si) | 1 veri rehberi (EN + DE) — resmi aylık turizm verisi + eski yazılardaki rakamların kontrolü |
+| Haftalık (Salı) | 1 haber analizi (EN + DE + PL) — son 7 günün en önemli gelişmesi |
+| Aylık (ayın 2'si) | 1 veri rehberi (EN + DE + PL) — resmi aylık turizm verisi + eski yazılardaki rakamların kontrolü |
 | Günlük | Kullanılmıyor: günlük yapay zekâ yazısı "ince içerik" riski taşır; tarama haftalık çalışmanın içinde yapılır |
 
 ---
@@ -76,6 +76,11 @@ API key for `api.tavily.com`; never write a key into the repository.
    (partner intent).
 6. Write the German spec with the same `key` (`lang: "de"`, German slug,
    German number formats in `facts[*].value`, links to `/de/` pages).
+   Then the Polish spec, same `key` (`lang: "pl"`, Polish slug, type
+   `Analiza`, Polish number formats such as `5,4 mln`, `5,2%`, `933 165`,
+   `51,3 mld USD`, Polish month names in source dates, links to `/pl/` pages,
+   e.g. `/pl/dmc-turcja/`, `/pl/mice-turcja/`). Articles go to `/pl/analizy/…`
+   and are listed on `/pl/dmc-turcja/`.
 7. Build and check:
    ```
    python3 tools/insights_build.py --check
@@ -83,7 +88,7 @@ API key for `api.tavily.com`; never write a key into the repository.
    python3 tools/sitemaps.py
    python3 tools/llms_full_build.py
    python3 tools/seo_audit.py
-   cd tests && python3 -m unittest test_insights_hub test_seo_structure test_german_pages
+   cd tests && python3 -m unittest test_insights_hub test_seo_structure test_german_pages test_polish_pages
    ```
 8. Branch `claude/news-hub-YYYY-MM-DD` from `main`, commit, push, open a
    **draft** PR titled `News hub: <headline>` with a table of every fact, its

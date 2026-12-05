@@ -33,7 +33,7 @@ def site_text():
     out = []
     for f in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
         rel = os.path.relpath(f, ROOT)
-        if rel.startswith(("insights/", "de/einblicke/", "tests", "tools", "node_modules")):
+        if rel.startswith(("insights/", "de/einblicke/", "pl/analizy/", "tests", "tools", "node_modules")):
             continue
         with open(f, encoding="utf-8") as handle:
             out.append(handle.read())
@@ -137,7 +137,7 @@ class InsightsHub(unittest.TestCase):
     def test_rebuild_is_idempotent(self):
         files = [os.path.join(ROOT, ib.path_of(s).strip("/"), "index.html") for s in self.specs]
         files += [os.path.join(ROOT, f) for f in ("llms.txt", "sitemap-insights.xml", "insights/index.html",
-                                                   "de/dmc-tuerkei/index.html")]
+                                                   "de/dmc-tuerkei/index.html", "pl/dmc-turcja/index.html")]
 
         def content(f):
             with open(f, encoding="utf-8") as handle:
