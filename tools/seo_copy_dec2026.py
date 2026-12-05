@@ -75,6 +75,23 @@ CHANGES = [
     ("privacy-policy", '  <script type="application/ld+json">\n  {"@context":"https://schema.org","@graph":[{"@type":"Organization"',
      '  <script type="application/ld+json">\n  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dmcturkeypartner.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://dmcturkeypartner.com/privacy-policy/"}]}\n  </script>\n'
      '  <script type="application/ld+json">\n  {"@context":"https://schema.org","@graph":[{"@type":"Organization"', False),
+    # ---- trade-show pages: generic H2s -> the keywords they rank for (Semrush UK/US, Dec 2026)
+    ('events/wtm-london-2026', '<h2>Event Overview</h2>', '<h2>WTM London 2026 at ExCeL London: Event Overview</h2>', False),
+    ('events/wtm-london-2026', '<h2>Who Attends</h2>', '<h2>Who Attends World Travel Market London</h2>', False),
+    ('events/wtm-london-2026', '<h2>Why This Event Matters</h2>', '<h2>Why WTM London Matters for MICE and Travel Buyers</h2>', False),
+    ('events/wtm-london-2026', '<h2>What MICE Professionals Should Know</h2>', '<h2>WTM London Tips for MICE Professionals</h2>', False),
+    ('events/wtm-london-2026', '<h2>Frequently Asked Questions</h2>', '<h2>WTM London FAQ</h2>', False),
+    ('events/ibtm-world-2026', '<h2>Event Overview</h2>', '<h2>IBTM World Barcelona 2026: Event Overview</h2>', False),
+    ('events/ibtm-world-2026', '<h2>Who Attends</h2>', '<h2>Who Attends IBTM World</h2>', False),
+    ('events/ibtm-world-2026', '<h2>Why This Event Matters</h2>', '<h2>Why IBTM World Matters for MICE Buyers</h2>', False),
+    ('events/ibtm-world-2026', '<h2>What MICE Professionals Should Know</h2>', '<h2>IBTM World Tips for MICE Professionals</h2>', False),
+    ('events/ibtm-world-2026', '<h2>Frequently Asked Questions</h2>', '<h2>IBTM World FAQ</h2>', False),
+    ('events/itb-berlin-2026', '<h2>Event Overview</h2>', '<h2>ITB Berlin 2026: Official Dates and Event Overview</h2>', False),
+    ('events/itb-berlin-2026', '<h2>Who Attends</h2>', '<h2>Who Attends ITB Berlin</h2>', False),
+    ('events/itb-berlin-2026', '<h2>Why This Event Matters</h2>', '<h2>Why ITB Berlin Matters for MICE Buyers</h2>', False),
+    ('events/itb-berlin-2026', '<h2>What MICE Professionals Should Know</h2>', '<h2>ITB Berlin Tips for MICE Professionals</h2>', False),
+    ('events/itb-berlin-2026', '<h2>Frequently Asked Questions</h2>', '<h2>ITB Berlin FAQ</h2>', False),
+    ('events/imex-frankfurt', '<h2>Frequently Asked Questions</h2>', '<h2>IMEX Frankfurt FAQ</h2>', False),
 ]
 
 
