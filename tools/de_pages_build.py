@@ -782,7 +782,8 @@ def patch_hub():
              '      <p class="cluster-links">%s</p>\n    </section>\n    %s\n') % (LB, links, LE)
     for en, de in (("/destinations/antalya/", "/de/dmc-antalya/"), ("/destinations/belek/", "/de/dmc-belek/")):
         text = text.replace('<h3><a href="%s">' % en, '<h3><a href="%s">' % de)
-    anchor = text.index('    <section class="page-section">\n      <h2>Unsere Zielorte</h2>')
+    news = "    <!-- news-hub-de:begin -->"  # tools/insights_build.py block stays after this one
+    anchor = text.index(news) if news in text else text.index('    <section class="page-section">\n      <h2>Unsere Zielorte</h2>')
     text = text[:anchor] + block + text[anchor:]
     with open(HUB_FILE, "w", encoding="utf-8") as handle:
         handle.write(text)

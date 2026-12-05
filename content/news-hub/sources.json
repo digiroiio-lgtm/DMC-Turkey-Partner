@@ -1,0 +1,49 @@
+{
+  "_note": "Tavily news hub configuration. Read by the scheduled news-hub runs (see docs/news-hub.md) and enforced by tools/insights_build.py and tests/test_insights_hub.py. Only domains listed under 'allowed' may be cited as a source in a published article.",
+  "allowed": {
+    "official": [
+      "ktb.gov.tr", "yigm.ktb.gov.tr", "tuik.gov.tr", "data.tuik.gov.tr", "dhmi.gov.tr", "tga.gov.tr",
+      "goturkiye.com", "antalya.bel.tr", "antalya.gov.tr", "ibb.istanbul", "tcmb.gov.tr",
+      "gov.uk", "auswaertiges-amt.de", "untourism.int", "unwto.org", "europa.eu", "ec.europa.eu"
+    ],
+    "news": [
+      "aa.com.tr", "dailysabah.com", "hurriyetdailynews.com", "trtworld.com", "reuters.com", "bloomberg.com",
+      "independent.co.uk", "theguardian.com", "bbc.co.uk", "bbc.com", "dw.com", "turkishminute.com",
+      "turizmguncel.com", "turizmajansi.com", "turizmdebusabah.com", "tourexpi.com"
+    ],
+    "industry": [
+      "iccaworld.org", "skift.com", "meetings.skift.com", "travelweekly.co.uk", "ttgmedia.com", "m-i-t.co.uk",
+      "cimeuropa.com", "meetingsnet.com", "eventindustrynews.com", "conference-news.co.uk", "tourism-review.com",
+      "fvw.de", "tw-media.com", "micebook.de", "boardingarea.com", "aviationweek.com", "simpleflying.com",
+      "turkishairlines.com", "investor.turkishairlines.com", "sunexpress.com", "fraport.com", "antalya-airport.aero",
+      "tav.aero", "istairport.com", "imex-frankfurt.com", "ibtmworld.com", "wtm.com", "itb.com"
+    ]
+  },
+  "blocked": ["facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com", "linkedin.com",
+              "pinterest.com", "reddit.com", "quora.com", "medium.com"],
+  "themes": [
+    {"id": "tourism-data", "why": "Official arrivals, revenue and source-market figures: the base of every data article.",
+     "queries": ["Türkiye foreign visitors official figures {month} {year}", "Antalya foreign tourist arrivals {year}",
+                 "Istanbul tourist arrivals {year} ministry", "Türkiye tourism revenue {year} TurkStat"]},
+    {"id": "air-access", "why": "New routes and capacity to AYT/IST/SAW/BJV decide group feasibility and cost.",
+     "queries": ["new flights to Antalya {year}", "Turkish Airlines new routes {year}", "SunExpress summer {next_year} routes Germany",
+                 "Antalya Airport passenger traffic {year}"]},
+    {"id": "mice-industry", "why": "Congress, incentive and event-industry news involving Türkiye.",
+     "queries": ["Türkiye congress tourism {year}", "Istanbul congress ICCA ranking", "incentive travel Turkey {year}",
+                 "Antalya congress center events {year}"]},
+    {"id": "hotels-venues", "why": "Openings and renovations change the supply planners can book.",
+     "queries": ["new hotel opening Antalya {year}", "Belek resort opening {next_year}", "Istanbul convention hotel opening {year}"]},
+    {"id": "travel-advice", "why": "Government travel advice that buyers check before committing a group.",
+     "queries": ["FCDO travel advice Turkey update", "Auswärtiges Amt Türkei Reisehinweise"]},
+    {"id": "buyer-intent", "why": "Signals of what corporate buyers and agencies are asking for (topics only, never named individuals).",
+     "queries": ["corporate incentive trip destinations {next_year} trends", "MICE buyers destination trends {next_year}",
+                 "incentive travel trends {next_year} Europe"]},
+    {"id": "partner-intent", "why": "What agencies look for in a DMC partner: topics for partner-facing guides.",
+     "queries": ["how agencies choose a DMC", "DMC partnership trends {year}", "white label DMC agencies"]}
+  ],
+  "cadence": {
+    "weekly": "One news-analysis article (EN) from the past 7 days, translated to DE, as a draft pull request.",
+    "monthly": "One data guide (EN + DE) from official monthly figures, plus a review of older articles' figures.",
+    "daily": "Not used: daily AI-written posts risk thin, repetitive content. Collection happens inside the weekly run."
+  }
+}
