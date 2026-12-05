@@ -26,6 +26,13 @@ The rest of this file is the instruction set for the scheduled runs.
 | `tools/insights_build.py` | Validates (fact lock) and renders specs; updates hubs, `sitemap-insights.xml`, `llms.txt` |
 | `tests/test_insights_hub.py` | Enforces the rules below |
 
+## Tavily access
+
+Use the Tavily MCP tools (`tavily_search`, `tavily_extract`) when the session
+has them. Scheduled sessions usually do not: use `tools/tavily_client.py`
+(`search`, `extract`, `theme <id>`). The environment's network proxy adds the
+API key for `api.tavily.com`; never write a key into the repository.
+
 ## Rules (non-negotiable)
 
 1. **Figures are fact-locked.** Every number from outside the site is a `facts`
