@@ -1,0 +1,76 @@
+{
+  "key": "2026-12-istanbul-airport-october-traffic",
+  "lang": "en",
+  "slug": "istanbul-airport-europe-busiest-october-2026-group-travel",
+  "type": "News Analysis",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "title": "Istanbul Airport Tops Europe in October 2026: Group Impact",
+  "description": "Istanbul Airport handled {{ist_oct}} passengers in October 2026, Europe's busiest. What the air data means for group, MICE and incentive planners.",
+  "h1": "Istanbul Airport Is Europe's Busiest Again: What October 2026 Traffic Means for Group Travel",
+  "crumb": "Istanbul Airport October 2026",
+  "card": "Istanbul Airport stayed Europe's busiest in October with {{ist_oct}} passengers, while Sabiha Gökçen grew {{saw_change}}. What it means for flying groups to Türkiye.",
+  "lede": "Istanbul Airport remained Europe's busiest airport in October 2026 with {{ist_oct}} passengers, according to the airport association ACI Europe, even though traffic slipped {{ist_oct_change}} from a year earlier. Istanbul's second airport, Sabiha Gökçen, grew {{saw_change}}. For agencies and corporate planners, the figures matter less as a ranking than as a guide to how easily, and from where, a group can reach Türkiye in 2027.",
+  "facts": {
+    "ist_oct": {"value": "7.52 million", "claim": "Passengers at Istanbul Airport in October 2026 (busiest in Europe, ACI Europe)", "source": "hdn-ist-oct"},
+    "ist_oct_change": {"value": "1.2%", "claim": "Year-on-year decline in Istanbul Airport passengers, October 2026", "source": "hdn-ist-oct"},
+    "lhr_oct": {"value": "7.30 million", "claim": "Passengers at London Heathrow in October 2026 (second in Europe)", "source": "hdn-ist-oct"},
+    "saw_oct": {"value": "4.69 million", "claim": "Passengers at Istanbul Sabiha Gökçen Airport in October 2026", "source": "hdn-ist-oct"},
+    "saw_change": {"value": "5.6%", "claim": "Year-on-year growth at Sabiha Gökçen, October 2026", "source": "hdn-ist-oct"},
+    "eu_change": {"value": "1.9%", "claim": "Growth in passenger traffic across European airports, October 2026", "source": "hdn-ist-oct"},
+    "tr_change": {"value": "0.4%", "claim": "Decline in passenger traffic at Turkish airports, October 2026", "source": "hdn-ist-oct"},
+    "ist_ytd": {"value": "71.97 million", "claim": "Istanbul Airport passengers, January–October 2026 (DHMİ data)", "source": "hdn-ist-oct"},
+    "ist_ytd_prev": {"value": "70.83 million", "claim": "Istanbul Airport passengers, January–October 2025 (DHMİ data)", "source": "hdn-ist-oct"},
+    "ist_intl": {"value": "56.97 million", "claim": "International passengers at Istanbul Airport, January–October 2026 (nearly four-fifths of traffic)", "source": "hdn-ist-oct"},
+    "aya_2026": {"value": "just below 16 million", "claim": "Antalya arrivals for 2026 as expected by the AKTOB hoteliers' association president (an estimate)", "source": "hdn-antalya-winter"},
+    "uk_early": {"value": "about 15%", "claim": "Fall in British early bookings for Antalya 2027 at World Travel Market, November 2026 (AKTOB)", "source": "hdn-antalya-winter"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "hdn-ist-oct", "name": "Hürriyet Daily News, \"Istanbul Airport leads Europe in October passenger traffic\", citing ACI Europe and State Airports Authority (DHMİ) data",
+     "url": "https://www.hurriyetdailynews.com/istanbul-airport-leads-europe-in-october-passenger-traffic-230148",
+     "published": "4 December 2026", "accessed": "2026-12-05"},
+    {"id": "hdn-antalya-winter", "name": "Hürriyet Daily News with Anadolu Agency, \"Antalya hotels expect busy Christmas, New Year season\"",
+     "url": "https://www.hurriyetdailynews.com/antalya-hotels-expect-busy-christmas-new-year-season-230156",
+     "published": "5 December 2026", "accessed": "2026-12-05"}
+  ],
+  "sections": [
+    {"h2": "Istanbul Airport Passenger Numbers: October 2026",
+     "list": [
+       "Istanbul Airport: {{ist_oct}} passengers in October, down {{ist_oct_change}} year on year, still ahead of London Heathrow ({{lhr_oct}}).",
+       "Istanbul Sabiha Gökçen: {{saw_oct}} passengers, up {{saw_change}}, one of the fastest-growing large airports in Europe.",
+       "Across Europe, airport traffic rose {{eu_change}} in October; Turkish airports as a whole recorded a {{tr_change}} decline.",
+       "January–October 2026: Istanbul Airport handled {{ist_ytd}} passengers, compared with {{ist_ytd_prev}} a year earlier, of which {{ist_intl}} flew on international routes."
+     ]},
+    {"h2": "Why Turkish Air Traffic Dipped While Europe Grew",
+     "paragraphs": [
+       "ACI Europe linked the slight decline in Türkiye to its airports' exposure to Middle Eastern markets and to domestic economic pressures. That fits the wider picture of a softer tourism year after a record one: the dip is small, and the year-to-date total at Istanbul Airport is still higher than in the same period of 2025.",
+       "The more telling detail for planners is the split between Istanbul's two airports. The main hub, dominated by Turkish Airlines and long-haul transfer traffic, held its volume, while Sabiha Gökçen on the Asian side, where low-cost and point-to-point carriers concentrate, kept growing. Both airports matter for groups, but for different reasons."
+     ]},
+    {"h2": "What This Means for Group and MICE Planning in Istanbul",
+     "paragraphs": [
+       "For an incentive or conference, air access is usually the first feasibility test: can every delegate arrive on the same day without a long connection? Istanbul Airport's position as Europe's busiest hub, with international routes making up nearly four-fifths of its traffic, means that delegates from most European cities, the Gulf, Central Asia and North America can reach Istanbul directly or with one connection on the same carrier. That makes multi-country groups and dealer meetings easier to assemble than in many competing European cities.",
+       "Sabiha Gökçen's growth is a cost lever rather than a headline. For price-sensitive groups from Europe, flights into the Asian side can lower air costs, but they change the ground plan: transfer times to hotels in the historic peninsula, Taksim or the Bosphorus shore differ sharply between the two airports, and coaches must be planned for the right side of the city. We plan arrival transfers per airport and per flight wave rather than as one block.",
+       "A busy hub also brings practical pressure. Large arrival waves, long walking distances and busy forecourts mean groups need meet-and-greet staff inside the terminal, clear meeting points and buffer time before the first programme item, especially when a gala dinner or welcome event is planned for the arrival evening."
+     ]},
+    {"h2": "Antalya and the Resort Coast: Winter and Early 2027 Bookings",
+     "paragraphs": [
+       "On the coast, Antalya's hoteliers' association expects arrivals for 2026 to finish {{aya_2026}}, an estimate rather than an official figure. It also reported that British early bookings for 2027 were down {{uk_early}} when the industry met at World Travel Market in London, a gap it expects to be temporary. Advance reservations for next season are expected to pick up from early January and run to the end of March.",
+       "For planners this points to a clear window: resort groups for spring and autumn 2027 are best requested before the leisure early-booking peak, while hotels still have the widest choice of room blocks and meeting space."
+     ]},
+    {"h2": "Practical Steps for Booking 2027 Group Flights to Türkiye",
+     "list": [
+       "Map where your delegates fly from before choosing a city: one hub with direct routes from every origin usually beats a cheaper hotel in a harder-to-reach destination.",
+       "Price both Istanbul airports for European groups, then compare the saving against longer transfers and an extra coach.",
+       "Ask for group air quotations early for spring and autumn dates, and write option and release dates into the hotel contract.",
+       "Plan meet-and-greet staff and buffer time for arrival days at Istanbul Airport, and keep the first evening programme flexible.",
+       "Note the current government travel advice for your source market, and the date you checked it, in the client proposal."
+     ]}
+  ],
+  "faq": [
+    ["Which was Europe's busiest airport in October 2026?", "Istanbul Airport, with {{ist_oct}} passengers, ahead of London Heathrow with {{lhr_oct}}, according to ACI Europe."],
+    ["Should a group fly into Istanbul Airport or Sabiha Gökçen?", "It depends on where delegates start and where the hotel is. Istanbul Airport offers the widest network; Sabiha Gökçen often has lower fares from Europe but longer transfers to the European side. Compare total cost including ground transport."],
+    ["When should we book a 2027 group programme in Türkiye?", "For spring and autumn resort programmes, request quotations before the leisure early-booking period, which hoteliers expect to run from early January to the end of March."]
+  ],
+  "related": [["DMC Istanbul", "/destinations/istanbul/"], ["Istanbul Event Costs", "/event-costs/istanbul/"], ["MICE Turkey", "/mice-turkey/"], ["Incentive Travel Turkey", "/incentive-travel-turkey/"]]
+}
