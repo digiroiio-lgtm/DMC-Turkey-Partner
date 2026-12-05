@@ -42,7 +42,7 @@ NAV_ANCHOR = (
 
 FOOTER_ANCHOR = (
     '        <div class="site-footer__col">\n'
-    '          <h2 class="site-footer__heading">Company</h2>'
+    '          <p class="site-footer__heading">Company</p>'
 )
 
 MARKER = 'aria-controls="nav-cop31"'

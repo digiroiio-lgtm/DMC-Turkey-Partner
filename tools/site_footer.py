@@ -67,7 +67,7 @@ def render():
         )
         columns.append(
             '        <div class="site-footer__col">\n'
-            f'          <h2 class="site-footer__heading">{escape(title)}</h2>\n'
+            f'          <p class="site-footer__heading">{escape(title)}</p>\n'
             f'          <ul>\n{items}\n          </ul>\n'
             '        </div>'
         )

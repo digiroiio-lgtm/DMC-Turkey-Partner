@@ -82,7 +82,7 @@ def homepage_section():
         '      <div class="showcase-home__panel">\n'
         '        <div class="showcase-home__header">\n'
         '          <p class="showcase-home__eyebrow">Production Capabilities</p>\n'
-        '          <h2 id="showcase-home-title">What We Build</h2>\n'
+        '          <h2 id="showcase-home-title">What We Build: Event Production in Turkey</h2>\n'
         '          <p class="showcase-home__lede">Stages, LED tunnels, show lighting and venue '
         "branding — designed, built and run on site by our team across Türkiye.</p>\n"
         "        </div>\n"

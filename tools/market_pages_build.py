@@ -401,7 +401,7 @@ def render_de():
     body = "\n".join([
         crumbs_html(crumbs),
         '    <section class="page-section" data-cta-location="hero">',
-        "      <h1>DMC Türkei: Eventmanagement, Incentives und Firmenevents vor Ort</h1>",
+        "      <h1>DMC Türkei: Eventagentur für Incentives, Gruppenreisen und Firmenevents vor Ort</h1>",
         '      <p class="reviewed-note">Stand: <time datetime="2026-10">Oktober 2026</time></p>',
         '      <p class="page-section__lede">DMC Turkey Partner ist eine Destination-Management-Company mit Sitz in Antalya '
         "und seit 2006 in der Türkei tätig. Wir setzen MICE-Programme, Incentive-Reisen, Firmenevents und Gruppenreisen "

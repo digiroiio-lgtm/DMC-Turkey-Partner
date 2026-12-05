@@ -443,6 +443,9 @@ main {
 }
 
 .site-footer__heading {
+  color: var(--color-ink);
+  line-height: 1.12;
+  margin-top: 0;
   font-family: var(--font-body);
   font-size: var(--text-xs);
   font-weight: 600;
