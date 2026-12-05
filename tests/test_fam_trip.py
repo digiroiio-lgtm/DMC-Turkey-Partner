@@ -283,7 +283,7 @@ class FamTripTests(unittest.TestCase):
         expect(self.popup()).to_have_count(0)
 
     def test_never_on_landing_cop31_or_quotation_pages(self):
-        for path in (LANDING, "/cop31-antalya/", "/request-proposal/", "/contact/", "/antalya-transfer-prices/",
+        for path in (LANDING, "/request-proposal/", "/contact/", "/antalya-transfer-prices/",
                      "/off-season-events-turkey/belek/"):
             with self.subTest(path=path):
                 self.page.close()

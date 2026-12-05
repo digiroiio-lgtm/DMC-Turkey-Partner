@@ -1,71 +1,42 @@
 # Site tooling
 
 The site is hand-written static HTML with no build step. These scripts cover
-the parts that must stay identical across all 131 pages — the COP31 cluster, the
-global navigation, the entity/measurement block and the sitemaps — where
-hand-editing every file would guarantee drift.
+the parts that must stay identical across all pages — the global navigation,
+the entity/measurement block and the sitemaps — where hand-editing every file
+would guarantee drift.
 
 All scripts are idempotent: re-running them is a no-op when nothing changed.
 
-## Running it
-
-```
-python3 tools/cop31_build.py
-```
-
-Regenerates every COP31 page and then runs the nav patcher, so the whole site
-converges regardless of the order the scripts are run in. Both are idempotent.
-
-```
-python3 tools/cop31_nav.py
-```
-
-Inserts the COP31 mega menu and footer column into every `*.html` on the site.
-Safe to re-run; it skips files that already carry the menu.
-
-## Layout
+## Shared helpers
 
 | File | Purpose |
 | --- | --- |
-| `cop31_common.py` | Verified official facts, official source URLs, CTA/WhatsApp URL builders, the disclaimer |
-| `cop31_links.py` | The single source of truth for every cluster URL and its label — used by the pages, the mega menu, the footer and the sitemap |
-| `cop31_render.py` | Page shell, content helpers (`section`, `cards`, `table`, `facts`, …) and JSON-LD |
-| `cop31_pages_*.py` | Page content. Each module exports `PAGES`; the builder discovers them by glob |
-| `cop31_build.py` | Writes `<slug>/index.html` for every page |
-| `cop31_nav.py` | Patches the global nav and footer across the site |
+| `cop31_common.py` | Historical name. `SITE`, `esc()`, WhatsApp/CTA URL builders used by most builders |
+| `cop31_render.py` | Historical name. Page shell, content helpers (`section`, `cards`, `table`, …), JSON-LD, and the `HEADER`/`FOOTER` lifted from `services/event-production/index.html` |
 
-The shared header and footer are lifted at build time from
-`services/event-production/index.html`, so generated pages stay byte-identical
-to the rest of the site whenever the global chrome changes.
+## SEO checks and generators (December 2026)
 
-## Updating the facts
+| Command | What it does |
+| --- | --- |
+| `python3 tools/seo_audit.py [-v]` | Site-wide on-page/technical audit: title/description length and duplicates, one H1, H2 present, canonical, lang, hreflang reciprocity, visible breadcrumb vs BreadcrumbList, JSON-LD validity, broken links, links to redirects, orphan pages, image alt. `tests/test_seo_structure.py` fails on any error or warning. |
+| `python3 tools/related_services.py` | "Related Services" link block on 36 commercial pages (see `TARGETS`); anchor text = the target's primary keyword. Re-run after `market_pages_build.py` (it rebuilds `/dmc-turkey-uk-agencies/`). |
+| `python3 tools/llms_full_build.py` | Regenerates `llms-full.txt` from the published English pages. Run after any content change; a test fails if it is stale. |
+| `python3 tools/notfound_build.py` | Writes `/404.html` (noindex) with the site header/footer. |
+| `python3 tools/seo_copy_dec2026.py` | Record of the December 2026 Semrush-led title/description/H1/H2 changes; idempotent. |
 
-COP31 information changes as November 2026 approaches. Before bumping
-`LAST_UPDATED` in `cop31_common.py`, re-check the official sources listed in
-that file — UNFCCC for dates, venue, registration and participant logistics; the
-COP31 Türkiye Presidency for the programme. Never leave outdated registration,
-transport or programme information in place simply because it was published
-before.
+## COP31 retired (December 2026)
 
-Nothing in this cluster may assert an affiliation with UNFCCC or the official
-COP31 organising bodies. The disclaimer in `cop31_common.py` renders on every
-page.
+COP31 ran 9–20 November 2026. All COP31 pages (hub, participant guide, venue,
+hotels, event services, news hub and articles, the exhibitor insight) were
+removed and 301-redirected to permanent Antalya pages by
+`python3 tools/cop31_retire.py` (see `REDIRECTS` there). The same script
+replaced the "Antalya / COP31" mega menu with a plain Antalya dropdown
+(`<!-- antalya-nav:begin -->`), removed COP31 footer items and sitemap, and
+repoints any link that still targets a retired URL. Re-running it is safe.
 
-
-## COP31 consolidation (November 2026)
-
-The cluster went from 28 indexable evergreen pages to 10: 18 overlapping pages were folded
-into their main page (`tools/cop31_merge_map.py` lists which went where). Each
-merged page's distinctive sections now live on the target under an anchor named
-after the old slug (e.g. `/cop31-antalya-transport/#cop31-antalya-airport-transfer`),
-and the old URLs 301 to the target in `vercel.json` and `_redirects`.
-
-`python3 tools/cop31_consolidate.py` performed the migration and is a no-op once
-applied; it also maintains the "local proof" section on each COP31 page.
-
-`cop31_build.py` now refuses to run without `--force`: the HTML has been edited
-directly since October 2026, so regenerating from the page modules would revert
-that work. Port HTML changes into the modules before forcing a rebuild.
+The page generators and nav patcher for the cluster were deleted with it; some
+section ids on the Antalya service pages still start with `cop31-` because
+inbound links use them as anchors.
 
 
 ## Visual–text balance

@@ -28,7 +28,7 @@ SLUG = "production-showcase"
 URL = SITE + "/" + SLUG + "/"
 IMG = "/assets/img/showcase/"
 TITLE = "Event Production Showcase Türkiye | Stages, LED &amp; Branding"
-H1 = "Event Production Showcase"
+H1 = "Event Production Showcase: Stages, LED &amp; Branding in Türkiye"
 DESCRIPTION = (
     "Stages, LED walls, LED tunnels, registration desks, 3D lettering and venue branding "
     "built by DMC Turkey Partner for corporate events, dealer meetings and summits in "

@@ -27,12 +27,12 @@
     },
     {
       "source": "/cop31-antalya-services",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-services/:path*",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
@@ -67,52 +67,52 @@
     },
     {
       "source": "/cop31-antalya-dates",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-dates/:path*",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-program",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-program/:path*",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-registration",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-registration/:path*",
-      "destination": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-expo-center",
-      "destination": "/cop31-antalya-venue/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-expo-center/:path*",
-      "destination": "/cop31-antalya-venue/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-accommodation",
-      "destination": "/cop31-antalya-hotels/",
+      "destination": "/group-hotel-offers-turkey/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-accommodation/:path*",
-      "destination": "/cop31-antalya-hotels/",
+      "destination": "/group-hotel-offers-turkey/",
       "statusCode": 301
     },
     {
@@ -137,12 +137,12 @@
     },
     {
       "source": "/cop31-antalya-restaurants",
-      "destination": "/cop31-antalya-participant-guide/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-restaurants/:path*",
-      "destination": "/cop31-antalya-participant-guide/",
+      "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
@@ -674,6 +674,191 @@
       "source": "/cop31-last-minute-services/:path*",
       "destination": "/last-minute-event-services-antalya/",
       "permanent": true
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-expo-preparations",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-expo-preparations/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-expo-preparations/:path*",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-blue-zone-green-zone-exhibitor-guide",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-blue-zone-green-zone-exhibitor-guide/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-blue-zone-green-zone-exhibitor-guide/:path*",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-hotels-accommodation-update",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-hotels-accommodation-update/",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-hotels-accommodation-update/:path*",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-transport-infrastructure-update",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-transport-infrastructure-update/",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-antalya-transport-infrastructure-update/:path*",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-thematic-days-programme",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-thematic-days-programme/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/cop31-thematic-days-programme/:path*",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news",
+      "destination": "/insights/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/",
+      "destination": "/insights/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-news/:path*",
+      "destination": "/insights/",
+      "statusCode": 301
+    },
+    {
+      "source": "/insights/cop31-exhibitor-guide-2026",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/insights/cop31-exhibitor-guide-2026/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/insights/cop31-exhibitor-guide-2026/:path*",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-hotels",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-hotels/",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-hotels/:path*",
+      "destination": "/group-hotel-offers-turkey/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-participant-guide",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-participant-guide/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-participant-guide/:path*",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-venue",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-venue/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-venue/:path*",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-event-services",
+      "destination": "/antalya-event-production/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-event-services/",
+      "destination": "/antalya-event-production/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-event-services/:path*",
+      "destination": "/antalya-event-production/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-services/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya/:path*",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
     }
   ],
   "headers": [
