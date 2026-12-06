@@ -34,8 +34,10 @@ CLUSTERS = [
     {"en": "/destinations/belek/", "de": "/de/dmc-belek/"},
     {"en": "/white-label-dmc-turkey/", "de": "/de/white-label-dmc-tuerkei/", "pl": "/pl/white-label-dmc-turcja/"},
     {"en": "/event-costs/antalya/", "de": "/de/eventkosten-antalya/", "pl": "/pl/koszty-eventow-antalya/"},
-    {"en": "/destinations/cappadocia/", "pl": "/pl/dmc-kapadocja/"},
-    {"en": "/destinations/bodrum/", "pl": "/pl/dmc-bodrum/"},
+    {"en": "/destinations/cappadocia/", "de": "/de/dmc-kappadokien/", "pl": "/pl/dmc-kapadocja/"},
+    {"en": "/destinations/bodrum/", "de": "/de/dmc-bodrum/", "pl": "/pl/dmc-bodrum/"},
+    {"en": "/destinations/istanbul/", "de": "/de/dmc-istanbul/"},
+    {"en": "/services/event-production/", "de": "/de/eventproduktion-tuerkei/"},
 ]
 
 

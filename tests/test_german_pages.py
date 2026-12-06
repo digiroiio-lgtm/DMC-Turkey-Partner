@@ -33,8 +33,8 @@ def alternates(html):
 
 
 class GermanPages(unittest.TestCase):
-    def test_nine_pages_with_german_seo_fields(self):
-        self.assertEqual(len(de.PAGES), 9)
+    def test_thirteen_pages_with_german_seo_fields(self):
+        self.assertEqual(len(de.PAGES), 13)
         for p in de.PAGES:
             with self.subTest(page=p["path"]):
                 html = read(p["path"])

@@ -4,7 +4,7 @@
 
 Usage: python3 tools/de_pages_build.py
 
-Writes nine German pages, each the translation of an English page, chosen
+Writes thirteen German pages, each the translation of an English page, chosen
 by German search demand (Semrush, database "de", December 2026):
 
   /de/antalya-flughafen-transfer/   <- /antalya-airport-transfers-group-transport/
@@ -17,13 +17,19 @@ by German search demand (Semrush, database "de", December 2026):
   /de/dmc-belek/                    <- /destinations/belek/       ("belek hotels" 1,600)
   /de/white-label-dmc-tuerkei/      <- /white-label-dmc-turkey/
   /de/eventkosten-antalya/          <- /event-costs/antalya/
+  /de/dmc-istanbul/                 <- /destinations/istanbul/    ("istanbul reise" 1,000)
+  /de/dmc-kappadokien/              <- /destinations/cappadocia/  ("kappadokien ballonfahrt" 720,
+                                       "kappadokien rundreise" 480)
+  /de/dmc-bodrum/                   <- /destinations/bodrum/      ("bodrum hotel" 2,400, "bodrum urlaub" 1,300)
+  /de/eventproduktion-tuerkei/      <- /services/event-production/ ("veranstaltungstechnik" 3,600,
+                                       "eventtechnik" 590, "eventproduktion" 210)
 
 The German header and footer are taken from /de/dmc-tuerkei/ (already
 translated and post-processed by the site tools), with menu links pointed at
 the German pages. Every page carries hreflang de <-> en + x-default (English);
 the matching tags are written into the English pages between
 <!-- hreflang:begin/end --> markers. The /de/dmc-tuerkei/ hub gets a block
-linking to all nine pages.
+linking to all pages.
 
 Only facts already published on the English pages are used: no new prices,
 capacities or promises. The copy should be reviewed by a native German
@@ -59,6 +65,10 @@ PEERS = {
     "/destinations/belek/": "/de/dmc-belek/",
     "/white-label-dmc-turkey/": "/de/white-label-dmc-tuerkei/",
     "/event-costs/antalya/": "/de/eventkosten-antalya/",
+    "/destinations/istanbul/": "/de/dmc-istanbul/",
+    "/destinations/cappadocia/": "/de/dmc-kappadokien/",
+    "/destinations/bodrum/": "/de/dmc-bodrum/",
+    "/services/event-production/": "/de/eventproduktion-tuerkei/",
 }
 LABEL = {
     "/de/antalya-flughafen-transfer/": "Antalya Flughafen Transfer",
@@ -70,6 +80,10 @@ LABEL = {
     "/de/dmc-belek/": "DMC Belek",
     "/de/white-label-dmc-tuerkei/": "White-Label-DMC Türkei",
     "/de/eventkosten-antalya/": "Eventkosten Antalya",
+    "/de/dmc-istanbul/": "DMC Istanbul",
+    "/de/dmc-kappadokien/": "DMC Kappadokien",
+    "/de/dmc-bodrum/": "DMC Bodrum",
+    "/de/eventproduktion-tuerkei/": "Eventproduktion Türkei",
 }
 MENU_LABELS = {
     ">Antalya DMC<": ">DMC Antalya<",
@@ -752,6 +766,230 @@ PAGES.append(dict(
 ))
 
 
+PAGES.append(dict(
+    path="/de/dmc-istanbul/", en="/destinations/istanbul/",
+    title="DMC Istanbul | Kongresse, Firmenreisen & Incentives",
+    description="DMC Istanbul: Kongresse bis 5.000+ Teilnehmer, Firmenreisen und Incentives für 20–300 Gäste. "
+                "Rund 3 Stunden ab Frankfurt. Lokale Umsetzung seit 2006.",
+    h1="DMC Istanbul: Kongresse, Firmenreisen und Incentives",
+    crumb="DMC Istanbul", lead="DE DMC Istanbul", interest="Istanbul DMC",
+    lede="Istanbul ist die größte Stadt der Türkei und ihr international am besten angebundener MICE-Standort. Wir "
+         "setzen dort Konferenzen, Incentive-Reisen, Firmenevents und Gruppenreisen für Agenturen und Unternehmen um – "
+         "für 20 bis über 5.000 Teilnehmer, zwischen Europa und Asien.",
+    sections=[
+        section("Istanbul auf einen Blick",
+                table("Eckdaten für MICE-Planer", ["Thema", "Istanbul"], [
+                    ["Hauptflughafen", "Istanbul Airport (IST), 35–45 km vom Zentrum, 40–60 Minuten Fahrt"],
+                    ["Zweiter Flughafen", "Sabiha Gökçen (SAW), asiatische Seite, 40–70 Minuten zu den Hotels auf der europäischen Seite"],
+                    ["Größtes Kongresszentrum", "Istanbul Congress Center (ICC): 5.000+ Teilnehmer im Plenum, 40+ Tagungsräume"],
+                    ["Hotels mit großen Sälen", "Hilton Istanbul Bomonti 2.000+; Grand Hyatt, Swissôtel, InterContinental 1.000–1.500"],
+                    ["Beste Reisezeit", "April–Juni und September–November"],
+                    ["Gruppengröße", "Incentives 20–300 Personen; Konferenzen 50 bis 5.000+"]])),
+        section("Anreise aus Deutschland, Österreich und der Schweiz",
+                "<p>Ab Frankfurt fliegen Turkish Airlines und Lufthansa mehrmals täglich in rund 3 Stunden nach "
+                "Istanbul; auch ab Zürich gibt es tägliche Verbindungen. Turkish Airlines bedient ab IST über 120 "
+                "Länder – Teilnehmer aus mehreren Märkten erreichen Istanbul meist direkt oder mit einem Umstieg.</p>"),
+        section("Kongress und Tagung in Istanbul",
+                "<p>Für Kongresse und große Tagungen steht das Istanbul Congress Center zur Verfügung; für 500–2.000 "
+                "Personen bieten Hotel-Ballsäle die einfachere Logistik. Dazu kommen private Gala-Locations am "
+                "Bosporus, historische Yalı-Villen und Dachterrassen.</p>",
+                "<p>Als Richtwert kostet eine Konferenz mit 3 Nächten in einem 4-Sterne-Stadthotel in Istanbul etwa "
+                "€350–500 pro Person (50–150 Gäste, ohne Flüge). Details: "
+                '<a href="/event-costs/istanbul/" hreflang="en" lang="en">Istanbul Event Costs (Englisch)</a>.</p>'),
+        section("Firmenreise und Incentive in Istanbul",
+                "<ul><li>Private Bosporus-Dinner-Cruise für 50–500 Gäste</li>"
+                "<li>Altstadt-Tag: Hagia Sophia, Topkapı-Palast, Großer Basar und Gewürzbasar mit Reiseleitung</li>"
+                "<li>Privates Hamam-Erlebnis für Gruppen von 20–80 Personen</li>"
+                "<li>Gala-Dinner in einer privaten Yalı-Villa am Bosporus für 40–150 Gäste</li>"
+                "<li>Kochkurs in einem osmanischen Herrenhaus für 20–60 Personen</li></ul>",
+                "<p>Ab etwa 300 Personen bieten die Resorts in Antalya und Belek meist bessere Gruppenpreise und "
+                'einfachere Logistik: <a href="/de/dmc-antalya/">DMC Antalya</a>, <a href="/de/dmc-belek/">DMC Belek</a>.</p>'),
+        section("Was wir in Istanbul übernehmen",
+                "<ul><li>Zimmerkontingente in 5-Sterne-Stadthotels (Taksim, Harbiye, Levent, Maslak) und Boutique-Hotels in Sultanahmet</li>"
+                "<li>Transfers ab IST und SAW, Hotelbusse, Shuttles und VIP-Fahrzeuge</li>"
+                '<li><a href="/de/eventproduktion-tuerkei/">Eventproduktion</a>: Ton, Licht, Bühne und LED für Plenum und Gala</li>'
+                "<li>Betreuung vor Ort: Ankunft, Check-in der Gruppe, Lieferanten und Programmablauf</li></ul>"),
+    ],
+    faq=[
+        ("Welcher Flughafen ist für Gruppen in Istanbul besser?",
+         "Meist der Istanbul Airport (IST), 40–60 Minuten von den Hotels in Taksim, Levent, Maslak und Sultanahmet. "
+         "Sabiha Gökçen (SAW) liegt auf der asiatischen Seite, 40–70 Minuten von den Hotels auf der europäischen Seite."),
+        ("Wie groß kann ein Kongress in Istanbul sein?",
+         "Das Istanbul Congress Center fasst über 5.000 Teilnehmer im Plenum und hat mehr als 40 Tagungsräume. Hotel-"
+         "Ballsäle bieten Platz für 500 bis über 2.000 Personen."),
+        ("Wann ist die beste Zeit für eine Firmenreise nach Istanbul?",
+         "April–Juni und September–November (15–25 °C). Dezember–Februar ist günstiger, eignet sich aber eher für "
+         "Indoor-Programme; Juli und August sind für Firmengruppen am wenigsten geeignet."),
+        ("Was kostet eine Konferenz in Istanbul?",
+         "Als Richtwert €350–500 pro Person für 3 Nächte in einem 4-Sterne-Stadthotel, für 50–150 Gäste ohne Flüge."),
+    ],
+))
+
+PAGES.append(dict(
+    path="/de/dmc-kappadokien/", en="/destinations/cappadocia/",
+    title="DMC Kappadokien | Ballonfahrt, Incentives & Firmenreisen",
+    description="Kappadokien für Firmengruppen: Ballonfahrt bei Sonnenaufgang, Höhlenhotels, Dinner in den Tälern. "
+                "Gruppen von 15–100 Personen, 3 Nächte ab €800 pro Person.",
+    h1="DMC Kappadokien: Ballonfahrt, Höhlenhotels und Incentive-Reisen",
+    crumb="DMC Kappadokien", lead="DE DMC Kappadokien", interest="Cappadocia DMC",
+    lede="Kappadokien passt zu kleinen und mittleren Gruppen (15–150 Personen), die ein besonderes Erlebnis suchen: "
+         "Ballonfahrt bei Sonnenaufgang, Übernachtung im Höhlenhotel, Wanderungen durch die Täler und private Dinner. "
+         "Wer die Grenzen der Region kennt, plant ohne Enttäuschungen.",
+    sections=[
+        section("Was in Kappadokien funktioniert – und was nicht",
+                table("Programmplanung in Kappadokien", ["Element", "Funktioniert", "Funktioniert nicht"], [
+                    ["Gruppengröße", "15–100 Personen, bis 150 in mehreren Hotels", "Gruppen ab 200 – Höhlenhotels sind Boutique-Häuser"],
+                    ["Meetings", "Vorstandssitzungen für 10–30 Personen im Hotel", "Plenum ab 100 – es gibt kein Kongresszentrum"],
+                    ["Ballonfahrt", "Gruppen von 15–96 Personen, frühzeitig reserviert", "Kurzfristige Buchungen in der Hochsaison"],
+                    ["Transport", "Minibusse und kleine Reisebusse", "Busse ab 50 Plätzen in den engen Straßen von Göreme"]])),
+        section("Kappadokien auf einen Blick",
+                table("Eckdaten für Gruppenplaner", ["Thema", "Details"], [
+                    ["Flughafen", "Nevşehir Kapadokya (NAV), 45–60 Minuten nach Göreme / Ürgüp"],
+                    ["Alternativer Flughafen", "Kayseri (ASR), 75–90 Minuten nach Göreme"],
+                    ["Höhlenhotels", "meist 20–40 Zimmer; bis etwa 80 Personen in einem Haus"],
+                    ["Beste Reisezeit", "April–Juni und September–Oktober"],
+                    ["Ballonfahrt", "Abholung 4:30–5:00 Uhr, 30–60 Minuten Fahrt bei Sonnenaufgang"],
+                    ["Wetterbedingte Absagen", "30–40 % (Okt–Apr), 15–25 % (Mai–Sep) – wir planen immer einen Ersatzmorgen ein"]])),
+        section("Budget für eine Firmenreise nach Kappadokien",
+                "<p>Richtwert für 3 Nächte im Höhlenhotel mit Ballonfahrt und privatem Dinner im Tal: €800–1.200 pro "
+                "Person für Gruppen von 15–100 Personen, April–Juni und September–Oktober. Die Ballonfahrt allein: "
+                "€180–250 pro Person.</p>"),
+        section("Was wir in Kappadokien organisieren",
+                "<ul><li>Höhlenhotels und Boutique-Häuser in Göreme, Ürgüp und Uçhisar</li>"
+                "<li>Transfers ab NAV und ASR, Minibusse für Ausflüge</li>"
+                "<li>Ballon-Reservierung für die Gruppe mit Schlechtwetterplan</li>"
+                "<li>Dinner in Höhlenrestaurants (40–100 Personen) und Sonnenuntergangs-Dinner in den Tälern</li>"
+                '<li>Licht, Ton und Dekoration für Dinner und kleine Sessions – <a href="/de/eventproduktion-tuerkei/">Eventproduktion</a></li></ul>',
+                '<p class="section-more">Mehr zu Incentives: <a href="/de/incentive-reisen-tuerkei/">Incentive-Reisen Türkei</a>.</p>'),
+    ],
+    faq=[
+        ("Welcher Flughafen ist für Kappadokien besser?",
+         "Nevşehir Kapadokya (NAV) liegt 45–60 Minuten von Göreme und Ürgüp. Kayseri (ASR) ist 75–90 Minuten entfernt, "
+         "hat aber ganzjährig mehr Linienverbindungen."),
+        ("Wie groß darf eine Gruppe in Kappadokien sein?",
+         "Höhlenhotels haben meist 20–40 Zimmer, ein Haus nimmt also etwa 80 Personen auf. Bis etwa 150 Personen "
+         "verteilen wir die Gruppe auf mehrere Hotels."),
+        ("Findet die Ballonfahrt sicher statt?",
+         "Nicht immer – sie hängt vom Wetter ab. Von Oktober bis April werden 30–40 % der Fahrten abgesagt, von Mai bis "
+         "September 15–25 %. Deshalb planen wir immer einen Ersatzmorgen ein."),
+        ("Was kostet eine Ballonfahrt in Kappadokien für Gruppen?",
+         "Etwa €180–250 pro Person; als Teil eines 3-Nächte-Programms mit Höhlenhotel und Dinner rechnen Sie mit "
+         "€800–1.200 pro Person."),
+    ],
+))
+
+PAGES.append(dict(
+    path="/de/dmc-bodrum/", en="/destinations/bodrum/",
+    title="DMC Bodrum | Incentives, Gulet-Touren & Boutique-Hotels",
+    description="Bodrum für Incentives und Vorstandstreffen: Boutique-Hotels, private Gulet-Touren in der Ägäis, "
+                "Gala-Dinner. Gruppen von 15–80 Personen, 4 Nächte ab €700.",
+    h1="DMC Bodrum: Incentives, Gulet-Touren und Vorstandstreffen",
+    crumb="DMC Bodrum", lead="DE DMC Bodrum", interest="Bodrum DMC",
+    lede="In Bodrum organisieren wir Incentive-Reisen, Premium-Firmenevents und Vorstandstreffen. Bodrum passt am "
+         "besten zu Gruppen von 15–80 Personen: private Gulet-Touren in der Ägäis, Boutique-Hotels und Kultur. Das "
+         "beste Preis-Leistungs-Verhältnis bieten Mai–Juni und Oktober.",
+    sections=[
+        section("Reisezeiten in Bodrum",
+                table("Wann nach Bodrum?", ["Saison", "Monate", "Temperatur", "Hotelpreise"], [
+                    ["Zwischensaison (beste Zeit für MICE)", "Mai–Juni, Oktober", "22–28 °C", "20–35 % unter der Hochsaison"],
+                    ["Hochsaison", "Juli–August", "32–38 °C", "am höchsten"],
+                    ["Spätsaison", "September", "28–32 °C", "10–20 % unter der Hochsaison"],
+                    ["Vorsaison", "April", "17–22 °C", "25–40 % unter der Hochsaison"]])),
+        section("Bodrum auf einen Blick",
+                table("Eckdaten für Gruppenplaner", ["Thema", "Details"], [
+                    ["Flughafen", "Milas-Bodrum (BJV), 30–45 Minuten nach Bodrum und zur Marina Yalıkavak"],
+                    ["Typische Gruppe", "15–80 Personen; bis 120 in mehreren Häusern"],
+                    ["Gulets", "8–12 Personen (Standard), 20–40 (großer Gulet), Flottille bis 80 Personen"],
+                    ["Incentive-Budget", "€700–1.200 pro Person (4 Nächte: Boutique-Hotel, Gulet-Tag, Gala)"]])),
+        section("Firmenevents und Tagungen in Bodrum",
+                "<p>Bodrum eignet sich für Vorstandstreffen, Corporate Hospitality und Incentive-Gruppen bis 80 "
+                "Personen (bis etwa 120 in mehreren Häusern). Das größte Resort der Halbinsel, D-Maris Bay, hat rund "
+                "350 Zimmer. Größere Plenarkonferenzen planen Sie besser in Antalya oder Istanbul und hängen Bodrum als "
+                'Incentive-Programm an: <a href="/de/dmc-istanbul/">DMC Istanbul</a>, <a href="/de/dmc-antalya/">DMC Antalya</a>.</p>',
+                "<ul><li>Boutique-Hotels, Resorts und private Villen auf der ganzen Halbinsel</li>"
+                "<li>Gulet-Touren und Flottillen in der Ägäis (Mai–Oktober)</li>"
+                "<li>Transfers ab BJV und VIP-Transport</li>"
+                "<li>Gala-Dinner auf Terrassen, in der Burg von Bodrum und Abende in traditionellen Meyhanes</li></ul>"),
+    ],
+    faq=[
+        ("Wann ist die beste Zeit für eine Firmenreise nach Bodrum?",
+         "Mai–Juni und Oktober: 22–28 °C, alle Hotels und Gulets sind in Betrieb, und die Preise liegen 20–35 % unter "
+         "Juli und August."),
+        ("Welche Gruppengröße passt zu Bodrum?",
+         "Am besten 15–80 Personen. Gruppen von 80–120 verteilen wir auf zwei Häuser. Ab 120 Personen sind Antalya oder "
+         "Belek die bessere Wahl."),
+        ("Was kostet eine Incentive-Reise nach Bodrum?",
+         "Als Richtwert €700–1.200 pro Person für 4 Nächte in der Zwischensaison, mit Boutique-Hotel, Gulet-Tag und "
+         "Gala-Dinner."),
+    ],
+))
+
+PAGES.append(dict(
+    path="/de/eventproduktion-tuerkei/", en="/services/event-production/",
+    title="Eventproduktion Türkei | Veranstaltungstechnik, Bühne & LED",
+    description="Eventproduktion und Veranstaltungstechnik in der Türkei: Ton, Licht, Bühne, LED-Wände, Branding, "
+                "Umsetzung vor Ort für Agenturen in Antalya, Istanbul und Belek.",
+    h1="Eventproduktion in der Türkei: Veranstaltungstechnik, Bühne und Umsetzung vor Ort",
+    crumb="Eventproduktion Türkei", lead="DE Eventproduktion", interest="Event Production",
+    cta="Produktions-Briefing senden",
+    lede="Wir koordinieren Eventproduktion und lokale Umsetzung in der Türkei für Agenturen und Planer: "
+         "Veranstaltungstechnik, Bühne, Licht, Branding, Venue-Logistik, Transfers und Betreuung vor Ort – als Teil "
+         "eines gemeinsamen Programmplans statt als isolierter Technik-Einkauf.",
+    sections=[
+        section("Leistungen der Eventproduktion",
+                "<ul><li><strong>Ton, Bild und Technik</strong> – Beschallung, Bildschirme, Präsentationssysteme und Mikrofone, abgestimmt auf Format und Venue</li>"
+                "<li><strong>Bühne und Aufbau</strong> – Bühnen, Backdrops, Präsentationsflächen und Bestuhlung nach dem Ablauf</li>"
+                "<li><strong>Licht</strong> – Funktions-, Event- und Bühnenlicht passend zu Raum und Programm</li>"
+                "<li><strong>Branding</strong> – Beschilderung, Bühnengrafik, Wegeleitung und gebrandete Elemente</li>"
+                "<li><strong>Lieferantenkoordination</strong> – Technik, Venue, Transport und Catering nach einem gemeinsamen Plan</li>"
+                "<li><strong>Produktionsleitung vor Ort</strong> – Zeitplan, Aufbau, Technik-Checks, Durchführung und Abbau</li></ul>"),
+        section("Veranstaltungstechnik in der Türkei: was lokal verfügbar ist",
+                table("Technik-Checkliste für MICE und Firmenevents", ["Element", "Lokal verfügbar", "Hinweis"], [
+                    ["Standard-AV (PA, Mikrofone, Bildschirme)", "Ja, überall", "An allen großen MICE-Standorten lokal beschaffbar"],
+                    ["LED-Wände und Großbildschirme", "Ja – Istanbul, Antalya, Belek", "Pixel Pitch und Panels im Briefing festlegen"],
+                    ["Bühnen und Podeste", "Ja", "Schwere Gala-Bühnen können längere Vorlaufzeiten haben"],
+                    ["Rigging und Traversen", "Ja – Istanbul und Antalya", "Hängepunkte prüfen; manche Resort-Venues haben Lastgrenzen"],
+                    ["Moving Heads und Lichtsteuerung", "Ja – Istanbul und Antalya", "Für große Events früh reservieren"],
+                    ["Broadcast und Streaming", "Teilweise", "Mehrkamera- und High-End-Broadcast ggf. mit internationaler Crew"],
+                    ["Simultandolmetsch-Technik", "Ja", "Kabinen, Empfänger und Dolmetscher lokal verfügbar"],
+                    ["Pyrotechnik und Spezialeffekte", "Teilweise", "Genehmigungen und Venue-Auflagen beachten"],
+                    ["Druck und Beschilderung", "Ja", "Kurze Vorlaufzeiten möglich; komplexe Bauten brauchen länger"],
+                    ["Event-Personal und Hostessen", "Ja", "Mehrsprachig; Englisch/Türkisch Standard, weitere Sprachen auf Anfrage"]])),
+        section("So läuft die Produktion ab",
+                mp.steps([
+                    ("Briefing", "Zielort, Termin, Venue-Status, Gästezahl, Format, Programm, Branding und bekannte Technik-Anforderungen."),
+                    ("Technische Prüfung", "Eignung der Venue, Umfang, Zugang, Zeiten und Lieferanten gegen das Briefing."),
+                    ("Produktionsplanung", "Technik, lokale Lieferanten, Aufbauzeiten und Ablauf in einem Betriebsplan."),
+                    ("Abstimmung vor dem Event", "Venue, Agentur, Transport, Lieferanten und Programmteam auf einen Zeitplan."),
+                    ("Umsetzung vor Ort", "Aufbau, Durchführung und Abbau nach dem vereinbarten Plan."),
+                ])),
+        section("Eventproduktion in Antalya, Istanbul, Belek, Kappadokien und Bodrum",
+                "<p>Die Anforderungen hängen von Venue und Programm ab, nicht nur vom Zielort. In Istanbul geht es oft um "
+                "Stadt-Konferenzen und Programme mit mehreren Locations, in Antalya und Belek um Resort-Konferenzen, "
+                "Incentives und Galas, in Bodrum und Kappadokien um kleinere, erlebnisorientierte Formate.</p>",
+                '<p class="section-more"><a href="/de/dmc-istanbul/">DMC Istanbul</a> · <a href="/de/dmc-antalya/">DMC Antalya</a> · '
+                '<a href="/de/dmc-belek/">DMC Belek</a> · <a href="/de/dmc-kappadokien/">DMC Kappadokien</a> · '
+                '<a href="/de/dmc-bodrum/">DMC Bodrum</a></p>'),
+        section("Lokaler Produktionspartner für internationale Agenturen",
+                "<p>Die Agentur behält Konzept, Kundenbeziehung und Regie; wir sind die lokale Umsetzungsebene in der "
+                "Türkei – als klar definierter Produktionsumfang oder innerhalb eines größeren DMC-Auftrags. Mehr dazu: "
+                '<a href="/de/white-label-dmc-tuerkei/">White-Label-DMC Türkei</a>.</p>'),
+    ],
+    faq=[
+        ("Welche Veranstaltungstechnik ist in der Türkei lokal verfügbar?",
+         "Standard-AV, LED-Wände, Bühnen, Rigging, Moving Lights, Simultandolmetsch-Technik, Druck und Event-Personal "
+         "sind lokal verfügbar – LED, Rigging und Moving Lights vor allem in Istanbul und Antalya. Mehrkamera-Broadcast "
+         "und manche Spezialeffekte brauchen ggf. internationale Crew oder Genehmigungen."),
+        ("Was braucht ihr für ein Produktions-Briefing?",
+         "Zielort, Termin und Gästezahl; Eventformat und Venue-Status; Ablauf und Präsentationen; Bühne, Ton und Licht; "
+         "Branding und Catering-Zeiten; Transport; Auf- und Abbauzeiten; Budgetrahmen und technische Vorgaben."),
+        ("Warum ein lokaler Partner für die Eventproduktion?",
+         "Ein lokaler Partner ist eine einzige Schnittstelle für Lieferanten, Venue, Logistik und Umsetzung vor Ort. Das "
+         "vermeidet Brüche, wenn eine Agentur das Event aus der Ferne steuert."),
+    ],
+))
+
+
 # --- English peers and hub -------------------------------------------------------
 
 def patch_english(en, de):
@@ -770,7 +1008,7 @@ def patch_hub():
     links = "".join('<a href="%s">%s</a>' % (u, LABEL[u]) for u in LABEL)
     block = ('    %s\n    <section class="page-section">\n      <h2>Unsere Leistungen auf Deutsch</h2>\n'
              '      <p class="cluster-links">%s</p>\n    </section>\n    %s\n') % (LB, links, LE)
-    for en, de in (("/destinations/antalya/", "/de/dmc-antalya/"), ("/destinations/belek/", "/de/dmc-belek/")):
+    for en, de in PEERS.items():
         text = text.replace('<h3><a href="%s">' % en, '<h3><a href="%s">' % de)
     news = "    <!-- news-hub-de:begin -->"  # tools/insights_build.py block stays after this one
     anchor = text.index(news) if news in text else text.index('    <section class="page-section">\n      <h2>Unsere Zielorte</h2>')
