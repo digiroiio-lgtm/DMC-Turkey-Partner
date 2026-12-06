@@ -26,6 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import FOOTER, HEADER, ROOT, table  # noqa: E402
 import site_seo  # noqa: E402
+import hreflang_clusters as hc  # noqa: E402
 
 UPDATED_ISO = "2026-10-11"
 UK_PATH = "/dmc-turkey-uk-agencies/"
@@ -358,12 +359,7 @@ def render_de():
     description = ("DMC Türkei: Eventmanagement, Incentive-Reisen und Firmenevents in Istanbul, Antalya, Belek, "
                    "Kappadokien und Bodrum. Lokale Umsetzung seit 2006.")
     crumbs = [("Startseite", "/"), ("DMC Türkei", DE_PATH)]
-    hreflang = "\n".join([
-        '  <link rel="alternate" hreflang="de" href="%s%s">' % (SITE, DE_PATH),
-        '  <link rel="alternate" hreflang="cs" href="%s%s">' % (SITE, CS_PATH),
-        '  <link rel="alternate" hreflang="en" href="%s%s">' % (SITE, EN_PEER),
-        '  <link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, EN_PEER),
-    ])
+    hreflang = hc.block(DE_PATH).rstrip("\n")
     flights = table("Anreise aus dem deutschsprachigen Raum", ["Abflugort", "Istanbul", "Antalya", "Fluggesellschaften"], [
         ["Frankfurt", "Täglich, 3–4 Flüge, rund 3 Stunden", "Direktflüge, saisonal", "Turkish Airlines, Lufthansa, SunExpress"],
         ["Zürich", "Täglich", "Direktflüge, saisonal", "Turkish Airlines, SWISS"],

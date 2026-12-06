@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import FOOTER, HEADER, ROOT  # noqa: E402
 import cs_legal_text as legal  # noqa: E402
+import hreflang_clusters as hc  # noqa: E402
 import market_pages_build as mp  # noqa: E402
 import site_header_cta  # noqa: E402
 import site_seo  # noqa: E402
@@ -163,12 +164,7 @@ def render_cs():
     description = ("DMC Turecko pro české agentury: incentivní cesty, MICE a firemní akce v Istanbulu, Antalyi, Beleku, "
                    "Kappadokii a Bodrumu. Místní realizace od roku 2006.")
     crumbs = [("Úvod", "/"), ("DMC Turecko", CS_PATH)]
-    hreflang = "\n".join([
-        '  <link rel="alternate" hreflang="cs" href="%s%s">' % (SITE, CS_PATH),
-        '  <link rel="alternate" hreflang="de" href="%s%s">' % (SITE, mp.DE_PATH),
-        '  <link rel="alternate" hreflang="en" href="%s%s">' % (SITE, mp.EN_PEER),
-        '  <link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, mp.EN_PEER),
-    ])
+    hreflang = hc.block(CS_PATH).rstrip("\n")
     L = form_labels()
     body = "\n".join([
         mp.crumbs_html(crumbs),

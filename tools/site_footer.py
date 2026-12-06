@@ -79,7 +79,7 @@ def render():
           <a class="site-logo site-logo--footer" href="/" aria-label="DMC Turkey Partner — home"><img src="/assets/img/brand/dmc-turkey-partner-logo.svg" width="1214" height="410" alt="DMC Turkey Partner" loading="lazy"></a>
           <p>Local DMC, MICE and white-label event execution across Turkey.</p>
           <a class="btn btn--primary" href="/request-proposal/">Request a Proposal</a>
-          <p class="site-footer__languages"><a href="/de/dmc-tuerkei/" hreflang="de" lang="de">Deutsch</a> · <a href="/cs/dmc-turecko/" hreflang="cs" lang="cs">Čeština</a></p>
+          <p class="site-footer__languages"><a href="/de/dmc-tuerkei/" hreflang="de" lang="de">Deutsch</a> · <a href="/cs/dmc-turecko/" hreflang="cs" lang="cs">Čeština</a> · <a href="/pl/dmc-turcja/" hreflang="pl" lang="pl">Polski</a></p>
         </div>
 ''' + "\n".join(columns) + f'''
       </div>
@@ -127,7 +127,7 @@ def main():
         original = path.read_text(encoding="utf-8")
         if not FOOTER.search(original):
             continue
-        if re.search(r'<html lang="(de|cs)"', original):
+        if re.search(r'<html lang="(de|cs|pl)"', original):
             continue  # German/Czech pages carry a translated footer (tools/market_pages_build.py, cs_pages_build.py)
         total += 1
         updated = replace_footer(original)

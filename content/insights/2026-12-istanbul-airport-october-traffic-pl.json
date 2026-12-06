@@ -1,0 +1,76 @@
+{
+  "key": "2026-12-istanbul-airport-october-traffic",
+  "lang": "pl",
+  "slug": "lotnisko-stambul-pazdziernik-2026-wyjazdy-grupowe",
+  "type": "Analiza",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "title": "Lotnisko w Stambule liderem Europy w październiku 2026",
+  "description": "Lotnisko w Stambule obsłużyło w październiku 2026 {{ist_oct}} pasażerów, najwięcej w Europie. Co to oznacza dla grup, MICE i incentive.",
+  "h1": "Lotnisko w Stambule znów największe w Europie: co ruch z października 2026 oznacza dla wyjazdów grupowych",
+  "crumb": "Lotnisko w Stambule, październik 2026",
+  "card": "Lotnisko w Stambule pozostało w październiku największym w Europie ({{ist_oct}} pasażerów), a Sabiha Gökçen urosło o {{saw_change}}. Co to oznacza dla przelotów grup.",
+  "lede": "Lotnisko w Stambule było w październiku 2026 najbardziej ruchliwym lotniskiem Europy: obsłużyło {{ist_oct}} pasażerów według stowarzyszenia ACI Europe, choć ruch spadł o {{ist_oct_change}} rok do roku. Drugie lotnisko miasta, Sabiha Gökçen, urosło o {{saw_change}}. Dla agencji i firm liczby te są mniej ważne jako ranking, a bardziej jako wskazówka, jak łatwo i skąd grupa dotrze do Turcji w 2027 roku.",
+  "facts": {
+    "ist_oct": {"value": "7,52 mln", "claim": "Pasażerowie lotniska w Stambule, październik 2026 (najwięcej w Europie, ACI Europe)", "source": "hdn-ist-oct"},
+    "ist_oct_change": {"value": "1,2%", "claim": "Spadek liczby pasażerów lotniska w Stambule rok do roku, październik 2026", "source": "hdn-ist-oct"},
+    "lhr_oct": {"value": "7,30 mln", "claim": "Pasażerowie lotniska London Heathrow, październik 2026 (drugie miejsce w Europie)", "source": "hdn-ist-oct"},
+    "saw_oct": {"value": "4,69 mln", "claim": "Pasażerowie lotniska Sabiha Gökçen, październik 2026", "source": "hdn-ist-oct"},
+    "saw_change": {"value": "5,6%", "claim": "Wzrost ruchu na lotnisku Sabiha Gökçen rok do roku, październik 2026", "source": "hdn-ist-oct"},
+    "eu_change": {"value": "1,9%", "claim": "Wzrost ruchu pasażerskiego na lotniskach w Europie, październik 2026", "source": "hdn-ist-oct"},
+    "tr_change": {"value": "0,4%", "claim": "Spadek ruchu pasażerskiego na lotniskach w Turcji, październik 2026", "source": "hdn-ist-oct"},
+    "ist_ytd": {"value": "71,97 mln", "claim": "Pasażerowie lotniska w Stambule, styczeń–październik 2026 (dane DHMİ)", "source": "hdn-ist-oct"},
+    "ist_ytd_prev": {"value": "70,83 mln", "claim": "Pasażerowie lotniska w Stambule, styczeń–październik 2025 (dane DHMİ)", "source": "hdn-ist-oct"},
+    "ist_intl": {"value": "56,97 mln", "claim": "Pasażerowie międzynarodowi lotniska w Stambule, styczeń–październik 2026 (prawie cztery piąte ruchu)", "source": "hdn-ist-oct"},
+    "aya_2026": {"value": "nieco poniżej 16 mln", "claim": "Liczba turystów w Antalyi w 2026 roku według prognozy prezesa stowarzyszenia hotelarzy AKTOB (szacunek)", "source": "hdn-antalya-winter"},
+    "uk_early": {"value": "ok. 15%", "claim": "Spadek wczesnych rezerwacji z Wielkiej Brytanii na 2027 rok w Antalyi, World Travel Market, listopad 2026 (AKTOB)", "source": "hdn-antalya-winter"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "hdn-ist-oct", "name": "Hürriyet Daily News, \"Istanbul Airport leads Europe in October passenger traffic\", na podstawie danych ACI Europe i DHMİ",
+     "url": "https://www.hurriyetdailynews.com/istanbul-airport-leads-europe-in-october-passenger-traffic-230148",
+     "published": "4 grudnia 2026", "accessed": "2026-12-05"},
+    {"id": "hdn-antalya-winter", "name": "Hürriyet Daily News i Anadolu Agency, \"Antalya hotels expect busy Christmas, New Year season\"",
+     "url": "https://www.hurriyetdailynews.com/antalya-hotels-expect-busy-christmas-new-year-season-230156",
+     "published": "5 grudnia 2026", "accessed": "2026-12-05"}
+  ],
+  "sections": [
+    {"h2": "Liczba pasażerów lotniska w Stambule: październik 2026",
+     "list": [
+       "Lotnisko w Stambule: {{ist_oct}} pasażerów w październiku, o {{ist_oct_change}} mniej rok do roku, ale przed London Heathrow ({{lhr_oct}}).",
+       "Stambuł Sabiha Gökçen: {{saw_oct}} pasażerów, wzrost o {{saw_change}}.",
+       "W całej Europie ruch na lotniskach wzrósł w październiku o {{eu_change}}; lotniska w Turcji odnotowały spadek o {{tr_change}}.",
+       "Styczeń–październik 2026: lotnisko w Stambule obsłużyło {{ist_ytd}} pasażerów wobec {{ist_ytd_prev}} rok wcześniej, w tym {{ist_intl}} na trasach międzynarodowych."
+     ]},
+    {"h2": "Dlaczego ruch w Turcji spadł, a w Europie wzrósł",
+     "paragraphs": [
+       "ACI Europe wiąże niewielki spadek w Turcji z ekspozycją lotnisk na rynki Bliskiego Wschodu oraz z presją gospodarczą w kraju. Pasuje to do obrazu słabszego roku turystycznego po roku rekordowym: spadek jest mały, a wynik lotniska w Stambule od początku roku wciąż jest wyższy niż rok wcześniej.",
+       "Dla organizatorów ważniejszy jest podział między dwoma lotniskami Stambułu. Główny hub, zdominowany przez Turkish Airlines i ruch przesiadkowy, utrzymał wolumen, a Sabiha Gökçen po stronie azjatyckiej, gdzie latają głównie przewoźnicy niskokosztowi, nadal rośnie. Oba lotniska są ważne dla grup, ale z różnych powodów."
+     ]},
+    {"h2": "Co to oznacza dla wyjazdów grupowych i MICE w Stambule",
+     "paragraphs": [
+       "Przy wyjeździe motywacyjnym lub konferencji pierwszym testem jest zwykle dostępność lotnicza: czy wszyscy uczestnicy dolecą tego samego dnia bez długiej przesiadki? Pozycja lotniska w Stambule jako największego hubu Europy, z ruchem międzynarodowym stanowiącym prawie cztery piąte całości, oznacza, że uczestnicy z większości miast Europy, z Zatoki Perskiej i z Azji Środkowej dolecą bezpośrednio lub z jedną przesiadką.",
+       "Wzrost Sabiha Gökçen to raczej sposób na obniżenie kosztów niż nagłówek. Dla grup wrażliwych na cenę loty na azjatycką stronę mogą być tańsze, ale zmieniają plan naziemny: czas transferu do hoteli na Starym Mieście, w Taksim czy nad Bosforem jest bardzo różny dla obu lotnisk. Transfery planujemy osobno dla każdego lotniska i każdej fali przylotów.",
+       "Duży hub to także praktyczne wyzwania: fale przylotów, długie dystanse w terminalu i zatłoczone podjazdy. Grupa potrzebuje obsługi powitalnej w terminalu, jasnego punktu spotkania i zapasu czasu przed pierwszym punktem programu, zwłaszcza gdy wieczorem w dniu przylotu zaplanowana jest kolacja powitalna."
+     ]},
+    {"h2": "Antalya i wybrzeże: zima i wczesne rezerwacje na 2027 rok",
+     "paragraphs": [
+       "Na wybrzeżu stowarzyszenie hotelarzy z Antalyi spodziewa się, że rok 2026 zamknie się wynikiem {{aya_2026}} turystów – to szacunek, a nie oficjalne dane. Podało też, że wczesne rezerwacje z Wielkiej Brytanii na 2027 rok były na targach World Travel Market w Londynie niższe o {{uk_early}}, co uważa za zjawisko przejściowe. Rezerwacje na kolejny sezon mają przyspieszyć od początku stycznia do końca marca.",
+       "Dla organizatorów to jasne okno: o resorty dla grup na wiosnę i jesień 2027 roku najlepiej pytać przed szczytem wczesnych rezerwacji wypoczynkowych, gdy hotele mają jeszcze największy wybór pul pokoi i sal."
+     ]},
+    {"h2": "Praktyczne kroki przy rezerwacji przelotów grupowych na 2027 rok",
+     "list": [
+       "Przed wyborem miasta sprawdzić, skąd lecą uczestnicy: jeden hub z bezpośrednimi lotami z każdego miasta zwykle wygrywa z tańszym hotelem w trudniej dostępnym miejscu.",
+       "Porównać ceny lotów na oba lotniska w Stambule, a oszczędność zestawić z dłuższym transferem i dodatkowym autokarem.",
+       "Wcześnie prosić o grupowe oferty lotnicze na wiosnę i jesień oraz wpisać daty opcji i zwolnienia pokoi do umowy z hotelem.",
+       "Zaplanować obsługę powitalną i zapas czasu w dniu przylotu na lotnisko w Stambule, a pierwszy wieczór zostawić elastyczny.",
+       "Dodać do oferty dla klienta informację o aktualnych komunikatach MSZ i dacie ich sprawdzenia."
+     ]}
+  ],
+  "faq": [
+    ["Które lotnisko było największe w Europie w październiku 2026?", "Lotnisko w Stambule – {{ist_oct}} pasażerów, przed London Heathrow z {{lhr_oct}}, według ACI Europe."],
+    ["Czy grupa powinna lecieć na lotnisko w Stambule czy na Sabiha Gökçen?", "To zależy od miast wylotu i lokalizacji hotelu. Główne lotnisko ma najszerszą siatkę połączeń; Sabiha Gökçen często oferuje tańsze bilety z Europy, ale dłuższy transfer na europejską stronę. Warto porównać koszt łącznie z transportem naziemnym."],
+    ["Kiedy rezerwować program grupowy w Turcji na 2027 rok?", "Programy w resortach na wiosnę i jesień najlepiej wycenić przed okresem wczesnych rezerwacji wypoczynkowych, który według hotelarzy potrwa od początku stycznia do końca marca."]
+  ],
+  "related": [["DMC Turcja", "/pl/dmc-turcja/"], ["MICE Turcja", "/pl/mice-turcja/"], ["Wyjazdy motywacyjne", "/pl/wyjazdy-motywacyjne-turcja/"], ["Eventy firmowe", "/pl/eventy-firmowe-turcja/"]]
+}

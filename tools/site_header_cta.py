@@ -82,9 +82,10 @@ def pages():
 
 
 def skipped(path):
-    """Czech pages carry no Fam Trip CTA (the Czech Republic is not a target country of the campaign)."""
+    """Czech and Polish pages carry no Fam Trip CTA (not target countries of the UK campaign)."""
     with open(path, encoding="utf-8") as handle:
-        return '<html lang="cs"' in handle.read()
+        text = handle.read()
+    return '<html lang="cs"' in text or '<html lang="pl"' in text
 
 
 def run(check=False):

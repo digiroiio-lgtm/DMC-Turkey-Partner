@@ -66,11 +66,11 @@ class SeoAuditTests(unittest.TestCase):
     def test_hreflang_cluster_is_reciprocal(self):
         self.assertEqual(self.problems("hreflang-no-self", "hreflang-no-x-default",
                                        "hreflang-not-reciprocal"), [])
-        cluster = {"/dmc-turkey/": "en", "/de/dmc-tuerkei/": "de", "/cs/dmc-turecko/": "cs"}
+        cluster = {"/dmc-turkey/": "en", "/de/dmc-tuerkei/": "de", "/pl/dmc-turcja/": "pl", "/cs/dmc-turecko/": "cs"}
         for url, lang in cluster.items():
             alts = dict(self.pages[url].alternates)
             self.assertEqual(self.pages[url].lang, lang, url)
-            self.assertEqual(set(alts), {"en", "de", "cs", "x-default"}, url)
+            self.assertEqual(set(alts), {"en", "de", "pl", "cs", "x-default"}, url)
             self.assertEqual(alts["x-default"], seo_audit.SITE + "/dmc-turkey/", url)
 
     def test_footer_titles_are_not_headings(self):
