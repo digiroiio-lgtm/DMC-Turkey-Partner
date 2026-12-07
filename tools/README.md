@@ -420,3 +420,11 @@ COP31 ended on 20 November. The site does not claim it delivered COP31 work.
 | `industry_data.py` | Sector of every Selected Works project, and the copy for the four sector pages (facts from project pages, destination capacities and `/event-costs/` only). |
 | `industry_pages_build.py` | Builds `/industries/` and four sector pages (banking & insurance, automotive & industry, healthcare & pharma, technology & telecom). Full builder; excluded from `site_cta.py` and `visual_enhance.py`. |
 | `works_sector_filter.py` | `data-sector` on every `/selected-works/` card, a "By sector" filter row, and an industry link on project pages in those four sectors. |
+
+## Sprint 4 — planning guides and 2027 calendar (7 December 2026)
+
+| Tool | What it does |
+|---|---|
+| `guides_data.py` / `guides_build.py` | `/guides/corporate-retreats-team-building-turkey/` (EN peer of `/pl/wyjazdy-integracyjne-turcja/`) and `/guides/antalya-conference-venues/`. Full builder; figures only from published pages. Excluded from `site_cta.py` and `visual_enhance.py`. |
+| `events_next_edition.py` | 2027 cards on `/events/` and a "Next edition" line on the 2026 show pages, from `guides_data.SHOWS_2027` (dates checked on organisers' sites; unannounced = "not yet announced"). |
+| `site_cta.py` / `visual_enhance.py` | Skip insight articles rebuilt by `insights_build.py`. |

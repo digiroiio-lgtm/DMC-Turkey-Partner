@@ -76,7 +76,7 @@ CHROME_PL = {
     "Solutions & Services": "Rozwiązania i usługi", "All Services": "Wszystkie usługi",
     "All Destinations": "Wszystkie destynacje", "Planning Guides": "Poradniki planowania",
     "MICE in Turkey Guide": "Poradnik MICE w Turcji", "Event Cost Guide": "Koszty eventów",
-    "Off-Season Events": "Eventy poza sezonem", "Group Hotel Offers": "Oferty hoteli dla grup",
+    "Off-Season Events": "Eventy poza sezonem", "Corporate Retreats": "Wyjazdy integracyjne", "Group Hotel Offers": "Oferty hoteli dla grup",
     "MICE Events Calendar": "Kalendarz targów MICE", "Event Costs": "Koszty eventów",
     "Guides & Insights": "Poradniki i analizy", "Antalya Event Services": "Usługi eventowe w Antalyi",
     "DMC Turkey Partner is operated by": "Operatorem DMC Turkey Partner jest",

@@ -38,6 +38,7 @@ CLUSTERS = [
     {"en": "/destinations/bodrum/", "de": "/de/dmc-bodrum/", "pl": "/pl/dmc-bodrum/"},
     {"en": "/destinations/istanbul/", "de": "/de/dmc-istanbul/"},
     {"en": "/services/event-production/", "de": "/de/eventproduktion-tuerkei/"},
+    {"en": "/guides/corporate-retreats-team-building-turkey/", "pl": "/pl/wyjazdy-integracyjne-turcja/"},
 ]
 
 
