@@ -26,6 +26,7 @@ OWNER = {
     "mice turkey": "mice-turkey/",
     "incentive travel turkey": "incentive-travel-turkey/",
     "corporate event management turkey": "corporate-events-turkey/",
+    "conference organizer turkey": "services/meetings-conferences/",
     "event production turkey": "services/event-production/",
     "group travel turkey": "group-travel-turkey/",
     "white label dmc turkey": "white-label-dmc-turkey/",

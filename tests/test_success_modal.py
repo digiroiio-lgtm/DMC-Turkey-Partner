@@ -141,7 +141,7 @@ class SuccessModalTests(unittest.TestCase):
         expect(dialog.locator("h2")).to_have_text("Thank you!")
         expect(dialog).to_contain_text("We’ve received your brief.")
         expect(dialog).to_contain_text(
-            "We will reply within 24 hours and send your side-by-side proposal within 3–5 business days.")
+            "We will reply within 1 business day and send your side-by-side proposal within 3–5 business days.")
         expect(dialog).to_contain_text("Need a faster response?")
         expect(dialog).to_contain_text(
             "For urgent requests or a quicker discussion, you can also reach our team directly on WhatsApp.")

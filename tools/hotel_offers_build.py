@@ -173,7 +173,7 @@ def form_html(destination, brief="", date_start="", date_end="", note_hotel=None
       </form>
       <section class="proposal-success" data-proposal-success hidden aria-live="polite">
         <h2>Thank you — we’ve received your request.</h2>
-        <p>We will reply within 24 hours and send your itemised proposal within 3–5 business days.</p>
+        <p>We will reply within 1 business day and send your itemised proposal within 3–5 business days.</p>
       </section>
       %s
     </section>''' % (what, dest, date_start, date_end, esc(brief), EXPECT)

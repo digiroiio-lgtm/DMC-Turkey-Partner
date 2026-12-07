@@ -82,12 +82,18 @@ TARGETS = {
 
 def block(rel):
     links = "".join('<a href="%s">%s</a>' % G[k] for k in TARGETS[rel] if G[k][0] != "/" + rel + "/")
-    return ('    %s\n    <section class="page-section related-guides">\n      <h2>Planning Guides</h2>\n'
+    return ('    %s\n    <section class="page-section related-guides">\n      <h2>Related Planning Guides</h2>\n'
             '      <div class="cluster-links">%s</div>\n    </section>\n    %s\n') % (BEGIN, links, END)
 
 
 def place(text, rel):
     text = re.sub(r"[ \t]*" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", "", text, flags=re.S)
+    # tools/related_services.py puts its block directly before this one;
+    # keep that order so the two tools never swap the blocks on re-runs.
+    services_end = "<!-- related-services:end -->"
+    if services_end in text:
+        at = text.index("\n", text.index(services_end)) + 1
+        return text[:at] + block(rel) + text[at:]
     start = text.index('<main id="main-content"')
     end = text.index("</main>", start)
     main = text[start:end]
@@ -98,9 +104,19 @@ def place(text, rel):
         if re.search(r"<h2[^>]*>[^<]*(FAQ|Frequently Asked Questions)[^<]*</h2>", head):
             close = main.index("</section>", pos) + len("</section>")
             at = start + close + (1 if main[close:close + 1] == "\n" else 0)
+            # Step past another tool's end marker that closes the FAQ block
+            # (aeo_faqs.py), so its strip never removes these links.
+            m_end = re.match(r"[ \t]*<!-- [a-z0-9-]+:end -->\n", main[at - start:])
+            if m_end:
+                at += m_end.end()
     if at is None:
         banners = [pos for pos in sections if 'class="cta-banner' in main[pos:pos + 300]]
         at = start + (banners[-1] if banners else len(main))
+        # Step back over another tool's begin marker (see aeo_faqs.apply_hub).
+        prev = text.rfind("\n", 0, at - 1) + 1
+        while re.match(r"[ \t]*<!-- [a-z0-9-]+:begin -->\s*$", text[prev:at]):
+            at = prev
+            prev = text.rfind("\n", 0, at - 1) + 1
     return text[:at] + block(rel) + text[at:]
 
 

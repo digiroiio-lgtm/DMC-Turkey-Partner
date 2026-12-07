@@ -14,7 +14,7 @@ YOUR BRIEF. OUR EXECUTION.
 ## Your Local DMC Partner in Turkey.
 Destination management for international agencies and MICE planners across Istanbul, Antalya, Belek, Cappadocia and Bodrum — one local team, from hotels to production.
 Request a Proposal Book a Partner Call
-- Reply within 24 hours
+- Reply within 1 business day
 - Itemised proposal in 3–5 business days
 - Named coordinator once you confirm
 Explore Our Services Estimate Your Event Budget → Antalya Conference & Exhibition Services →
@@ -67,7 +67,7 @@ Technical Production · Décor & Branding · Gala Production
 View Project →
 ### Why Agencies Choose a Local DMC in Turkey
 You bring the client and the project; we run the operation in Turkey, under your brand where you want it. Agree who approves supplier changes, who communicates with delegates and what requires written sign-off before contracting. A single local coordinator reduces ambiguous handovers between hotels, transport dispatch and production crews.
-For example, a revised plenary finish time affects coach departures, dinner service and technical staffing together. Our proposal response target is within 24 hours, with an itemised proposal in 3–5 business days; supplier availability and the completeness of your brief affect what can be confirmed.
+For example, a revised plenary finish time affects coach departures, dinner service and technical staffing together. Our proposal response target is within 1 business day, with an itemised proposal in 3–5 business days; supplier availability and the completeness of your brief affect what can be confirmed.
 Direct local suppliers
 Hotels, venues, transport and production partners we contract directly in all five destinations.
 White-label ready
@@ -84,7 +84,7 @@ A useful technical brief distinguishes the live presentation, rehearsal and dism
 LED Tunnels & Entrance Arches Walk-through LED tunnels and lit arches that open the show. Stages, LED Walls & Show Lighting LED walls, truss and moving-light rigs, indoors or open-air. Registration & Welcome Desks LED-fronted counters and full accreditation lines. Branded Entrances & Building Wraps Entrances, façades and gates dressed in your campaign. 3D Lettering, Photo Walls & Backdrops 3D lettering, light-box backdrops and photo walls. Conference & Plenary Set-ups Plenary rooms for hundreds, with stage, screens and branding.
 View the full production showcase →
 ### Limited Group Hotel Offers in Antalya
-9 limited stay windows at 9 hotels in Lara and Belek, Oct – Dec 2026. Compare hotels and dates, then request group rates.
+6 limited stay windows at 9 hotels in Lara and Belek, Oct – Dec 2026. Compare hotels and dates, then request group rates.
 View Hotel Offers Lara Belek
 ### Which Turkey destination suits your programme?
 Our five destination areas serve different programme needs. Istanbul suits city meetings and cultural programmes; Antalya and Belek suit resort-based conferences and incentives; Cappadocia offers distinctive landscapes for smaller executive groups; Bodrum suits coastal hospitality. Start with the business objective, direct-flight options, season and the time delegates can spend travelling.
@@ -165,13 +165,13 @@ For example, a three-night stay may still need four days of airport or venue mov
 Yes. Proposals, supplier communication and on-site coordination can run under your agency’s brand when that working arrangement is agreed. Define who speaks to the end client, which branding appears on welcome materials and how supplier changes are approved.
 White-label delivery does not remove the need to identify the legal contracting parties in contracts and invoices. For a programme spanning two destinations, use one agreed communication protocol so hotel, transport and production updates reach the right decision-maker. Share any client confidentiality requirements before we approach suppliers with the brief.
 #### How do we request a proposal?
-Send the destination, dates, group size and required services through our Request a Proposal form. Include budget currency, room-sharing assumptions, meeting layout, arrival airports and any fixed deadlines. We aim to reply within 24 hours and provide an itemised proposal within 3–5 business days.
+Send the destination, dates, group size and required services through our Request a Proposal form. Include budget currency, room-sharing assumptions, meeting layout, arrival airports and any fixed deadlines. We aim to reply within 1 business day and provide an itemised proposal within 3–5 business days.
 A complex production brief or incomplete information can require clarification before supplier options are ready. The proposal should identify inclusions, exclusions and validity; it is not a reservation until the relevant confirmation and contracting steps are completed. Once you confirm, a named coordinator is assigned to your programme.
 ### Planning a Project in Turkey?
 Send the destination, group size, dates and services you need.
 Request a Proposal Become an Agency Partner
 Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-- Reply within 24 hours
+- Reply within 1 business day
 - Itemised proposal in 3–5 business days
 - Named coordinator once you confirm
 
@@ -596,7 +596,7 @@ Yes. Meeting, reward and social programme components can be planned together und
 Send your project requirements through Request a Proposal for local planning support.
 Last updated: 29 October 2026
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-Limited group hotel offers, Oct – Dec 2026: 9 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
+Limited group hotel offers, Oct – Dec 2026: 6 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
 
 ---
 
@@ -697,7 +697,7 @@ Include preferred dates, group size, departure markets, accommodation level, des
 #### Where can we request a proposal?
 Use Request a Proposal to begin the local planning conversation.
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-Limited group hotel offers, Oct – Dec 2026: 9 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
+Limited group hotel offers, Oct – Dec 2026: 6 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
 
 ---
 
@@ -769,6 +769,18 @@ Independent leaders also describe the wider travel market. Their comments below 
 Shaikha Al Nowais, Secretary-General at UN Tourism — 20 January 2026 statement.
 “Travel & Tourism in Türkiye continues to grow at pace and is reaching record numbers.”
 Julia Simpson, President & CEO at the World Travel & Tourism Council — 29 April 2025 statement.
+### Corporate Events by Destination
+- Antalya: resort conferences, dealer meetings and galas; about €400–600 per person for a 3-night 5-star all-inclusive programme. Antalya event costs.
+- Istanbul: city conferences, launches and executive dinners for groups of 30–300; city conferences from about €500–650 per person. Istanbul event costs.
+- Cappadocia: leadership retreats and incentives for 15–100 guests in cave hotels; about €800–1,200 per person for 3 nights.
+- Bodrum: executive meetings and corporate hospitality for 15–80 guests; about €700–1,200 per person for a 4-night shoulder-season programme.
+Ranges are indicative per person, flights excluded — see the Turkey event cost guide or estimate your own programme.
+### Corporate Events by Sector
+- Banking and insurance: VakıfBank Management Summit, Türkiye İş Bankası corporate hospitality, Anadolu Sigorta 100th Anniversary, MAPFRE Sigorta corporate event.
+- Telecom and technology: Türk Telekom Business Partners Meeting, 5G technology event.
+- Automotive, energy and industry: TEMSA corporate event, Dinamik Otomotiv employee event, Bellona Dealer Meeting, CW Enerji Dealer & Sales Meeting.
+- Healthcare and pharma: Pierre Fabre meeting, 23rd National Surgery Congress.
+- Aviation and tourism: SunExpress corporate meeting.
 ### Recent Projects We Delivered
 Documented with photos and scope in Selected Works.
 #### Türk Telekom Business Partners Meeting — Rixos Sungate
@@ -778,6 +790,10 @@ Brand & Experiential · Antalya
 #### TEMSA Corporate Event — Calista Luxury Resort
 Calista Luxury Resort, Belek
 ### Corporate Events Turkey FAQ
+#### How much does a corporate event in Turkey cost per person?
+Indicative all-in budgets run from about €400–600 per person for a 3-night resort conference in Antalya and €500–650 for an Istanbul city conference, to €700–1,200 in Bodrum and €800–1,200 in Cappadocia; flights excluded.
+#### Can you run a corporate event in Cappadocia?
+Yes, for 15–100 guests in cave hotels in Göreme, Ürgüp and Uçhisar: leadership retreats, boardroom sessions for 10–30 and hosted dinners. For plenaries of 100+, Istanbul or Antalya fit better.
 #### What types of corporate events do you organise in Turkey?
 DMC Turkey Partner coordinates conferences, product launches, brand events, corporate retreats, team programmes, gala dinners and recognition events across Istanbul, Antalya, Belek, Bodrum and Cappadocia.
 #### What group sizes do you work with?
@@ -1241,6 +1257,16 @@ The clearer the brief, the faster we can define the right local operating scope.
 ### Local Execution. One Point of Coordination.
 DmcTurkeyPartner supports international agencies and planners across hotel sourcing, venues, transportation, meetings, incentives, event production, group operations and ground handling in Turkey. Instead of coordinating multiple local suppliers independently, you can work through one local operating partner from planning through delivery.
 Explore Services → Explore Destinations → Agency Partnerships →
+### Frequently Asked Questions
+#### Which contact route should I use?
+For a live project, send your dates, destination, group size and requirements through Request a Proposal. For a partnership or white-label conversation, book a partner call. For supplier or general business enquiries, email hello@dmcturkeypartner.com.
+#### How does a partner call work?
+It is a 30-minute call on Google Meet, booked through Calendly from the Book a Partner Call button. It suits agencies and planners exploring a Turkey partnership or white-label support.
+#### How quickly do you reply?
+We reply within 1 business day, and send an itemised proposal within 3–5 business days. Once you confirm, a named coordinator is assigned to the programme.
+#### Who operates DMC Turkey Partner?
+DMC Turkey Partner is operated by a registered Turkish travel agency, TÜRSAB Agency No. 12434, based in Muratpaşa, Antalya. The registered details are listed at the bottom of every page.
+Last updated: 30 November 2026
 ### Ready When the Brief Is.
 Send us the project details and let’s determine what needs to happen on the ground.
 Request a Proposal Discuss a Partnership
@@ -1258,8 +1284,18 @@ Güzeloba, 2268 Sok No:3307230 Muratpaşa/Antalya, Türkiye
 URL: https://dmcturkeypartner.com/request-proposal/
 
 ## Request a Proposal
-Tell us the essentials about your programme. We reply within 24 hours and send an itemised proposal within 3–5 business days; once you confirm, a named coordinator is assigned.
+Tell us the essentials about your programme. We reply within 1 business day and send an itemised proposal within 3–5 business days; once you confirm, a named coordinator is assigned.
 Local Turkey Execution White-Label / Agency-Safe Multi-Destination Support
+### Frequently Asked Questions
+#### How quickly will you reply to my brief?
+We reply within 1 business day, and send an itemised proposal within 3–5 business days. Once you confirm, a named coordinator is assigned to the programme.
+#### What should I include in my brief?
+The destination or preferred region, programme dates, expected group size, programme type, hotel requirements, meeting or venue requirements, transportation needs, production or event requirements and budget parameters, if available. The clearer the brief, the faster we can define the local scope.
+#### Is the proposal a binding quote or booking?
+No. An acknowledgement confirms that we received your enquiry, not a booking. A booking or service commitment is confirmed only through a written agreement; the proposal sets out the currency, included services, exclusions, taxes, validity and assumptions.
+#### I do not have a budget yet. Can I still send a brief?
+Yes. Budget is optional. If you want a starting figure first, the event cost calculator gives an indicative range by destination, group size, duration and programme level.
+Last updated: 30 November 2026
 
 ---
 
@@ -1304,6 +1340,14 @@ Each guide links through to the destinations, services and events most relevant 
 - Agency Partners
 - White-Label DMC
 - Talk to Our Team
+### Frequently Asked Questions
+#### Who are these guides for?
+MICE agencies, incentive travel companies, corporate event planners, meeting planners and conference organisers who are evaluating or planning a programme in Turkey.
+#### Where can I find event costs for Turkey?
+The Turkey event cost guide publishes indicative per-person budgets by destination, and the event cost calculator lets you model your own programme.
+#### What if my question is not covered?
+Send us your brief or book a partner call. We reply within 1 business day.
+Last updated: 30 November 2026
 ### Planning a Programme in Turkey?
 Share your destination, dates, group size and project requirements with our team.
 Send Us Your Brief Talk to Our Turkey Team
@@ -1589,12 +1633,12 @@ We run the local side of the programme so the agency does not have to manage eac
 #### Can you work white-label for our agency?
 Yes, where appropriate. The agency keeps the client relationship and we handle local execution, with communication kept agency-oriented.
 #### How quickly will we get a proposal?
-We reply within 24 hours and send an itemised proposal within 3–5 business days. Once you confirm, a named coordinator is assigned.
+We reply within 1 business day and send an itemised proposal within 3–5 business days. Once you confirm, a named coordinator is assigned.
 #### How do UK groups get to Turkey?
 From London there are daily flights to Istanbul (about 3.5–4 hours) with Turkish Airlines, British Airways and easyJet. Direct flights to Antalya run seasonally, May to October, and Bodrum has scheduled routes from London (about 3.5 hours). Schedules change by season, so check carriers for your dates.
 ### Send Your Brief
-Tell us the destination, group size and dates. We reply within 24 hours.
-- Reply within 24 hours
+Tell us the destination, group size and dates. We reply within 1 business day.
+- Reply within 1 business day
 - Itemised proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
@@ -1786,7 +1830,7 @@ We are also planning an invitation-based Antalya and Belek fam trip for agencies
 #### What is a fam trip?
 A familiarisation (fam) trip lets agency and corporate buyers see hotels, venues and suppliers in person before they recommend a destination to clients. A local DMC builds the itinerary and runs the logistics on the ground.
 #### Can you organise a fam trip for our own agency or client group?
-Yes. Send us the destination, the number of guests and the dates you have in mind. We reply within 24 hours and send an itemised proposal within 3–5 business days. Scope, inclusions and costs are agreed in writing before anything is booked.
+Yes. Send us the destination, the number of guests and the dates you have in mind. We reply within 1 business day and send an itemised proposal within 3–5 business days. Scope, inclusions and costs are agreed in writing before anything is booked.
 #### Which destinations can a fam trip cover?
 Antalya and Belek are the focus of this page. We also operate in Istanbul, Cappadocia and Bodrum, so a multi-destination itinerary is possible.
 #### Is the 2027 fam trip the same thing?
@@ -2053,7 +2097,7 @@ Destination, dates, group and room numbers, room configuration (single/twin/doub
 Share your destination, dates, group size, room requirements and programme brief. We can review accommodation needs alongside the wider local logistics required for your project.
 Request a Proposal Book a Partner Call
 Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-Limited group hotel offers, Oct – Dec 2026: 9 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
+Limited group hotel offers, Oct – Dec 2026: 6 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
 
 ---
 
@@ -3014,6 +3058,18 @@ Independent leaders also describe the wider travel market. Their comments below 
 Shaikha Al Nowais, Secretary-General at UN Tourism — 20 January 2026 statement.
 “Travel & Tourism in Türkiye continues to grow at pace and is reaching record numbers.”
 Julia Simpson, President & CEO at the World Travel & Tourism Council — 29 April 2025 statement.
+### Conference Organizer by Destination
+#### Antalya
+The largest plenaries: Antalya EXPO Center takes 2,500+ delegates, and resort ballrooms such as Titanic Mardan Palace (1,600 pax) and Barut Lara (1,000 pax) host residential conferences. Antalya event costs.
+#### Belek
+Resort conferences with meeting wings of 500–1,200 pax — Rixos Premium Belek (1,200), Cornelia Diamond (1,000), Regnum Carya (800) — 30–45 minutes from Antalya Airport. Belek event costs.
+#### Istanbul
+City congresses and corporate conferences: Hilton Istanbul Bomonti takes 2,000+ delegates; best suited to groups of 30–300. Istanbul event costs.
+#### Bodrum
+Executive meetings and board-level conferences for 15–80 guests, up to about 120 across several properties; larger plenaries fit Antalya or Istanbul better.
+#### Cappadocia
+Boardroom sessions for 10–30 people in cave-hotel meeting rooms, often as an incentive after a conference elsewhere; there is no convention centre for plenaries of 100+.
+Conferences and summits we have delivered: 23rd National Surgery Congress, Türkiye İş Bankası AKTOB Conference, VakıfBank Management Summit, Eksim Holding Management Summit and TUSAŞ Management Summit.
 ### Recent Projects We Delivered
 Documented with photos and scope in Selected Works.
 #### 23rd National Surgery Congress
@@ -3023,6 +3079,10 @@ Meetings & Conferences · Cosmos Theatre · Antalya
 #### TUSAŞ Management Summit — FAYRAP 2026
 Corporate Events · Antalya
 ### Meetings & Conferences Turkey FAQ
+#### What does a conference organizer in Turkey handle?
+Venue and hotel sourcing, delegate room blocks, airport transfers and shuttles, plenary and breakout production, registration desks, staffing, interpreters and on-site coordination — planned from your brief and run locally by one team.
+#### Which Turkish city suits a conference of 500 or more delegates?
+Antalya, where Antalya EXPO Center takes 2,500+ delegates and resort ballrooms take up to 1,600, or Belek, with resort meeting wings of 500–1,200. In Istanbul, Hilton Istanbul Bomonti takes 2,000+.
 #### What is the difference between a meeting, a conference and a congress in Turkey?
 A meeting (10–100 delegates) is typically a single session or short programme in a hotel meeting room, focused on decision-making or review. A conference (100–500+ delegates) spans 2–4 days with a structured multi-session programme, plenary and breakout spaces, dedicated AV production, hotel block accommodation and delegate transportation.
 A congress (500–5,000+ delegates) is a large multi-track professional gathering requiring a dedicated convention centre with simultaneous interpretation and exhibition space — Istanbul Congress Center (5,000+ pax) and Antalya EXPO Center (2,500+ pax) are Turkey's main congress venues.
@@ -4307,7 +4367,7 @@ Explore MICE services in Turkey, incentive travel programmes, corporate event ex
 These specialist services can be scoped individually or brought together where the project needs a single local execution layer. Sharing the programme objective, decision process and operational constraints early helps determine the most relevant destination-management support.
 Turkey destinations Antalya fam trips for agencies Antalya & Belek Fam Trip 2027 Antalya event costs hotel sourcing transportation logistics venue sourcing event production ground handling Antalya off-season dates Request an Antalya Proposal
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-Limited group hotel offers, Oct – Dec 2026: see the Lara offer windows or all 9 windows.
+Limited group hotel offers, Oct – Dec 2026: see the Lara offer windows or all 6 windows.
 
 ---
 
@@ -4372,7 +4432,7 @@ Review MICE in Turkey, incentive travel programmes and the MICE planning guide. 
 Use the linked services to define the workstream that needs local attention, whether the priority is a meeting agenda, hotel and group requirements, transport movements or an incentive function.
 Turkey destinations Antalya & Belek fam trips Fam Trip 2027 programme Belek event & conference costs meetings and conferences hotel sourcing transportation logistics incentive programmes event production Belek off-season dates Request a Belek Proposal
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
-Limited group hotel offers, Oct – Dec 2026: see the Belek offer windows or all 9 windows.
+Limited group hotel offers, Oct – Dec 2026: see the Belek offer windows or all 6 windows.
 
 ---
 
@@ -4508,7 +4568,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/
 Current season: Winter 2026/27 · Last updated: October 2026
 Off-peak dates are the weeks when Turkey’s resort and city hotels have conference capacity to spare. For agencies and corporate planners with flexible dates, that can mean lower rates and better availability for the same programme. This page compares the planning windows by destination and shows how we price your dates side by side with peak-season options.
 Compare Dates & Event Costs Off-season in Belek
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### How the Comparison Works
@@ -4548,9 +4608,10 @@ Not all of them. Resorts and hotels close or reduce facilities at different time
 Yes. Choose “Compare off-peak and peak-season dates side by side” in the brief and we price the same programme in both windows. A proposal is not a booking.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 Limited group hotel offers, Oct – Dec 2026: 9 stay windows at 9 hotels in Lara and Belek. Compare dates and request group rates.
 
 ---
@@ -4562,7 +4623,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/belek/
 Current season: Winter 2026/27 · Last updated: October 2026
 Belek is Turkey’s resort-based meetings district: conference wings inside all-inclusive resorts, 30–45 minutes from Antalya Airport. From December to February the resorts are at their quietest, which is when agencies with flexible dates can plan dealer meetings, retreats and golf incentives with better availability and lower rates than in the spring and autumn peaks.
 Compare Dates & Event Costs
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 Scope of this page: resort-based programmes in Belek. For city hotels, city venues and the EXPO Center see the Antalya off-season page; for the all-year overview of Belek see the Belek destination guide.
@@ -4614,11 +4675,12 @@ Course availability and playing conditions vary in winter, so golf is confirmed 
 We price the same programme twice, in the off-peak window and in a peak-season window: same hotel category, scope, group size and nights. The difference is shown line by line in your proposal.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
 Off-season events in Turkey Belek destination guide Belek event costs VakıfBank summit, Titanic Belek Antalya off-season guide Antalya destination guide
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
 
@@ -4629,7 +4691,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/antalya/
 Current season: Winter 2026/27 · Last updated: October 2026
 Antalya combines a city with a coastline: city hotels, the Antalya EXPO Center and resort hotels all within reach of Antalya Airport. From December to February demand from conference and incentive groups is lower, which gives agencies with flexible dates more availability and more room to negotiate for conferences, corporate events and city-and-coast programmes.
 Compare Dates & Event Costs Off-season in Belek
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 Scope of this page: Antalya city and coast. Resort-based meetings and golf incentives in the Belek resort district are covered on the Belek off-season page; for an all-year overview see the Antalya destination guide.
@@ -4681,11 +4743,12 @@ Many city hotels operate all year, but resorts and venues differ in which facili
 We price the same programme twice, in the off-peak window and in a peak-season window: same hotel category, scope, group size and nights. The difference is shown line by line in your proposal.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
 Off-season events in Turkey Antalya destination guide Antalya event costs Antalya transfer prices Belek off-season guide Istanbul off-season guide
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
 
@@ -4696,7 +4759,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/istanbul/
 Current season: Winter 2026/27 · Last updated: October 2026
 Istanbul is Turkey’s city destination for conferences, executive meetings and corporate events, with the largest concentration of meeting-capable city hotels. In January and February demand from conference groups is lower, which gives planners with flexible dates more availability and more room to negotiate. Because Istanbul is priced line by line, we show the date comparison the same way.
 Compare Dates & Event Costs Off-season in Antalya
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 Scope of this page: city programmes in Istanbul: business hotels, city venues and short-stay groups. For resort-based programmes see Belek; for city and coast in the south see Antalya. For an all-year overview see the Istanbul destination guide.
@@ -4747,11 +4810,12 @@ City hotels generally operate all year, but meeting rooms, venues and events cal
 We price the same programme twice, in the off-peak window and in a peak-season window: same hotel category, scope, group size and nights. The difference is shown line by line in your proposal.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
 Off-season events in Turkey Istanbul destination guide Istanbul event costs Antalya off-season guide Belek off-season guide
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
 
@@ -4762,7 +4826,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/bodrum/
 Current season: Winter 2026/27 · Last updated: October 2026
 Bodrum is a small-group destination: boutique hotels, private villas and Aegean experiences for incentives and executive retreats of roughly 15–80 guests. The planning window runs from October to April. It is a different kind of off-season from Antalya’s: October and April are the strongest months for small groups, while from November to March many boutique hotels and gulet operators close, so availability is confirmed before anything is quoted.
 Compare Dates & Event Costs Off-season in Istanbul
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 Scope of this page: small-group and premium programmes in Bodrum. For resort conferences see Belek or Antalya; for an all-year overview see the Bodrum destination guide.
@@ -4811,11 +4875,12 @@ Gulet and yacht programmes depend on operator availability and sea conditions, a
 We price the same programme twice, in the off-peak window and in a peak-season window: same hotel category, scope, group size and nights. The difference is shown line by line in your proposal.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
 Off-season events in Turkey Bodrum destination guide Turkey event costs Istanbul off-season guide Antalya off-season guide
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
 
@@ -4826,7 +4891,7 @@ URL: https://dmcturkeypartner.com/off-season-events-turkey/cappadocia/
 Current season: Winter 2026/27 · Last updated: October 2026
 Cappadocia suits small and mid-sized groups that want an experience rather than a conference: cave hotels, valley walks and private dinners. The planning window is December to February, excluding New Year week. It is the quietest and coldest part of the year, and hot air balloon flights are far less reliable, so this window works best for groups that are comfortable without a guaranteed balloon.
 Compare Dates & Event Costs Off-season in Bodrum
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 Scope of this page: incentives and executive groups in Cappadocia. There is no convention centre, so large conferences are better placed in Istanbul or Antalya. For an all-year overview see the Cappadocia destination guide.
@@ -4873,11 +4938,12 @@ Properties differ in which rooms and services they keep open from December to Fe
 We price the same programme twice, in the off-peak window and in a peak-season window: same hotel category, scope, group size and nights. The difference is shown line by line in your proposal.
 ### Compare Dates & Event Costs
 Tell us the destination, group size and how flexible your dates are. We price the off-peak window and a peak-season window for the same programme.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Related
 Off-season events in Turkey Cappadocia destination guide Turkey event costs Bodrum off-season guide Istanbul off-season guide
+Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
 
@@ -4927,6 +4993,14 @@ Per-person budget data for Istanbul, Antalya, Belek, Cappadocia and Bodrum.
 #### Antalya DMC Guide
 Venues, hotels, transfer times and local event services for conferences and incentives in Antalya.
 These resources are designed for early-stage review and can support an agency’s own client strategy, proposal preparation and internal planning discussion. Use them to frame decisions before requesting local sourcing, supplier coordination or programme execution support.
+### Frequently Asked Questions
+#### What does the Insights section cover?
+Practical planning intelligence for international agencies and event professionals working in Turkey: costs, destination choice, programme trends and operational considerations.
+#### Are the figures in the insights current?
+Each article shows its publication or update date. Cost figures are indicative and dated; check the event cost guide for the latest published ranges.
+#### What if my question is not covered?
+Send us your brief or book a partner call. We reply within 1 business day.
+Last updated: 30 November 2026
 ### Planning a Programme in Turkey?
 Share your destination, dates, group size and programme requirements. We can help structure the local services and operational scope needed for your project.
 Request a Proposal Book a Partner Call
@@ -5119,7 +5193,7 @@ Antalya, with 1.9 million foreign visitors, followed by Istanbul with 1.8 millio
 #### Is Türkiye still a good choice for a 2027 incentive or conference?
 The data shows demand slightly below a record year rather than a collapse, and Antalya still led all provinces. Check current travel advice for your market and compare shoulder-season quotations before deciding.
 ### Planning a Group Programme in Turkey?
-Send us your dates, group size and destination. We reply within 24 hours and send a detailed proposal in 3–5 business days.
+Send us your dates, group size and destination. We reply within 1 business day and send a detailed proposal in 3–5 business days.
 Request a Proposal
 Agency or incentive house? See white-label DMC support or become an agency partner.
 DMC Antalya Antalya Event Costs Incentive Travel Turkey Antalya Airport Transfers
@@ -5165,7 +5239,7 @@ It depends on where delegates start and where the hotel is. Istanbul Airport off
 #### When should we book a 2027 group programme in Türkiye?
 For spring and autumn resort programmes, request quotations before the leisure early-booking period, which hoteliers expect to run from early January to the end of March.
 ### Planning a Group Programme in Turkey?
-Send us your dates, group size and destination. We reply within 24 hours and send a detailed proposal in 3–5 business days.
+Send us your dates, group size and destination. We reply within 1 business day and send a detailed proposal in 3–5 business days.
 Request a Proposal
 Agency or incentive house? See white-label DMC support or become an agency partner.
 DMC Istanbul Istanbul Event Costs MICE Turkey Incentive Travel Turkey
@@ -5624,6 +5698,16 @@ Indicative budget for a 3-night city-hotel corporate event.
 Indicative budget for a 4-night resort-based corporate retreat.
 Turkey event costs Turkey destinations Selected Works
 Planning estimate disclaimer: this calculator provides indicative, non-binding planning ranges. It excludes international flights unless stated, and does not represent a quotation. Actual pricing depends on confirmed dates, hotel contracting, exchange rates and final scope. Last reviewed: September 2026.
+### Frequently Asked Questions
+#### What does the calculator estimate include?
+Accommodation, food and beverage, transfers and local transport, meeting and production requirements, hosted experiences, gala components where relevant, and local DMC operations — adjusted by destination, group size, duration and programme level.
+#### Do I need to give my email to use it?
+No. The calculator works without an email address. You can choose to email yourself the estimate or turn it into a proposal request.
+#### How accurate is the estimate?
+It is an indicative range for early planning, not a binding quote. Final pricing depends on dates, group size, supplier availability, scope, currency and taxes.
+#### How do I turn my estimate into a proposal?
+Use the proposal button under your result: your assumptions are carried into the request, so you do not enter the same information twice. We reply within 1 business day, and send an itemised proposal within 3–5 business days. Once you confirm, a named coordinator is assigned to the programme.
+Last updated: 30 November 2026
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
@@ -5635,7 +5719,7 @@ URL: https://dmcturkeypartner.com/group-hotel-offers-turkey/
 Offer windows: Oct – Dec 2026 · Last updated: October 2026
 We have secured 13 limited stay windows at 9 hotels in Lara and Belek for agencies and corporate planners with flexible dates. Pick a hotel and window, tell us your group size, and we confirm availability and rate validity in an itemised proposal. Rates are on request.
 Request Group Rates Ask on WhatsApp
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Next Window Opening
@@ -5723,7 +5807,7 @@ Yes, other dates can be quoted, but the offer basis may not apply. We tell you w
 Agencies, corporate planners and incentive organisers booking meetings, incentive trips and group stays in Antalya. Send the group size and event type and we recommend the best-fitting window.
 ### Request Group Rates for an offer window
 Tell us the group size and dates. We confirm availability and rate validity for the window and reply with an itemised proposal. Rates are not published.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 
@@ -5736,7 +5820,7 @@ URL: https://dmcturkeypartner.com/group-hotel-offers-turkey/lara/
 Offer windows: Oct – Dec 2026 · Last updated: October 2026
 Antalya's city-side resort coast, close to Antalya Airport. 9 limited stay windows across 6 hotels for groups with flexible dates. Choose a hotel and window and we confirm availability and rate validity. Rates are on request.
 Request Group Rates Ask on WhatsApp
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Lara Offer Windows by Date
@@ -5782,7 +5866,7 @@ No. Rates are confirmed per request, with availability and rate validity, in an 
 Send your dates, group size and event type. We compare the windows that fit and flag any that overlap other events in Antalya.
 ### Request Group Rates for an offer window
 Tell us the group size and dates. We confirm availability and rate validity for the window and reply with an itemised proposal. Rates are not published.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 
@@ -5795,7 +5879,7 @@ URL: https://dmcturkeypartner.com/group-hotel-offers-turkey/belek/
 Offer windows: Oct – Dec 2026 · Last updated: October 2026
 Turkey's resort-based meetings district, 30–45 minutes from Antalya Airport. 4 limited stay windows across 3 hotels for groups with flexible dates. Choose a hotel and window and we confirm availability and rate validity. Rates are on request.
 Request Group Rates Ask on WhatsApp
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 ### Belek Offer Windows by Date
@@ -5827,7 +5911,7 @@ No. Rates are confirmed per request, with availability and rate validity, in an 
 Send your dates, group size and event type. We compare the windows that fit and flag any that overlap other events in Antalya.
 ### Request Group Rates for an offer window
 Tell us the group size and dates. We confirm availability and rate validity for the window and reply with an itemised proposal. Rates are not published.
-- Reply within 24 hours
+- Reply within 1 business day
 - Side-by-side proposal in 3–5 business days
 - Named coordinator once you confirm
 
@@ -5997,6 +6081,14 @@ Entertainment
 #### International Artist Celebration — Performance Staffing
 Event Staffing · Live Event Support
 View Project →
+### Frequently Asked Questions
+#### What kind of projects are listed?
+Meetings and conferences, corporate events, incentives and dealer meetings, brand and experiential events, entertainment and special projects delivered across Turkey, mostly in Antalya and Belek.
+#### Do the projects include agency partnerships?
+Yes. The list covers direct projects and agency partnerships. Each project page states our local scope and the services we delivered.
+#### Can I see a project similar to my brief?
+Yes. Filter the list by event type, or send your brief and we will point you to the closest projects we have delivered.
+Last updated: 30 November 2026
 ### Planning a program in Turkey?
 From meetings and corporate events to complex on-ground operations, our local team can build the right execution model around your brief.
 Request a Proposal Book a Partner Call
@@ -7730,6 +7822,14 @@ View event details →
 This calendar is an independent industry resource. If your agency or corporate team is separately planning a meeting, incentive, conference or corporate event in Turkey, DmcTurkeyPartner.com provides local destination management, MICE and white-label execution support. See also the Turkey corporate event cost guide and the Antalya event services pages.
 Explore MICE Turkey Talk to Our Team
 Calendar last reviewed: 31 August 2026. Individual event pages are reviewed and fact-checked on an ongoing basis; see each event page for its specific last-verified date and official source.
+### Frequently Asked Questions
+#### What does the MICE events calendar cover?
+Major MICE trade shows, incentive travel events, business travel events and international conferences that are useful to MICE agencies, incentive buyers and event planners.
+#### How are the dates checked?
+Every event is verified against official or organiser sources, and each event page names its source.
+#### When will 2027 dates be listed?
+As soon as organisers announce them. Where a future edition has not been officially announced, we say so rather than estimate it.
+Last updated: 30 November 2026
 Request a proposal · Prefer WhatsApp? Message our team on WhatsApp · We reply within 1 business day.
 
 ---
@@ -7772,11 +7872,11 @@ Schedule a Meeting
 Turkey-focused destination management companies are regularly present at IBTM World, reflecting continued demand from European and international agencies for MICE and incentive programmes in Turkey.
 Looking for a DMC partner in Turkey? Talk to our team →
 ### IBTM World FAQ
-#### When is IBTM World 2026?
-IBTM World 2026 runs 17 November 2026 to 19 November 2026.
-#### Where is IBTM World 2026 held?
+#### When is IBTM World 2026 in Barcelona?
+IBTM World 2026 in Barcelona runs 17 November 2026 to 19 November 2026.
+#### Where is IBTM World 2026 in Barcelona held?
 At Fira Barcelona Gran Via, Barcelona, Spain.
-#### What is IBTM World 2026?
+#### What is IBTM World 2026 in Barcelona?
 IBTM World is a long-running global exhibition for the meetings, incentives, conferences and events industry, held annually in Barcelona and organised by RX Global.
 #### Where can I find official IBTM World information?
 On the organiser's official website, https://www.ibtmworld.com/. Dates and venue on this page were checked against it.
