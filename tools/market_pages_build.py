@@ -189,7 +189,7 @@ CHROME_DE = {
     "Hostesses": "Hostessen", "Interpreters": "Dolmetscher", "Private Transfers": "Privattransfers",
     "Airport Transfers": "Flughafentransfers", "Urgent Support": "Dringende Unterst\u00fctzung",
     "Last-Minute Services": "Last-Minute-Services", "Company": "Unternehmen", "About": "\u00dcber uns",
-    "Agency Partners": "Agenturpartner", "Selected Works": "Referenzen", "Why Turkey": "Warum T\u00fcrkei",
+    "Agency Partners": "Agenturpartner", "Selected Works": "Referenzen", "Industries": "Branchen", "Why Turkey": "Warum T\u00fcrkei",
     "Guides": "Leitf\u00e4den", "Insights": "Einblicke", "MICE Calendar": "MICE-Kalender", "Contact": "Kontakt",
     "Book a Partner Call": "Partnergespr\u00e4ch buchen", "Request a Proposal": "Angebot anfragen",
     "Local DMC, MICE and white-label event execution across Turkey.": "Lokale DMC-, MICE- und White-Label-Eventumsetzung in der T\u00fcrkei.",

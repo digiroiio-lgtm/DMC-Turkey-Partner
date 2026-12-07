@@ -68,7 +68,7 @@ CHROME_PL = {
     "Exhibition Stands": "Stoiska targowe", "Event Staff": "Personel eventowy",
     "Airport Transfers & Transport": "Transfer z lotniska i transport", "Transfer Prices": "Ceny transferów",
     "Last-Minute Support": "Wsparcie last minute", "Company": "Firma", "About": "O nas",
-    "Agency Partners": "Partnerzy agencyjni", "Selected Works": "Realizacje", "Why Turkey": "Dlaczego Turcja",
+    "Agency Partners": "Partnerzy agencyjni", "Selected Works": "Realizacje", "Industries": "Branże", "Why Turkey": "Dlaczego Turcja",
     "Guides": "Poradniki", "Insights": "Analizy", "MICE Calendar": "Kalendarz MICE", "Contact": "Kontakt",
     "Book a Partner Call": "Umów rozmowę", "Request a Proposal": "Zapytaj o ofertę",
     "Local DMC, MICE and white-label event execution across Turkey.":

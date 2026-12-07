@@ -41,7 +41,7 @@ FIG_BEGIN, FIG_END = "<!-- visual-photo:begin -->", "<!-- visual-photo:end -->"
 
 SKIP = re.compile(
     r"^(group-hotel-offers-turkey|off-season-events-turkey|antalya-transfer-prices|agency-fam-trip-2027|"
-    r"antalya-fam-trip-2027|antalya-fam-trips|cs|de|pl|cookie-policy|privacy-policy|terms|production-showcase|"
+    r"antalya-fam-trip-2027|antalya-fam-trips|cs|de|pl|industries|cookie-policy|privacy-policy|terms|production-showcase|"
     r"event-cost-calculator|request-proposal)(/|$)"
 )
 

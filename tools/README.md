@@ -412,3 +412,11 @@ COP31 ended on 20 November. The site does not claim it delivered COP31 work.
 | `aeo_faqs.py` (`HUBS`) | FAQ + FAQPage JSON-LD on request-proposal, contact, event-cost-calculator, selected-works, events, guides and insights. Answers restate what those pages, the contact page or the terms already say. |
 | `sprint2_pages.py` | Meetings & Conferences retitled for "conference organizer turkey" (keyword_map owner) with a by-destination section; corporate events gets by-destination and by-sector sections; two FAQ items each. |
 | Reply promise | One promise site-wide: "We reply within 1 business day" (EN), "innerhalb eines Werktags" (DE), "do 1 pracovního dne" (CS); itemised proposal in 3–5 business days. |
+
+## Sprint 3 — industry pages and sector filter (7 December 2026)
+
+| Tool | What it does |
+|---|---|
+| `industry_data.py` | Sector of every Selected Works project, and the copy for the four sector pages (facts from project pages, destination capacities and `/event-costs/` only). |
+| `industry_pages_build.py` | Builds `/industries/` and four sector pages (banking & insurance, automotive & industry, healthcare & pharma, technology & telecom). Full builder; excluded from `site_cta.py` and `visual_enhance.py`. |
+| `works_sector_filter.py` | `data-sector` on every `/selected-works/` card, a "By sector" filter row, and an industry link on project pages in those four sectors. |

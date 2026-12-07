@@ -579,7 +579,11 @@
     function applyFilter(category) {
       var visibleCount = 0;
       cards.forEach(function (card) {
-        var matches = !category || card.getAttribute("data-category") === category;
+        // "sector:<slug>" buttons filter by industry; the rest by event category.
+        var matches = !category ||
+          (category.indexOf("sector:") === 0
+            ? card.getAttribute("data-sector") === category.slice(7)
+            : card.getAttribute("data-category") === category);
         card.hidden = !matches;
         if (matches) {
           visibleCount += 1;

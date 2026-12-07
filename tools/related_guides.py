@@ -46,6 +46,7 @@ G = {
     "hotels-lara": ("/group-hotel-offers-turkey/lara/", "Lara Group Hotel Offers"),
     "hotels-belek": ("/group-hotel-offers-turkey/belek/", "Belek Group Hotel Offers"),
     "calc": ("/event-cost-calculator/", "Event Cost Calculator"),
+    "industries": ("/industries/", "Corporate Events by Industry"),
 }
 
 TARGETS = {
@@ -58,9 +59,9 @@ TARGETS = {
     "services/meetings-conferences": ["mice", "cost", "events", "offseason"],
     "services/transportation-logistics": ["transfers", "mice", "offseason"],
     "services/venue-sourcing": ["mice", "costs", "offseason", "why"],
-    "mice-turkey": ["mice", "cost", "events", "wtm", "ibtm", "imex"],
+    "mice-turkey": ["mice", "cost", "events", "industries", "wtm", "ibtm"],
     "incentive-travel-turkey": ["incentive", "costs", "offseason", "os-cappadocia", "os-bodrum"],
-    "corporate-events-turkey": ["cost", "costs", "mice", "offseason"],
+    "corporate-events-turkey": ["cost", "costs", "mice", "offseason", "industries"],
     "group-travel-turkey": ["hotels", "offseason", "transfers", "why"],
     "dmc-turkey": ["mice", "why", "costs", "incentive", "events"],
     "white-label-dmc-turkey": ["mice", "costs", "events", "itb"],
