@@ -3478,3 +3478,19 @@ body.offpeak-open {
   margin-top: var(--space-2, 12px);
   font-size: 0.875rem;
 }
+
+/* Selected Works sector filter row (Sprint 3, Dec 2026) */
+.works-filters--sector {
+  margin-top: 0.5rem;
+  align-items: center;
+}
+.works-filters__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+/* Filtered-out Selected Works cards: .work-card sets display, so [hidden] needs its own rule. */
+.work-card[hidden] {
+  display: none;
+}

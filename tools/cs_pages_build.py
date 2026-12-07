@@ -55,7 +55,7 @@ CHROME_CS = {
     "Hostesses": "Hostesky", "Interpreters": "Tlumočníci", "Private Transfers": "Soukromé transfery",
     "Airport Transfers": "Transfery z letiště", "Urgent Support": "Urgentní podpora",
     "Last-Minute Services": "Služby na poslední chvíli", "Company": "Společnost", "About": "O nás",
-    "Agency Partners": "Partneři z řad agentur", "Selected Works": "Reference", "Why Turkey": "Proč Turecko",
+    "Agency Partners": "Partneři z řad agentur", "Selected Works": "Reference", "Industries": "Odvětví", "Why Turkey": "Proč Turecko",
     "Guides": "Průvodci", "Insights": "Poznatky", "MICE Calendar": "Kalendář MICE", "Contact": "Kontakt",
     "Book a Partner Call": "Domluvit hovor", "Request a Proposal": "Poptat nabídku",
     "Local DMC, MICE and white-label event execution across Turkey.": "Místní DMC, MICE a white-label realizace akcí po celém Turecku.",

@@ -87,25 +87,26 @@ CORPORATE_SECTIONS = section("Corporate Events by Destination", (
     'cost guide</a> or <a href="/event-cost-calculator/">estimate your own programme</a>.</p>'),
     "corporate-events-by-destination") + section("Corporate Events by Sector", (
     "      <ul>"
-    "<li><strong>Banking and insurance:</strong> "
+    "<li><strong><a href=\"/industries/banking-insurance-events-turkey/\">Banking and insurance</a>:</strong> "
     + ", ".join([sw("vakifbank-management-summit-titanic-belek", "VakıfBank Management Summit"),
                  sw("turkiye-is-bankasi-corporate-hospitality", "Türkiye İş Bankası corporate hospitality"),
                  sw("anadolu-sigorta-100th-anniversary", "Anadolu Sigorta 100th Anniversary"),
                  sw("mapfre-sigorta-corporate-event", "MAPFRE Sigorta corporate event")]) + ".</li>"
-    "<li><strong>Telecom and technology:</strong> "
+    "<li><strong><a href=\"/industries/technology-telecom-events-turkey/\">Telecom and technology</a>:</strong> "
     + sw("turk-telekom-business-partners-meeting", "Türk Telekom Business Partners Meeting") + ", "
     + sw("5g-technology-event-sueno-belek", "5G technology event") + ".</li>"
-    "<li><strong>Automotive, energy and industry:</strong> "
+    "<li><strong><a href=\"/industries/automotive-industry-events-turkey/\">Automotive, energy and industry</a>:</strong> "
     + ", ".join([sw("temsa-corporate-event-calista-belek", "TEMSA corporate event"),
                  sw("dinamik-otomotiv-employee-event", "Dinamik Otomotiv employee event"),
                  sw("bellona-dealer-meeting", "Bellona Dealer Meeting"),
                  sw("cw-enerji-dealer-sales-meeting", "CW Enerji Dealer &amp; Sales Meeting")]) + ".</li>"
-    "<li><strong>Healthcare and pharma:</strong> "
+    "<li><strong><a href=\"/industries/healthcare-pharma-meetings-turkey/\">Healthcare and pharma</a>:</strong> "
     + sw("pierre-fabre-titanic-belek", "Pierre Fabre meeting") + ", "
     + sw("23rd-national-surgery-congress", "23rd National Surgery Congress") + ".</li>"
     "<li><strong>Aviation and tourism:</strong> "
     + sw("sunexpress-corporate-meeting-antalya", "SunExpress corporate meeting") + ".</li>"
-    "</ul>"), "corporate-events-by-sector")
+    "</ul>\n"
+    '      <p><a href="/industries/">All industries we serve</a>.</p>'), "corporate-events-by-sector")
 
 CORPORATE_FAQ = [
     ("How much does a corporate event in Turkey cost per person?",

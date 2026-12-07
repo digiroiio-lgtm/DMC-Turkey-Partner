@@ -34,7 +34,7 @@ PROMISE = "We reply within 1 business day."
 CLOSE_BEGIN, CLOSE_END = "<!-- site-cta-close:begin -->", "<!-- site-cta-close:end -->"
 HERO_BEGIN, HERO_END = "<!-- site-cta-hero:begin -->", "<!-- site-cta-hero:end -->"
 
-EXCLUDE = re.compile(r"^(cs|de|pl|cop31-[^/]+|cookie-policy|privacy-policy|terms|request-proposal|group-hotel-offers-turkey|agency-fam-trip-2027|antalya-fam-trip-2027|antalya-transfer-prices)(/|$)")
+EXCLUDE = re.compile(r"^(cs|de|pl|industries|cop31-[^/]+|cookie-policy|privacy-policy|terms|request-proposal|group-hotel-offers-turkey|agency-fam-trip-2027|antalya-fam-trip-2027|antalya-transfer-prices)(/|$)")
 HERO_PAGES = re.compile(
     r"^(mice-turkey|incentive-travel-turkey|corporate-events-turkey|group-travel-turkey|about|"
     r"event-costs(/[^/]+)?|destinations(/[^/]+)?|events(/[^/]+)?|insights/[^/]+)$"

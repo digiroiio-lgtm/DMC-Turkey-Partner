@@ -42,6 +42,7 @@ COLUMNS = (
     ("Company", (
         ("/about/", "About"),
         ("/selected-works/", "Selected Works"),
+        ("/industries/", "Industries"),
         ("/agency-partners/", "Agency Partners"),
         ("/event-costs/", "Event Costs"),
         ("/insights/", "Guides & Insights"),
