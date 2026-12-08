@@ -1,0 +1,77 @@
+{
+  "key": "2026-12-turkiye-fourth-most-visited",
+  "lang": "de",
+  "slug": "tuerkei-viertmeistbesuchtes-land-2025-mice-planung",
+  "type": "Marktanalyse",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "title": "Türkei auf Platz vier der Reiseländer: Was das für MICE heißt",
+  "description": "Die Türkei zählte 2025 {{tr_2025}} internationale Besucher, Platz vier weltweit, bei den Einnahmen aber nur Platz {{rev_rank}}. Warum Kongresse zählen.",
+  "h1": "Die Türkei ist das viertmeistbesuchte Land der Welt: Warum ihr nächstes Ziel Tagungs- und Incentive-Gruppen begünstigt",
+  "crumb": "Türkei Platz vier, 2025",
+  "card": "Die Türkei lag 2025 mit {{tr_2025}} internationalen Besuchern weltweit auf Platz vier, bei den Tourismuseinnahmen nur auf Platz {{rev_rank}}. Warum diese Lücke MICE-Planern hilft.",
+  "lede": "Die Türkei war 2025 mit {{tr_2025}} internationalen Besuchern das viertmeistbesuchte Land der Welt, nur hinter Frankreich, Spanien und den USA. Das zeigen Zahlen auf Basis von UN Tourism und nationalen Statistiken, über die die Nachrichtenagentur Anadolu berichtete. Bei den Einnahmen reichte es dagegen nur für Platz {{rev_rank}}. Für Agenturen und Unternehmen ist diese Lücke der spannendere Teil der Nachricht, denn die Segmente, die die türkische Branche jetzt ausbauen will, sind Kongresse, Incentives und andere ausgabestarke Gruppen.",
+  "facts": {
+    "tr_2025": {"value": "62 Mio.", "claim": "Internationale Besucher in der Türkei 2025 (Platz vier weltweit)", "source": "dailysabah-rank"},
+    "tr_2000": {"value": "rund 9,6 Mio.", "claim": "Internationale Besucher in der Türkei im Jahr 2000, damals außerhalb der weltweiten Top Fünfzehn", "source": "dailysabah-rank"},
+    "world_2000": {"value": "674 Mio.", "claim": "Internationale Ankünfte weltweit im Jahr 2000", "source": "dailysabah-rank"},
+    "world_2025": {"value": "1,52 Mrd.", "claim": "Internationale Ankünfte weltweit 2025", "source": "dailysabah-rank"},
+    "fr_2025": {"value": "rund 102 Mio.", "claim": "Internationale Besucher in Frankreich 2025 (Platz eins)", "source": "dailysabah-rank"},
+    "es_2025": {"value": "96,8 Mio.", "claim": "Internationale Besucher in Spanien 2025 (Platz zwei)", "source": "dailysabah-rank"},
+    "us_2025": {"value": "68,3 Mio.", "claim": "Internationale Besucher in den USA 2025 (Platz drei)", "source": "dailysabah-rank"},
+    "it_2025": {"value": "61,5 Mio.", "claim": "Internationale Besucher in Italien 2025 (Platz fünf, knapp hinter der Türkei)", "source": "dailysabah-rank"},
+    "rev_rank": {"value": "sieben", "claim": "Weltweiter Rang der Türkei bei den Tourismuseinnahmen 2025", "source": "hdn-rank"},
+    "rev_target": {"value": "100 Mrd. US-Dollar", "claim": "Angestrebte jährliche Tourismuseinnahmen der Türkei (ein Ziel, keine Prognose)", "source": "dailysabah-rank"},
+    "high_value": {"value": "das Zwei- bis Dreifache", "claim": "Mögliche Ausgaben pro Nacht im Gesundheits-, Kongress- und Messe-, Kreuzfahrt-, Sport- und Yachttourismus im Vergleich zu klassischen Urlaubern (Branchenschätzung)", "source": "dailysabah-rank"},
+    "rev_2025": {"value": "65,2 Mrd. US-Dollar", "claim": "Tourismuseinnahmen der Türkei 2025", "source": "aa-record"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "dailysabah-rank", "name": "Daily Sabah, \"Türkiye ranks 4th among world's most visited countries in 2025\", mit Daten von UN Tourism und nationalen Tourismusstatistiken",
+     "url": "https://www.dailysabah.com/turkiye/turkiye-ranks-4th-among-worlds-most-visited-countries-in-2025/news",
+     "published": "6. Dezember 2026", "accessed": "2026-12-08"},
+    {"id": "hdn-rank", "name": "Hürriyet Daily News mit Anadolu Agency, \"Türkiye climbs up in most visited countries list\"",
+     "url": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+     "published": "6. Dezember 2026", "accessed": "2026-12-08"},
+    {"id": "aa-record", "name": "Anadolu Agency, \"Türkiye posts record high tourism revenue and tourist count despite geopolitical challenges\"",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-posts-record-high-tourism-revenue-and-tourist-count-despite-geopolitical-challenges/3825285",
+     "published": "9. Februar 2026", "accessed": "2026-12-08"}
+  ],
+  "sections": [
+    {"h2": "Meistbesuchte Länder der Welt: Ranking 2025",
+     "list": [
+       "Frankreich: {{fr_2025}} internationale Besucher, weiterhin das meistbesuchte Land der Welt.",
+       "Spanien: {{es_2025}}; USA: {{us_2025}}.",
+       "Türkei: {{tr_2025}}, Platz vier, knapp vor Italien mit {{it_2025}}.",
+       "Im Jahr 2000 zählte die Türkei {{tr_2000}} Besucher und gehörte nicht zu den Top Fünfzehn. Im selben Vierteljahrhundert stiegen die internationalen Ankünfte weltweit von {{world_2000}} auf {{world_2025}}.",
+       "Bei den Tourismuseinnahmen lag die Türkei auf Platz {{rev_rank}}, also unter ihrem Rang bei den Besucherzahlen. Die Einnahmen 2025 betrugen {{rev_2025}}."
+     ]},
+    {"h2": "Warum die Türkei pro Gast weniger verdient, als ihr Rang vermuten lässt",
+     "paragraphs": [
+       "An Masse hat es der Türkei nie gefehlt. Große All-inclusive-Resorts an der Küste von Antalya, gute Flugverbindungen und günstige Preise bringen Jahr für Jahr zig Millionen Urlauber. Doch wer im All-inclusive-Hotel bleibt, gibt draußen wenig aus, und einen großen Teil des Jahres ist es an der Küste ruhig. Ökonomen und Branchenvertreter sehen darin den Grund, warum das Land bei den Einnahmen schlechter dasteht als bei den Ankünften.",
+       "Erklärtes Ziel sind jährliche Tourismuseinnahmen von {{rev_target}}. Das ist ein Ziel, keine Prognose, und der Weg dorthin führt laut Branche nicht über mehr Betten, sondern über höhere Ausgaben pro Gast: Städte- und Kulturreisen, Gastronomie, Winter- und Naturprogramme sowie Reisen, die sich über alle Regionen und alle zwölf Monate verteilen statt auf Badewochen im Sommer.",
+       "Die Gesamtzahlen für 2025 unterscheiden sich je nach Quelle und Zählweise. Wer eine Zahl in ein Kundenangebot übernimmt, sollte deshalb die Quelle nennen."
+     ]},
+    {"h2": "Was das für Gruppen- und MICE-Planung in der Türkei bedeutet",
+     "paragraphs": [
+       "Die für Planer nützlichste Stelle in den Berichten ist die Liste der Segmente, die die türkische Branche als besonders wertvoll ansieht: Gesundheitstourismus, Kongresse und Messen, Kreuzfahrten, Sport und Yachting. Nach der zitierten Branchenschätzung können die Ausgaben pro Nacht in diesen Segmenten {{high_value}} eines klassischen Urlaubers erreichen. Kongress- und Incentive-Gruppen sind genau das Geschäft, das Destinationen, Hotels und Locations stärker wollen.",
+       "In der Praxis zeigt sich das eher in Entgegenkommen als in Rabatten. Hotels mit großen Tagungsflächen füllen Neben- und Wintersaison gern mit Gruppen; türkische Tourismusvertreter betonen seit Langem, dass das Kongressgeschäft im Winter und Frühjahr am stärksten ist, wenn die Urlaubsnachfrage an der Küste gering ist. Für Planer heißt das: mehr Auswahl bei Tagungsräumen, Zimmerkontingenten und Dienstleistern außerhalb der Sommerspitze und mehr Bereitschaft, ein Programm anzupassen.",
+       "Auch der Ausbau von Stadt-, Kultur- und Genusserlebnissen zählt. Genau daraus werden Incentive-Programme gebaut: exklusiver Zugang zu historischen Stätten in Istanbul, Abende mit Küche und Wein, Bootstage auf dem Bosporus oder an der Türkisküste und Aktivprogramme im Hinterland. Wo Destinationen in solche Erlebnisse investieren, lässt sich leichter ein Programm planen, das exklusiv wirkt und nicht wie ein Hotelaufenthalt mit Galadinner.",
+       "Schließlich fordern die Berichte mehr Direktflüge aus Nordamerika, Fernost und den Golfstaaten. Kommen sie, erreichen Fernreise-Teilnehmer die Türkei leichter ohne Umstieg, was internationale Kongresse und länderübergreifende Händlertagungen stärkt."
+     ]},
+    {"h2": "Praktische Schritte für Kongress oder Incentive in der Türkei 2027",
+     "list": [
+       "Zuerst Neben- und Wintertermine prüfen: Von Oktober bis April gibt es an der Küste meist die größte Auswahl an Tagungsflächen und die flexibelsten Hotels.",
+       "Hotels und Locations fragen, was sie einer Gruppe außerhalb der Hauptsaison zusätzlich bieten, etwa Tagungsräume, Upgrades oder Aktivitäten, statt nur nach einer niedrigeren Zimmerrate zu fragen.",
+       "Jeden Tag mindestens ein Erlebnis außerhalb des Hotels einplanen, von der Führung durch eine historische Stätte bis zum Genussabend, damit das Programm nicht vom All-inclusive-Angebot abhängt.",
+       "Für Teilnehmer von weit her zuerst die Direktverbindungen nach Istanbul prüfen, bevor ein Küstenresort gewählt wird, und bei Bedarf einen Inlandsflug oder ein geteiltes Programm einplanen.",
+       "Besucher- oder Marktzahlen im Angebot immer mit Quelle und Prüfdatum angeben."
+     ]}
+  ],
+  "faq": [
+    ["Welche Länder waren 2025 die meistbesuchten der Welt?", "Frankreich mit {{fr_2025}} internationalen Besuchern, Spanien mit {{es_2025}}, die USA mit {{us_2025}}, die Türkei mit {{tr_2025}} und Italien mit {{it_2025}}, auf Basis von UN Tourism und nationalen Statistiken."],
+    ["Warum liegt die Türkei bei den Einnahmen hinter ihrem Rang bei den Besuchern?", "Viele Gäste kommen für All-inclusive-Badeurlaub und geben außerhalb des Hotels wenig aus. Bei den Einnahmen lag die Türkei 2025 auf Platz {{rev_rank}}; die Branche will deshalb ausgabestarke Segmente wie Kongresse, Gesundheits- und Kreuzfahrttourismus ausbauen."],
+    ["Eignet sich die Türkei in der Nebensaison für Kongresse?", "Ja. Das Kongressgeschäft ist im Winter und Frühjahr am stärksten, wenn Küstenhotels die meisten Tagungsflächen und die größte Flexibilität haben. Transfers, wetterfeste Locations und täglich mindestens ein Erlebnis außerhalb des Hotels einplanen."]
+  ],
+  "related": [["MICE Türkei", "/de/mice-tuerkei/"], ["Incentive-Reisen Türkei", "/de/incentive-reisen-tuerkei/"], ["Firmenevents Türkei", "/de/firmenevents-tuerkei/"], ["DMC Türkei", "/de/dmc-tuerkei/"]]
+}
