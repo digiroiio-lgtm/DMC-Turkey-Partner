@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import FOOTER, HEADER, ROOT  # noqa: E402
+import business_travel_build  # noqa: E402
 import cs_legal_text as legal  # noqa: E402
 import hreflang_clusters as hc  # noqa: E402
 import market_pages_build as mp  # noqa: E402
@@ -74,6 +75,7 @@ ARIA_CS = {"DMC Turkey Partner — home": "DMC Turkey Partner — úvodní strá
 def localise_chrome_cs(fragment):
     # The Czech Republic is not a Fam Trip target country: no Fam Trip CTA in the Czech chrome.
     fragment = site_header_cta.sync(fragment, False)
+    fragment = business_travel_build.strip_nav(fragment)  # English-only menu items
     fragment = re.sub(r'(<a href=")/dmc-turkey/("[^>]*>)DMC Turkey(</a>)',
                       lambda m: m.group(1) + CS_PATH + m.group(2) + "DMC Turecko" + m.group(3), fragment)
 

@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import FOOTER, HEADER, ROOT, table  # noqa: E402
+import business_travel_build  # noqa: E402
 import site_seo  # noqa: E402
 import hreflang_clusters as hc  # noqa: E402
 
@@ -206,6 +207,7 @@ ARIA_DE = {"DMC Turkey Partner \u2014 home": "DMC Turkey Partner \u2014 Startsei
 
 
 def localise_chrome(fragment):
+    fragment = business_travel_build.strip_nav(fragment)  # English-only menu items
     fragment = re.sub(r'(<a href=")/dmc-turkey/("[^>]*>)DMC Turkey(</a>)',
                       lambda m: m.group(1) + DE_PATH + m.group(2) + "DMC T\u00fcrkei" + m.group(3), fragment)
 
