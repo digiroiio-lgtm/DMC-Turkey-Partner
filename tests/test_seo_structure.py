@@ -139,6 +139,21 @@ class SiteToolsTests(unittest.TestCase):
         r = self.run_tool("tools/keyword_map.py")
         self.assertEqual(r.returncode, 0, r.stdout)
 
+    def test_every_indexable_page_loads_consent_and_ga4(self):
+        """Pages written by a builder must still carry the site-identity block (tools/site_seo.py):
+        without it there is no cookie banner, no GA4 and no Organization graph (Industries pages, Dec 2026)."""
+        missing = []
+        for path in ROOT.rglob("index.html"):
+            if ".git" in path.parts:
+                continue
+            text = path.read_text(encoding="utf-8")
+            if re.search(r'name="robots" content="noindex', text):
+                continue
+            block = re.search(r"<!-- site-identity:begin -->(.*?)<!-- site-identity:end -->", text, re.S)
+            if not block or 'src="/assets/js/privacy.js"' not in block.group(1) or 'data-ga4="G-' not in block.group(1):
+                missing.append(str(path.relative_to(ROOT)))
+        self.assertEqual(missing, [])
+
     def test_related_services_blocks_are_current(self):
         for rel in related_services.TARGETS:
             text = (ROOT / rel / "index.html").read_text(encoding="utf-8")
