@@ -26,6 +26,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import business_travel_data as data  # noqa: E402
+import site_seo  # noqa: E402
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import ROOT, cards, plain_list, steps  # noqa: E402
 
@@ -140,7 +141,8 @@ def head(spec, url, schema_blocks):
         '  <meta name="dmc:lead-source" content="Website">',
         '  <meta name="dmc:page-type" content="%s">' % spec["page_type"],
         '  <link rel="stylesheet" href="/assets/css/main.css">',
-        schema_blocks, "</head>",
+        # Site identity: Organization/WebSite graph and the consent-gated GA4 loader (tools/site_seo.py).
+        schema_blocks + "\n" + site_seo.identity_block() + "</head>",
     ])
 
 

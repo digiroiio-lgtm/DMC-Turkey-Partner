@@ -59,6 +59,12 @@ class BusinessTravelPageTests(unittest.TestCase):
             if '<html lang="en"' not in text:
                 self.assertNotIn(build.NAV_BEGIN, text, path)
 
+    def test_consent_and_ga4_are_loaded(self):
+        for key, spec in data.PAGES.items():
+            text = read(spec["path"])
+            self.assertEqual(text.count("<!-- site-identity:begin -->"), 1, key)
+            self.assertIn('src="/assets/js/privacy.js" defer data-ga4="G-', text, key)
+
     def test_izmir_on_destinations_hub(self):
         text = read("destinations")
         self.assertEqual(text.count(build.CARD_BEGIN), 1)
