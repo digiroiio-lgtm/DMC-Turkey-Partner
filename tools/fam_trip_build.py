@@ -87,14 +87,24 @@ def load_images():
         return {k: v for k, v in json.load(handle).items() if not k.startswith("_")}
 
 
+def srcset(img):
+    """640 px, 960 px (when generated) and full-size candidates. Without the 960 px step a phone at
+    ~720 device pixels skips the 640 px file and downloads the full-size one."""
+    parts = ["%s-640.webp 640w" % img["src"]]
+    if img["width"] > 960 and os.path.exists(os.path.join(ROOT, img["src"].lstrip("/") + "-960.webp")):
+        parts.append("%s-960.webp 960w" % img["src"])
+    parts.append("%s.webp %dw" % (img["src"], img["width"]))
+    return ", ".join(parts)
+
+
 def picture(img, sizes, eager=False, css=""):
-    """<img> with a 640 px and a full-size source, explicit dimensions (no layout shift) and lazy loading
-    below the fold. Only the first hero image is eager."""
+    """<img> with 640 px, 960 px and full-size sources, explicit dimensions (no layout shift) and lazy
+    loading below the fold. Only the first hero image is eager."""
     loading = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     pos = img.get("pos", "50% 50%")
     style = ' style="object-position:%s"' % pos if pos != "50% 50%" else ""
-    return ('<img%s src="%s-640.webp" srcset="%s-640.webp 640w, %s.webp %dw" sizes="%s" width="%d" height="%d" '
-            'alt="%s" %s%s>' % (' class="%s"' % css if css else "", img["src"], img["src"], img["src"], img["width"],
+    return ('<img%s src="%s-640.webp" srcset="%s" sizes="%s" width="%d" height="%d" '
+            'alt="%s" %s%s>' % (' class="%s"' % css if css else "", img["src"], srcset(img),
                                 sizes, img["width"], img["height"], esc(img["alt"]), loading, style))
 
 
@@ -163,8 +173,8 @@ def head(cfg):
         '  <meta name="twitter:image" content="%s%s.webp">' % (SITE, IMAGE),
         '  <meta name="dmc:lead-source" content="Agency Fam Trip">',
         '  <meta name="dmc:page-type" content="campaign-landing">',
-        '  <link rel="preload" as="image" href="%s-640.webp" imagesrcset="%s-640.webp 640w, %s.webp %dw" imagesizes="%s" fetchpriority="high">'
-        % (HERO["src"], HERO["src"], HERO["src"], HERO["width"], HERO_SIZES),
+        '  <link rel="preload" as="image" href="%s-640.webp" imagesrcset="%s" imagesizes="%s" fetchpriority="high">'
+        % (HERO["src"], srcset(HERO), HERO_SIZES),
         '  <link rel="stylesheet" href="/assets/css/main.css">',
         '  <link rel="stylesheet" href="/assets/css/forms.css">',
         '  <link rel="stylesheet" href="/assets/css/fam-trip.css">',
