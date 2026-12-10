@@ -42,6 +42,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from cop31_render import FOOTER, HEADER, ROOT, table  # noqa: E402
+import business_travel_build  # noqa: E402
 import hreflang_clusters as hc  # noqa: E402
 import market_pages_build as mp  # noqa: E402
 import site_header_cta  # noqa: E402
@@ -90,6 +91,7 @@ ARIA_PL = {"DMC Turkey Partner — home": "DMC Turkey Partner — strona główn
 
 def localise(fragment):
     fragment = site_header_cta.sync(fragment, False)  # UK Fam Trip campaign: not for Poland
+    fragment = business_travel_build.strip_nav(fragment)  # English-only menu items
     for en, pl in PEERS.items():
         fragment = fragment.replace('href="%s"' % en, 'href="%s"' % pl)
 
