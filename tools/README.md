@@ -428,3 +428,11 @@ COP31 ended on 20 November. The site does not claim it delivered COP31 work.
 | `guides_data.py` / `guides_build.py` | `/guides/corporate-retreats-team-building-turkey/` (EN peer of `/pl/wyjazdy-integracyjne-turcja/`) and `/guides/antalya-conference-venues/`. Full builder; figures only from published pages. Excluded from `site_cta.py` and `visual_enhance.py`. |
 | `events_next_edition.py` | 2027 cards on `/events/` and a "Next edition" line on the 2026 show pages, from `guides_data.SHOWS_2027` (dates checked on organisers' sites; unannounced = "not yet announced"). |
 | `site_cta.py` / `visual_enhance.py` | Skip insight articles rebuilt by `insights_build.py`. |
+
+## Sprint 5 — project pages and testimonials (11 December 2026)
+
+| Tool / file | What it does |
+|---|---|
+| `selected_works_enrich.py` | FAQ dates now read "On 05–07 March 2024" / "In May 2026" instead of ISO dates; a venue that repeats the district is no longer printed twice. |
+| `content/selected-works-outcomes.csv` + `selected_works_outcomes.py` | The business fills guests, countries, nights, an outcome note and (with written permission) a client quote; the tool adds an "Outcome" section only for filled rows. Empty rows add nothing. |
+| `docs/review-request-kit.md` | EN/TR email templates to ask past clients for results, a quote and a Google review, plus how to record replies in the CSV. Nothing is sent automatically. |

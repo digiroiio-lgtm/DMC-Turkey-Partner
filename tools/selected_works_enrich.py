@@ -54,9 +54,27 @@ def facts(text):
     rows = {plain(k): plain(v) for k, v in re.findall(r"<tr><td><strong>(.*?)</strong></td><td>(.*?)</td></tr>", table, re.S)}
     narrative = {h: plain(p) for h, p in re.findall(r"<h2>(Overview|Scope|Execution)</h2>\s*<p>(.*?)</p>", text, re.S)}
     name = plain(re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S).group(1))
+    dates = re.search(r"<dt>Dates</dt>\s*<dd>(.*?)</dd>", text, re.S)
+    rows["_dates"] = plain(dates.group(1)) if dates else ""
     photos = [html.unescape(a) for a in re.findall(r'<img[^>]*class="[^"]*"[^>]*alt="([^"]+)"|<figure class="work-photo"><img[^>]*alt="([^"]+)"', text) for a in a if a]
     photos = list(dict.fromkeys(p for p in photos if p != "DMC Turkey Partner"))
     return dict(name=name, rows=rows, narrative=narrative, photos=photos)
+
+
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def human_date(value):
+    """2024-04-04 -> 4 April 2024; 2026-05 -> May 2026; 2025 -> 2025."""
+    m = re.match(r"^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$", value.strip())
+    if not m:
+        return value.strip()
+    year, month, day = m.groups()
+    if day:
+        return "%d %s %s" % (int(day), MONTHS[int(month) - 1], year)
+    if month:
+        return "%s %s" % (MONTHS[int(month) - 1], year)
+    return year
 
 
 def sentence(text):
@@ -67,12 +85,14 @@ def faqs_for(f):
     r, n, name = f["rows"], f["narrative"], f["name"].split(" — ")[0]
     out = []
     dest = r.get("Destination", "").replace("Turkey, Turkey", "Türkiye")
-    if r.get("Venue") and dest:
-        out.append(("Where was %s held?" % name, "At %s, %s." % (r["Venue"], dest)))
+    venue = r.get("Venue", "")
+    if venue and dest and venue.split(",")[0].strip().lower() != dest.split(",")[0].strip().lower():
+        out.append(("Where was %s held?" % name, "At %s, %s." % (venue, dest)))
     elif dest:
         out.append(("Where did %s take place?" % name, "In %s." % dest))
-    if r.get("Year / Date"):
-        out.append(("When did %s take place?" % name, "In %s." % r["Year / Date"]))
+    when = r.get("_dates") or human_date(r.get("Year / Date", ""))
+    if when:
+        out.append(("When did %s take place?" % name, ("On %s." if re.match(r"\d", when) and " " in when else "In %s.") % when))
     if r.get("Client / Organiser") and r["Client / Organiser"] != "Private client":
         note = (": " + r["Programme Note"][0].lower() + r["Programme Note"][1:].rstrip(".")) if r.get("Programme Note") else ""
         out.append(("Who was %s for?" % name, "%s%s." % (r["Client / Organiser"], note)))

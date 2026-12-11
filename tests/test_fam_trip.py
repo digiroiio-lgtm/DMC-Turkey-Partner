@@ -486,7 +486,7 @@ class FamTripTests(unittest.TestCase):
                 self.assertEqual(snapshot["h1"], "Antalya & Belek Fam Trip 2027 for MICE Agencies")
                 self.assertEqual(snapshot["sub"], SUBLINE)
                 self.assertEqual(snapshot["facts"], "Proposed periodJanuary–March 2027Duration3 nightsDestinationsAntalya & BelekAudienceMICE agencies")
-                self.assertIn("Antalya & Belek Fam Trip 2027 for MICE Agencies", snapshot["title"])
+                self.assertIn("Antalya & Belek Fam Trip 2027 for Agencies", snapshot["title"])  # title shortened in #75
                 self.assertEqual(snapshot["canonical"], "https://dmcturkeypartner.com/agency-fam-trip-2027/")
                 self.assertEqual(snapshot["robots"], "index, follow")
 
