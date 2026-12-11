@@ -34,6 +34,7 @@ COLUMNS = (
     ("Planning Guides", (
         ("/guides/mice-in-turkey/", "MICE in Turkey Guide"),
         ("/event-costs/", "Event Cost Guide"),
+        ("/guides/corporate-retreats-team-building-turkey/", "Corporate Retreats"),
         ("/off-season-events-turkey/", "Off-Season Events"),
         ("/group-hotel-offers-turkey/", "Group Hotel Offers"),
         ("/events/", "MICE Events Calendar"),
