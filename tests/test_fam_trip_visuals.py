@@ -51,7 +51,7 @@ class FamTripVisualStaticTests(unittest.TestCase):
         sources = [v["src"] for v in data.values()]
         self.assertEqual(len(set(sources)), 6, "no photo may be used twice")
         for slot, img in data.items():
-            for suffix in (".webp", "-640.webp"):
+            for suffix in (".webp", "-960.webp", "-640.webp"):
                 self.assertTrue((ROOT / (img["src"].lstrip("/") + suffix)).exists(), (slot, suffix))
             self.assertGreater(len(img["alt"]), 25, slot)
             self.assertTrue(img["width"] > 0 and img["height"] > 0, slot)
