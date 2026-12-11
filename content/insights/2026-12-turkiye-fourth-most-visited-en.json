@@ -1,0 +1,77 @@
+{
+  "key": "2026-12-turkiye-fourth-most-visited",
+  "lang": "en",
+  "slug": "turkiye-fourth-most-visited-country-2025-mice-planning",
+  "type": "News Analysis",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "title": "Türkiye Ranks Fourth for Visitors: What It Means for MICE",
+  "description": "Türkiye drew {{tr_2025}} international visitors in 2025, fourth in the world, but ranks {{rev_rank}} for revenue. Why congress groups now matter more.",
+  "h1": "Türkiye Is the World's Fourth Most Visited Country: Why Its Next Goal Favours Meetings and Incentive Groups",
+  "crumb": "Türkiye fourth most visited, 2025",
+  "card": "Türkiye ranked fourth in the world with {{tr_2025}} international visitors in 2025, yet only {{rev_rank}} for tourism revenue. Why that gap works in favour of MICE planners.",
+  "lede": "Türkiye was the world's fourth most visited country in 2025, with {{tr_2025}} international visitors, behind only France, Spain and the United States, according to figures based on UN Tourism and national statistics reported by Anadolu Agency. In revenue, however, it ranked only {{rev_rank}}. That gap is the more interesting part of the story for agencies and corporate planners, because the segments the Turkish industry now wants to grow are congresses, incentives and other high-spending groups.",
+  "facts": {
+    "tr_2025": {"value": "62 million", "claim": "International visitors to Türkiye in 2025 (fourth in the world)", "source": "dailysabah-rank"},
+    "tr_2000": {"value": "about 9.6 million", "claim": "International visitors to Türkiye in 2000, when it was outside the world's top fifteen", "source": "dailysabah-rank"},
+    "world_2000": {"value": "674 million", "claim": "International tourist arrivals worldwide in 2000", "source": "dailysabah-rank"},
+    "world_2025": {"value": "1.52 billion", "claim": "International tourist arrivals worldwide in 2025", "source": "dailysabah-rank"},
+    "fr_2025": {"value": "about 102 million", "claim": "International visitors to France in 2025 (first in the world)", "source": "dailysabah-rank"},
+    "es_2025": {"value": "96.8 million", "claim": "International visitors to Spain in 2025 (second)", "source": "dailysabah-rank"},
+    "us_2025": {"value": "68.3 million", "claim": "International visitors to the United States in 2025 (third)", "source": "dailysabah-rank"},
+    "it_2025": {"value": "61.5 million", "claim": "International visitors to Italy in 2025 (fifth, just behind Türkiye)", "source": "dailysabah-rank"},
+    "rev_rank": {"value": "seventh", "claim": "Türkiye's global rank in tourism revenue for 2025", "source": "hdn-rank"},
+    "rev_target": {"value": "$100 billion", "claim": "Türkiye's ambition for annual tourism revenue (a target, not a forecast)", "source": "dailysabah-rank"},
+    "high_value": {"value": "two to three times", "claim": "Potential per-night spending in health, congress and fair, cruise, sports and yachting tourism compared with conventional holidaymakers (industry estimate)", "source": "dailysabah-rank"},
+    "rev_2025": {"value": "$65.2 billion", "claim": "Türkiye's tourism revenue in 2025", "source": "aa-record"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "dailysabah-rank", "name": "Daily Sabah, \"Türkiye ranks 4th among world's most visited countries in 2025\", citing UN Tourism and national tourism statistics",
+     "url": "https://www.dailysabah.com/turkiye/turkiye-ranks-4th-among-worlds-most-visited-countries-in-2025/news",
+     "published": "6 December 2026", "accessed": "2026-12-08"},
+    {"id": "hdn-rank", "name": "Hürriyet Daily News with Anadolu Agency, \"Türkiye climbs up in most visited countries list\"",
+     "url": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+     "published": "6 December 2026", "accessed": "2026-12-08"},
+    {"id": "aa-record", "name": "Anadolu Agency, \"Türkiye posts record high tourism revenue and tourist count despite geopolitical challenges\"",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-posts-record-high-tourism-revenue-and-tourist-count-despite-geopolitical-challenges/3825285",
+     "published": "9 February 2026", "accessed": "2026-12-08"}
+  ],
+  "sections": [
+    {"h2": "Most Visited Countries in the World: 2025 Ranking",
+     "list": [
+       "France: {{fr_2025}} international visitors, still the world's most visited country.",
+       "Spain: {{es_2025}}; United States: {{us_2025}}.",
+       "Türkiye: {{tr_2025}}, fourth, narrowly ahead of Italy with {{it_2025}}.",
+       "In 2000 Türkiye received {{tr_2000}} visitors and was not in the top fifteen. Over the same quarter-century, international arrivals worldwide grew from {{world_2000}} to {{world_2025}}.",
+       "In tourism revenue Türkiye ranked {{rev_rank}}, below its position for visitor numbers. Its 2025 tourism revenue was {{rev_2025}}."
+     ]},
+    {"h2": "Why Türkiye Earns Less per Visitor Than Its Ranking Suggests",
+     "paragraphs": [
+       "Volume has never been Türkiye's problem. Large all-inclusive resorts on the Antalya coast, strong air links and competitive prices brought in tens of millions of holidaymakers. But a guest who stays inside an all-inclusive hotel spends little outside it, and much of the year the coast is quiet. Economists and industry representatives quoted in the reports say that is why the country sits lower in the revenue table than in the arrivals table.",
+       "The stated ambition is to lift annual tourism revenue to {{rev_target}}. That is a target, not a forecast, and the route the industry describes is not more beds but higher spending per visitor: city and cultural tourism, gastronomy, winter and nature programmes, and travel spread across all regions and all twelve months rather than concentrated on summer beach weeks.",
+       "Headline visitor totals for 2025 differ between sources depending on what is counted, so when a number goes into a client proposal it is worth naming where it comes from."
+     ]},
+    {"h2": "What This Means for Group and MICE Planning in Türkiye",
+     "paragraphs": [
+       "The most useful line in the reports for planners is the list of segments the Turkish industry calls high-value: health tourism, congresses and fairs, cruise, sports and yachting. According to the industry estimate quoted, per-night spending in these segments can reach {{high_value}} that of a conventional holidaymaker. Congress and incentive groups are exactly the business that destinations, hotels and venues want more of.",
+       "In practice that tends to show up as support rather than discounts. Hotels with large meeting space are keen to fill shoulder and winter dates with groups; Turkish tourism representatives have long pointed out that conference business is strongest in winter and spring, when leisure demand on the coast is low. For a planner, that means better choice of meeting rooms, room blocks and suppliers outside the summer peak, and more willingness to tailor a programme.",
+       "The push for city, cultural and gastronomy experiences also matters. It is the same kind of content incentive programmes are built on: private access to heritage sites in Istanbul, food and wine evenings, boat days on the Bosphorus or the Turquoise Coast, and activity programmes inland. Destinations investing in these experiences make it easier to design a programme that feels exclusive rather than a hotel stay with a gala dinner.",
+       "Finally, the reports stress more direct flights from North America, the Far East and the Gulf. If that materialises, long-haul delegates will find Türkiye easier to reach without a connection, which strengthens the case for international congresses and multi-country dealer meetings."
+     ]},
+    {"h2": "Practical Steps for Planning a 2027 Conference or Incentive in Türkiye",
+     "list": [
+       "Look at shoulder and winter dates first: October to April usually brings the widest choice of meeting space and the most flexible hotels on the coast.",
+       "Ask hotels and venues what they will include for a group outside peak season, such as meeting rooms, upgrades or activities, rather than only asking for a lower room rate.",
+       "Build at least one experience outside the hotel into each day, from a guided heritage visit to a food evening, so the programme does not depend on the all-inclusive offer.",
+       "For long-haul delegates, check direct routes into Istanbul before choosing a coastal resort, and plan a domestic connection or a split programme if needed.",
+       "When you quote visitor or market figures in a proposal, name the source and the date you checked it."
+     ]}
+  ],
+  "faq": [
+    ["Which are the most visited countries in the world in 2025?", "France with {{fr_2025}} international visitors, Spain with {{es_2025}}, the United States with {{us_2025}}, Türkiye with {{tr_2025}} and Italy with {{it_2025}}, based on UN Tourism and national statistics."],
+    ["Why does Türkiye rank lower for tourism revenue than for visitors?", "Many visitors come on all-inclusive beach holidays and spend little outside the hotel. Türkiye ranked {{rev_rank}} for revenue in 2025, and the industry wants to grow higher-spending segments such as congresses, health and cruise tourism."],
+    ["Is Türkiye a good destination for conferences in the off-season?", "Yes. Conference business is strongest in winter and spring, when coastal hotels have the most meeting space and flexibility. Plan transfers, weather-proof venues and at least one experience outside the hotel each day."]
+  ],
+  "related": [["MICE Turkey", "/mice-turkey/"], ["Off-Season Events Turkey", "/off-season-events-turkey/"], ["Incentive Travel Turkey", "/incentive-travel-turkey/"], ["Why Turkey", "/why-turkey/"]]
+}
