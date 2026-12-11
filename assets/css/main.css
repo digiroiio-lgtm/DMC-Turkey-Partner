@@ -126,6 +126,18 @@ a:focus {
   text-decoration: underline;
 }
 
+/* Links inside running text are underlined so they are not told apart by colour
+   alone (WCAG 1.4.1). Buttons, cards, menus and link lists keep their own styles. */
+main p a:not(.btn),
+main li a:not(.btn):not(.breadcrumbs a),
+main figcaption a,
+main label a,
+.agency-details p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -679,6 +691,10 @@ main {
 
 .home-hero__accent {
   color: #9fd400;
+  /* Brand green on white is 1.7:1; a thin dark outline keeps the colour and makes
+     the letters readable. */
+  -webkit-text-stroke: 1.5px #14171c;
+  paint-order: stroke fill;
 }
 
 .home-hero__cta {
