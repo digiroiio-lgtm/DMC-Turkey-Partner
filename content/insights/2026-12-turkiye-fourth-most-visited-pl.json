@@ -1,0 +1,77 @@
+{
+  "key": "2026-12-turkiye-fourth-most-visited",
+  "lang": "pl",
+  "slug": "turcja-czwarty-najczesciej-odwiedzany-kraj-2025-mice",
+  "type": "Analiza",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "title": "Turcja czwarta na świecie pod względem turystów: co dla MICE",
+  "description": "Turcję odwiedziło w 2025 roku {{tr_2025}} turystów zagranicznych, czwarte miejsce na świecie, ale dopiero {{rev_rank}} pod względem przychodów.",
+  "h1": "Turcja czwartym najczęściej odwiedzanym krajem świata: dlaczego jej kolejny cel sprzyja grupom konferencyjnym i motywacyjnym",
+  "crumb": "Turcja czwarta na świecie, 2025",
+  "card": "Turcja zajęła w 2025 roku czwarte miejsce na świecie z {{tr_2025}} turystów zagranicznych, ale dopiero {{rev_rank}} pod względem przychodów. Dlaczego ta luka pomaga organizatorom MICE.",
+  "lede": "Turcja była w 2025 roku czwartym najczęściej odwiedzanym krajem świata: przyjęła {{tr_2025}} turystów zagranicznych i ustąpiła tylko Francji, Hiszpanii i Stanom Zjednoczonym. Tak wynika z danych UN Tourism i statystyk krajowych, o których poinformowała agencja Anadolu. Pod względem przychodów kraj zajął jednak dopiero {{rev_rank}} miejsce. Dla agencji i firm ta luka jest ciekawszą częścią informacji, bo segmenty, które turecka branża chce teraz rozwijać, to kongresy, wyjazdy motywacyjne i inne grupy o wysokich wydatkach.",
+  "facts": {
+    "tr_2025": {"value": "62 mln", "claim": "Turyści zagraniczni w Turcji w 2025 roku (czwarte miejsce na świecie)", "source": "dailysabah-rank"},
+    "tr_2000": {"value": "około 9,6 mln", "claim": "Turyści zagraniczni w Turcji w 2000 roku, gdy kraj był poza światową piętnastką", "source": "dailysabah-rank"},
+    "world_2000": {"value": "674 mln", "claim": "Międzynarodowe przyjazdy turystyczne na świecie w 2000 roku", "source": "dailysabah-rank"},
+    "world_2025": {"value": "1,52 mld", "claim": "Międzynarodowe przyjazdy turystyczne na świecie w 2025 roku", "source": "dailysabah-rank"},
+    "fr_2025": {"value": "około 102 mln", "claim": "Turyści zagraniczni we Francji w 2025 roku (pierwsze miejsce)", "source": "dailysabah-rank"},
+    "es_2025": {"value": "96,8 mln", "claim": "Turyści zagraniczni w Hiszpanii w 2025 roku (drugie miejsce)", "source": "dailysabah-rank"},
+    "us_2025": {"value": "68,3 mln", "claim": "Turyści zagraniczni w USA w 2025 roku (trzecie miejsce)", "source": "dailysabah-rank"},
+    "it_2025": {"value": "61,5 mln", "claim": "Turyści zagraniczni we Włoszech w 2025 roku (piąte miejsce, tuż za Turcją)", "source": "dailysabah-rank"},
+    "rev_rank": {"value": "siódme", "claim": "Miejsce Turcji na świecie pod względem przychodów z turystyki w 2025 roku", "source": "hdn-rank"},
+    "rev_target": {"value": "100 mld USD", "claim": "Docelowe roczne przychody Turcji z turystyki (cel, nie prognoza)", "source": "dailysabah-rank"},
+    "high_value": {"value": "dwu- lub trzykrotnie", "claim": "Możliwe wydatki za noc w turystyce zdrowotnej, kongresowej i targowej, rejsowej, sportowej i jachtowej w porównaniu z typowym urlopowiczem (szacunek branży)", "source": "dailysabah-rank"},
+    "rev_2025": {"value": "65,2 mld USD", "claim": "Przychody Turcji z turystyki w 2025 roku", "source": "aa-record"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "dailysabah-rank", "name": "Daily Sabah, \"Türkiye ranks 4th among world's most visited countries in 2025\", na podstawie danych UN Tourism i statystyk krajowych",
+     "url": "https://www.dailysabah.com/turkiye/turkiye-ranks-4th-among-worlds-most-visited-countries-in-2025/news",
+     "published": "6 grudnia 2026", "accessed": "2026-12-08"},
+    {"id": "hdn-rank", "name": "Hürriyet Daily News i Anadolu Agency, \"Türkiye climbs up in most visited countries list\"",
+     "url": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+     "published": "6 grudnia 2026", "accessed": "2026-12-08"},
+    {"id": "aa-record", "name": "Anadolu Agency, \"Türkiye posts record high tourism revenue and tourist count despite geopolitical challenges\"",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-posts-record-high-tourism-revenue-and-tourist-count-despite-geopolitical-challenges/3825285",
+     "published": "9 lutego 2026", "accessed": "2026-12-08"}
+  ],
+  "sections": [
+    {"h2": "Najczęściej odwiedzane kraje świata: ranking 2025",
+     "list": [
+       "Francja: {{fr_2025}} turystów zagranicznych, nadal najczęściej odwiedzany kraj świata.",
+       "Hiszpania: {{es_2025}}; Stany Zjednoczone: {{us_2025}}.",
+       "Turcja: {{tr_2025}}, czwarte miejsce, tuż przed Włochami ({{it_2025}}).",
+       "W 2000 roku Turcja przyjęła {{tr_2000}} turystów i nie mieściła się w światowej piętnastce. W tym samym ćwierćwieczu liczba międzynarodowych przyjazdów na świecie wzrosła z {{world_2000}} do {{world_2025}}.",
+       "Pod względem przychodów z turystyki Turcja zajęła {{rev_rank}} miejsce, niższe niż w rankingu przyjazdów. Przychody w 2025 roku wyniosły {{rev_2025}}."
+     ]},
+    {"h2": "Dlaczego Turcja zarabia na turyście mniej, niż sugeruje ranking",
+     "paragraphs": [
+       "Liczba gości nigdy nie była problemem Turcji. Duże hotele all inclusive na wybrzeżu Antalyi, dobre połączenia lotnicze i konkurencyjne ceny przyciągają dziesiątki milionów urlopowiczów. Jednak gość, który nie wychodzi z hotelu all inclusive, wydaje poza nim niewiele, a przez dużą część roku na wybrzeżu jest spokojnie. Ekonomiści i przedstawiciele branży cytowani w doniesieniach widzą w tym powód, dla którego kraj wypada gorzej w tabeli przychodów niż w tabeli przyjazdów.",
+       "Deklarowany cel to roczne przychody z turystyki na poziomie {{rev_target}}. To cel, a nie prognoza, a droga, którą wskazuje branża, to nie więcej łóżek, lecz wyższe wydatki na gościa: turystyka miejska i kulturowa, gastronomia, programy zimowe i przyrodnicze oraz podróże rozłożone na wszystkie regiony i wszystkie miesiące roku zamiast letnich tygodni na plaży.",
+       "Łączne liczby turystów za 2025 rok różnią się w zależności od źródła i sposobu liczenia, dlatego przy cytowaniu danych w ofercie dla klienta warto podać źródło."
+     ]},
+    {"h2": "Co to oznacza dla wyjazdów grupowych i MICE w Turcji",
+     "paragraphs": [
+       "Najbardziej przydatny dla organizatorów fragment doniesień to lista segmentów, które turecka branża uważa za najbardziej wartościowe: turystyka zdrowotna, kongresy i targi, rejsy, sport i żeglarstwo jachtowe. Według przytoczonego szacunku branży wydatki za noc w tych segmentach mogą być {{high_value}} wyższe niż u typowego urlopowicza. Grupy kongresowe i motywacyjne to dokładnie ten biznes, którego chcą więcej destynacje, hotele i obiekty.",
+       "W praktyce przejawia się to raczej elastycznością niż rabatami. Hotele z dużą powierzchnią konferencyjną chętnie wypełniają grupami terminy poza sezonem i zimą; przedstawiciele tureckiej turystyki od dawna podkreślają, że ruch kongresowy jest najsilniejszy zimą i wiosną, gdy popyt urlopowy na wybrzeżu jest niski. Dla organizatora oznacza to większy wybór sal, pul pokoi i dostawców poza szczytem letnim oraz większą gotowość do dopasowania programu.",
+       "Znaczenie ma też rozwój oferty miejskiej, kulturalnej i kulinarnej. Z takich elementów buduje się programy motywacyjne: prywatny dostęp do zabytków Stambułu, wieczory kulinarne i winne, dni na łodzi na Bosforze lub Turkusowym Wybrzeżu oraz programy aktywne w głębi lądu. Tam, gdzie destynacje inwestują w takie doświadczenia, łatwiej zaprojektować program, który jest ekskluzywny, a nie tylko pobytem w hotelu z kolacją galową.",
+       "Doniesienia podkreślają też potrzebę większej liczby lotów bezpośrednich z Ameryki Północnej, Dalekiego Wschodu i krajów Zatoki Perskiej. Jeśli się pojawią, uczestnicy z odległych rynków łatwiej dotrą do Turcji bez przesiadki, co wzmacnia argumenty za międzynarodowymi kongresami i spotkaniami dealerów z wielu krajów."
+     ]},
+    {"h2": "Praktyczne kroki przy planowaniu konferencji lub wyjazdu motywacyjnego w Turcji w 2027 roku",
+     "list": [
+       "Najpierw sprawdź terminy poza sezonem i zimowe: od października do kwietnia na wybrzeżu zwykle jest największy wybór sal i najbardziej elastyczne hotele.",
+       "Pytaj hotele i obiekty, co dodadzą grupie poza szczytem sezonu, na przykład sale, podwyższenie standardu pokoi lub atrakcje, a nie tylko o niższą stawkę za pokój.",
+       "Zaplanuj codziennie co najmniej jedno doświadczenie poza hotelem, od zwiedzania zabytku z przewodnikiem po wieczór kulinarny, aby program nie zależał od oferty all inclusive.",
+       "Dla uczestników z odległych rynków najpierw sprawdź bezpośrednie połączenia do Stambułu, a dopiero potem wybierz kurort na wybrzeżu; w razie potrzeby zaplanuj lot krajowy lub program dzielony.",
+       "Cytując w ofercie dane o turystach lub rynkach, zawsze podawaj źródło i datę sprawdzenia."
+     ]}
+  ],
+  "faq": [
+    ["Które kraje były najczęściej odwiedzane na świecie w 2025 roku?", "Francja – {{fr_2025}} turystów zagranicznych, Hiszpania – {{es_2025}}, Stany Zjednoczone – {{us_2025}}, Turcja – {{tr_2025}} i Włochy – {{it_2025}}, według danych UN Tourism i statystyk krajowych."],
+    ["Dlaczego Turcja ma niższą pozycję w przychodach niż w liczbie turystów?", "Wielu gości przyjeżdża na wakacje all inclusive i wydaje niewiele poza hotelem. W 2025 roku Turcja zajęła {{rev_rank}} miejsce pod względem przychodów, dlatego branża chce rozwijać segmenty o wyższych wydatkach, takie jak kongresy, turystyka zdrowotna i rejsy."],
+    ["Czy Turcja nadaje się na konferencje poza sezonem?", "Tak. Ruch kongresowy jest najsilniejszy zimą i wiosną, gdy hotele na wybrzeżu mają najwięcej sal i są najbardziej elastyczne. Zaplanuj transfery, obiekty odporne na pogodę i codziennie co najmniej jedno doświadczenie poza hotelem."]
+  ],
+  "related": [["DMC Turcja", "/pl/dmc-turcja/"], ["MICE Turcja", "/pl/mice-turcja/"], ["Wyjazdy motywacyjne", "/pl/wyjazdy-motywacyjne-turcja/"], ["Eventy firmowe", "/pl/eventy-firmowe-turcja/"]]
+}
