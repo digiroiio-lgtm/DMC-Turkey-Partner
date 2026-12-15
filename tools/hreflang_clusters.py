@@ -7,7 +7,7 @@ Each cluster lists the same page in several languages. Every member gets the
 full set (all languages + x-default = English) between <!-- hreflang:begin/end -->
 markers right after its canonical tag; older unmarked alternate tags in the head
 are removed. The language builders (market_pages_build, de_pages_build,
-cs_pages_build, pl_pages_build) call tags() so a rebuild writes the same block,
+cs_pages_build, pl_pages_build, tr_pages_build) call tags() so a rebuild writes the same block,
 and this script brings every member in line after any builder ran. News-hub
 articles (tools/insights_build.py) pair their own translations and are not
 listed here. Idempotent.
@@ -20,24 +20,32 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://dmcturkeypartner.com"
 HB, HE = "<!-- hreflang:begin -->", "<!-- hreflang:end -->"
-ORDER = ("en", "de", "pl", "cs")
+ORDER = ("en", "de", "pl", "tr", "cs")
 
 CLUSTERS = [
-    {"en": "/dmc-turkey/", "de": "/de/dmc-tuerkei/", "pl": "/pl/dmc-turcja/", "cs": "/cs/dmc-turecko/"},
+    {"en": "/dmc-turkey/", "de": "/de/dmc-tuerkei/", "pl": "/pl/dmc-turcja/", "tr": "/tr/dmc-turkiye/",
+     "cs": "/cs/dmc-turecko/"},
     {"en": "/antalya-airport-transfers-group-transport/", "de": "/de/antalya-flughafen-transfer/",
-     "pl": "/pl/transfer-lotnisko-antalya/"},
-    {"en": "/destinations/antalya/", "de": "/de/dmc-antalya/", "pl": "/pl/dmc-antalya/"},
-    {"en": "/mice-turkey/", "de": "/de/mice-tuerkei/", "pl": "/pl/mice-turcja/"},
-    {"en": "/incentive-travel-turkey/", "de": "/de/incentive-reisen-tuerkei/", "pl": "/pl/wyjazdy-motywacyjne-turcja/"},
+     "pl": "/pl/transfer-lotnisko-antalya/", "tr": "/tr/antalya-havalimani-transfer/"},
+    {"en": "/destinations/antalya/", "de": "/de/dmc-antalya/", "pl": "/pl/dmc-antalya/",
+     "tr": "/tr/antalya-organizasyon-firmasi/"},
+    {"en": "/mice-turkey/", "de": "/de/mice-tuerkei/", "pl": "/pl/mice-turcja/",
+     "tr": "/tr/kongre-ve-toplanti-organizasyonu/"},
+    {"en": "/incentive-travel-turkey/", "de": "/de/incentive-reisen-tuerkei/", "pl": "/pl/wyjazdy-motywacyjne-turcja/",
+     "tr": "/tr/incentive-odul-gezisi/"},
     {"en": "/group-travel-turkey/", "de": "/de/gruppenreisen-tuerkei/", "pl": "/pl/wyjazdy-grupowe-turcja/"},
-    {"en": "/corporate-events-turkey/", "de": "/de/firmenevents-tuerkei/", "pl": "/pl/eventy-firmowe-turcja/"},
+    {"en": "/corporate-events-turkey/", "de": "/de/firmenevents-tuerkei/", "pl": "/pl/eventy-firmowe-turcja/",
+     "tr": "/tr/kurumsal-etkinlik-organizasyonu/"},
     {"en": "/destinations/belek/", "de": "/de/dmc-belek/"},
     {"en": "/white-label-dmc-turkey/", "de": "/de/white-label-dmc-tuerkei/", "pl": "/pl/white-label-dmc-turcja/"},
-    {"en": "/event-costs/antalya/", "de": "/de/eventkosten-antalya/", "pl": "/pl/koszty-eventow-antalya/"},
-    {"en": "/destinations/cappadocia/", "de": "/de/dmc-kappadokien/", "pl": "/pl/dmc-kapadocja/"},
-    {"en": "/destinations/bodrum/", "de": "/de/dmc-bodrum/", "pl": "/pl/dmc-bodrum/"},
-    {"en": "/destinations/istanbul/", "de": "/de/dmc-istanbul/"},
-    {"en": "/services/event-production/", "de": "/de/eventproduktion-tuerkei/"},
+    {"en": "/event-costs/antalya/", "de": "/de/eventkosten-antalya/", "pl": "/pl/koszty-eventow-antalya/",
+     "tr": "/tr/antalya-etkinlik-maliyetleri/"},
+    {"en": "/destinations/cappadocia/", "de": "/de/dmc-kappadokien/", "pl": "/pl/dmc-kapadocja/",
+     "tr": "/tr/kapadokya-kurumsal-gezi/"},
+    {"en": "/destinations/bodrum/", "de": "/de/dmc-bodrum/", "pl": "/pl/dmc-bodrum/",
+     "tr": "/tr/bodrum-kurumsal-etkinlik/"},
+    {"en": "/destinations/istanbul/", "de": "/de/dmc-istanbul/", "tr": "/tr/istanbul-kongre-organizasyonu/"},
+    {"en": "/services/event-production/", "de": "/de/eventproduktion-tuerkei/", "tr": "/tr/etkinlik-produksiyonu/"},
     {"en": "/guides/corporate-retreats-team-building-turkey/", "pl": "/pl/wyjazdy-integracyjne-turcja/"},
 ]
 

@@ -78,6 +78,17 @@
 - [DMC Kapadocja](https://dmcturkeypartner.com/pl/dmc-kapadocja/): Polish version of https://dmcturkeypartner.com/destinations/cappadocia/
 - [DMC Bodrum](https://dmcturkeypartner.com/pl/dmc-bodrum/): Polish version of https://dmcturkeypartner.com/destinations/bodrum/
 - [White-label DMC](https://dmcturkeypartner.com/pl/white-label-dmc-turcja/): Polish version of https://dmcturkeypartner.com/white-label-dmc-turkey/
+- [DMC Türkiye (Türkçe)](https://dmcturkeypartner.com/tr/dmc-turkiye/): Turkish-language overview of DMC services, destinations, budget references and how a project runs, for companies and agencies in Türkiye.
+- [Kurumsal etkinlik](https://dmcturkeypartner.com/tr/kurumsal-etkinlik-organizasyonu/): Turkish version of https://dmcturkeypartner.com/corporate-events-turkey/
+- [Kongre ve toplantı](https://dmcturkeypartner.com/tr/kongre-ve-toplanti-organizasyonu/): Turkish version of https://dmcturkeypartner.com/mice-turkey/
+- [Incentive gezisi](https://dmcturkeypartner.com/tr/incentive-odul-gezisi/): Turkish version of https://dmcturkeypartner.com/incentive-travel-turkey/
+- [Etkinlik prodüksiyonu](https://dmcturkeypartner.com/tr/etkinlik-produksiyonu/): Turkish version of https://dmcturkeypartner.com/services/event-production/
+- [Antalya](https://dmcturkeypartner.com/tr/antalya-organizasyon-firmasi/): Turkish version of https://dmcturkeypartner.com/destinations/antalya/
+- [Antalya havalimanı transfer](https://dmcturkeypartner.com/tr/antalya-havalimani-transfer/): Turkish version of https://dmcturkeypartner.com/antalya-airport-transfers-group-transport/
+- [Antalya etkinlik maliyetleri](https://dmcturkeypartner.com/tr/antalya-etkinlik-maliyetleri/): Turkish version of https://dmcturkeypartner.com/event-costs/antalya/
+- [İstanbul kongre](https://dmcturkeypartner.com/tr/istanbul-kongre-organizasyonu/): Turkish version of https://dmcturkeypartner.com/destinations/istanbul/
+- [Kapadokya kurumsal gezi](https://dmcturkeypartner.com/tr/kapadokya-kurumsal-gezi/): Turkish version of https://dmcturkeypartner.com/destinations/cappadocia/
+- [Bodrum kurumsal etkinlik](https://dmcturkeypartner.com/tr/bodrum-kurumsal-etkinlik/): Turkish version of https://dmcturkeypartner.com/destinations/bodrum/
 - [DMC Turecko (Čeština)](https://dmcturkeypartner.com/cs/dmc-turecko/): Czech-language overview of DMC services, destinations, budget references and how a project runs, for Czech travel agencies and MICE planners.
 - [Venue Sourcing](https://dmcturkeypartner.com/services/venue-sourcing/)
 - [Event Production](https://dmcturkeypartner.com/services/event-production/)
