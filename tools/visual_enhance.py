@@ -41,7 +41,7 @@ FIG_BEGIN, FIG_END = "<!-- visual-photo:begin -->", "<!-- visual-photo:end -->"
 
 SKIP = re.compile(
     r"^(group-hotel-offers-turkey|off-season-events-turkey|antalya-transfer-prices|agency-fam-trip-2027|"
-    r"antalya-fam-trip-2027|antalya-fam-trips|cs|de|pl|industries|cookie-policy|privacy-policy|terms|production-showcase|"
+    r"antalya-fam-trip-2027|antalya-fam-trips|cs|de|pl|industries|guides/corporate-retreats-team-building-turkey|guides/antalya-conference-venues|cookie-policy|privacy-policy|terms|production-showcase|"
     r"event-cost-calculator|request-proposal)(/|$)"
 )
 
@@ -243,10 +243,12 @@ def toc(text, rel=""):
 
 def main():
     changed = 0
+    from site_cta import built_insights  # insight articles rebuilt by insights_build.py
+    generated = built_insights()
     for path in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True)):
         rel = os.path.relpath(os.path.dirname(path), ROOT)
         rel = "" if rel == "." else rel
-        if "node_modules" in path or SKIP.match(rel):
+        if "node_modules" in path or SKIP.match(rel) or rel in generated:
             continue
         with open(path, encoding="utf-8") as handle:
             original = handle.read()

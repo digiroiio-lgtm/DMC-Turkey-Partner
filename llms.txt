@@ -78,6 +78,17 @@
 - [DMC Kapadocja](https://dmcturkeypartner.com/pl/dmc-kapadocja/): Polish version of https://dmcturkeypartner.com/destinations/cappadocia/
 - [DMC Bodrum](https://dmcturkeypartner.com/pl/dmc-bodrum/): Polish version of https://dmcturkeypartner.com/destinations/bodrum/
 - [White-label DMC](https://dmcturkeypartner.com/pl/white-label-dmc-turcja/): Polish version of https://dmcturkeypartner.com/white-label-dmc-turkey/
+- [DMC Türkiye (Türkçe)](https://dmcturkeypartner.com/tr/dmc-turkiye/): Turkish-language overview of DMC services, destinations, budget references and how a project runs, for companies and agencies in Türkiye.
+- [Kurumsal etkinlik](https://dmcturkeypartner.com/tr/kurumsal-etkinlik-organizasyonu/): Turkish version of https://dmcturkeypartner.com/corporate-events-turkey/
+- [Kongre ve toplantı](https://dmcturkeypartner.com/tr/kongre-ve-toplanti-organizasyonu/): Turkish version of https://dmcturkeypartner.com/mice-turkey/
+- [Incentive gezisi](https://dmcturkeypartner.com/tr/incentive-odul-gezisi/): Turkish version of https://dmcturkeypartner.com/incentive-travel-turkey/
+- [Etkinlik prodüksiyonu](https://dmcturkeypartner.com/tr/etkinlik-produksiyonu/): Turkish version of https://dmcturkeypartner.com/services/event-production/
+- [Antalya](https://dmcturkeypartner.com/tr/antalya-organizasyon-firmasi/): Turkish version of https://dmcturkeypartner.com/destinations/antalya/
+- [Antalya havalimanı transfer](https://dmcturkeypartner.com/tr/antalya-havalimani-transfer/): Turkish version of https://dmcturkeypartner.com/antalya-airport-transfers-group-transport/
+- [Antalya etkinlik maliyetleri](https://dmcturkeypartner.com/tr/antalya-etkinlik-maliyetleri/): Turkish version of https://dmcturkeypartner.com/event-costs/antalya/
+- [İstanbul kongre](https://dmcturkeypartner.com/tr/istanbul-kongre-organizasyonu/): Turkish version of https://dmcturkeypartner.com/destinations/istanbul/
+- [Kapadokya kurumsal gezi](https://dmcturkeypartner.com/tr/kapadokya-kurumsal-gezi/): Turkish version of https://dmcturkeypartner.com/destinations/cappadocia/
+- [Bodrum kurumsal etkinlik](https://dmcturkeypartner.com/tr/bodrum-kurumsal-etkinlik/): Turkish version of https://dmcturkeypartner.com/destinations/bodrum/
 - [DMC Turecko (Čeština)](https://dmcturkeypartner.com/cs/dmc-turecko/): Czech-language overview of DMC services, destinations, budget references and how a project runs, for Czech travel agencies and MICE planners.
 - [Venue Sourcing](https://dmcturkeypartner.com/services/venue-sourcing/)
 - [Event Production](https://dmcturkeypartner.com/services/event-production/)
@@ -97,6 +108,9 @@
 
 ## Guides & Insights
 <!-- news-hub:begin -->
+- [Turcja czwartym najczęściej odwiedzanym krajem świata: dlaczego jej kolejny cel sprzyja grupom konferencyjnym i motywacyjnym](https://dmcturkeypartner.com/pl/analizy/turcja-czwarty-najczesciej-odwiedzany-kraj-2025-mice/): Turcja zajęła w 2025 roku czwarte miejsce na świecie z 62 mln turystów zagranicznych, ale dopiero siódme pod względem przychodów. Dlaczego ta luka pomaga organizatorom MICE.
+- [Türkiye Is the World's Fourth Most Visited Country: Why Its Next Goal Favours Meetings and Incentive Groups](https://dmcturkeypartner.com/insights/turkiye-fourth-most-visited-country-2025-mice-planning/): Türkiye ranked fourth in the world with 62 million international visitors in 2025, yet only seventh for tourism revenue. Why that gap works in favour of MICE planners.
+- [Die Türkei ist das viertmeistbesuchte Land der Welt: Warum ihr nächstes Ziel Tagungs- und Incentive-Gruppen begünstigt](https://dmcturkeypartner.com/de/einblicke/tuerkei-viertmeistbesuchtes-land-2025-mice-planung/): Die Türkei lag 2025 mit 62 Mio. internationalen Besuchern weltweit auf Platz vier, bei den Tourismuseinnahmen nur auf Platz sieben. Warum diese Lücke MICE-Planern hilft.
 - [Lotnisko w Stambule znów największe w Europie: co ruch z października 2026 oznacza dla wyjazdów grupowych](https://dmcturkeypartner.com/pl/analizy/lotnisko-stambul-pazdziernik-2026-wyjazdy-grupowe/): Lotnisko w Stambule pozostało w październiku największym w Europie (7,52 mln pasażerów), a Sabiha Gökçen urosło o 5,6%. Co to oznacza dla przelotów grup.
 - [Turcja, dane turystyczne za październik 2026: co oznaczają dla wyjazdów firmowych i MICE](https://dmcturkeypartner.com/pl/analizy/turcja-dane-turystyczne-pazdziernik-2026-organizatorzy-grup/): W październiku liczba zagranicznych turystów spadła o 5,2% rok do roku, ale Antalya przyjęła 1,9 mln gości. Co to oznacza dla grup na 2027 rok.
 - [Istanbul Airport Is Europe's Busiest Again: What October 2026 Traffic Means for Group Travel](https://dmcturkeypartner.com/insights/istanbul-airport-europe-busiest-october-2026-group-travel/): Istanbul Airport stayed Europe's busiest in October with 7.52 million passengers, while Sabiha Gökçen grew 5.6%. What it means for flying groups to Türkiye.
@@ -104,6 +118,8 @@
 - [Flughafen Istanbul wieder Europas größter: Was der Oktober 2026 für Gruppenreisen bedeutet](https://dmcturkeypartner.com/de/einblicke/flughafen-istanbul-oktober-2026-gruppenreisen/): Der Flughafen Istanbul blieb im Oktober mit 7,52 Millionen Passagieren Europas größter, Sabiha Gökçen wuchs um 5,6 %. Was das für Gruppenflüge in die Türkei bedeutet.
 - [Türkei-Tourismuszahlen Oktober 2026: Was sie für Gruppen- und MICE-Planer bedeuten](https://dmcturkeypartner.com/de/einblicke/tuerkei-tourismuszahlen-oktober-2026-gruppenplaner/): Die Ankünfte sanken im Oktober um 5,2 %, doch Antalya empfing weiterhin 1,9 Millionen ausländische Gäste. Was das für Gruppenbuchungen 2027 bedeutet.
 <!-- news-hub:end -->
+- [Corporate Retreats & Team Building in Turkey](https://dmcturkeypartner.com/guides/corporate-retreats-team-building-turkey/): Where to go by group size (Cappadocia 15–100, Bodrum 15–80, Antalya and Belek for large groups), team activities, per-person budgets from €500–750 for 4 nights in Antalya, and the best months.
+- [Antalya Conference Venues: Capacities & How to Choose](https://dmcturkeypartner.com/guides/antalya-conference-venues/): Antalya EXPO Center (2,500+ delegates), resort ballrooms (Titanic Mardan Palace 1,600, Barut Lara 1,000, Rixos Premium Antalya 800) and Belek meeting wings (700–1,200), airport times and budgets.
 
 - [Turkey MICE & Event Planning Guides](https://dmcturkeypartner.com/guides/)
 - [The Complete Guide to MICE in Turkey](https://dmcturkeypartner.com/guides/mice-in-turkey/)

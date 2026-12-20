@@ -128,6 +128,22 @@
       accept: "Povolit volitelnou analytiku",
       cookiesHref: "/cs/zasady-cookies/",
       privacyHref: "/cs/zasady-ochrany-osobnich-udaju/"
+    },
+    pl: {
+      title: "Twoje ustawienia prywatno\u015bci",
+      body: "U\u017cywamy niezb\u0119dnej pami\u0119ci dla Twoich ustawie\u0144 i wybranych funkcji. Za Twoj\u0105 zgod\u0105 Google Analytics pomaga nam zrozumie\u0107 korzystanie ze strony. Ze strony i formularza mo\u017cna korzysta\u0107 tak\u017ce bez analityki.",
+      cookies: "Polityka cookies (po angielsku)",
+      privacy: "Polityka prywatno\u015bci (po angielsku)",
+      reject: "Odrzu\u0107 opcjonaln\u0105 analityk\u0119",
+      accept: "Akceptuj opcjonaln\u0105 analityk\u0119"
+    },
+    tr: {
+      title: "Gizlilik tercihleriniz",
+      body: "Tercihleriniz ve talep etti\u011finiz \u00f6zellikler i\u00e7in zorunlu depolama kullan\u0131yoruz. \u0130zin verirseniz Google Analytics sitenin nas\u0131l kullan\u0131ld\u0131\u011f\u0131n\u0131 anlamam\u0131za yard\u0131mc\u0131 olur. Siteyi analitik olmadan da kullanabilir ve talep g\u00f6nderebilirsiniz.",
+      cookies: "\u00c7erez Politikas\u0131 (\u0130ngilizce)",
+      privacy: "Gizlilik Politikas\u0131 (\u0130ngilizce)",
+      reject: "\u0130ste\u011fe ba\u011fl\u0131 analiti\u011fi reddet",
+      accept: "\u0130ste\u011fe ba\u011fl\u0131 analiti\u011fi kabul et"
     }
   };
   var BANNER_TEXT = BANNER_TEXTS[BANNER_LANG] || {
