@@ -19,6 +19,7 @@ import argparse
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from datetime import date
 
@@ -87,6 +88,16 @@ def main():
     t.add_argument("theme_id")
     t.add_argument("--days", type=int, default=7)
     a = ap.parse_args()
+    try:
+        run(a)
+    except urllib.error.HTTPError as e:
+        if e.code == 432:
+            print("Tavily plan limit reached (HTTP 432): use the Exa MCP tools as docs/news-hub.md describes.", file=sys.stderr)
+            sys.exit(3)
+        raise
+
+
+def run(a):
     if a.cmd == "search":
         out = search(a.query, a.days, a.max, a.domains.split(",") if a.domains else None)
     elif a.cmd == "extract":
