@@ -1,0 +1,88 @@
+{
+  "key": "2026-12-turkiye-congress-gap",
+  "lang": "en",
+  "slug": "turkiye-congress-tourism-gap-2027-meeting-planners",
+  "type": "News Analysis",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "title": "Türkiye's Congress Gap: Fifth in Potential, Twentieth in Wins",
+  "description": "TÜRSAB says Türkiye ranks {{cong_potential}} for congress potential but {{cong_rank}} for congresses won. What it means for 2027 meetings and winter dates.",
+  "h1": "Türkiye's Congress Gap: Why the Push for More Meetings Matters for 2027 Planners",
+  "crumb": "Türkiye congress tourism gap",
+  "card": "Türkiye ranks {{cong_potential}} for congress potential but only {{cong_rank}} for congresses it actually wins, says TÜRSAB. What the push to close the gap means for meeting planners.",
+  "lede": "Türkiye has the potential to be the world's {{cong_potential}} congress destination but ranks only {{cong_rank}} by the number of congresses it hosts, according to Hasan Eker, vice-chair of the Association of Turkish Travel Agencies (TÜRSAB), speaking to Anadolu Agency in December 2026. The industry wants to close that gap. For association and corporate planners looking at 2027, the more useful signals are where the push is aimed: winter dates, Antalya's large-scale capacity and better air access.",
+  "facts": {
+    "cong_potential": {"value": "fifth", "claim": "Türkiye's rank in the world for congress tourism potential (TÜRSAB vice-chair Hasan Eker)", "source": "aa-tursab"},
+    "cong_rank": {"value": "twentieth", "claim": "Türkiye's rank by the number of congresses it hosts (TÜRSAB vice-chair Hasan Eker)", "source": "aa-tursab"},
+    "mice_share": {"value": "about 15%", "claim": "Estimated share of congress and meetings tourism in Türkiye's total tourism (Eker's estimate; he said there is no firm data)", "source": "aa-tursab"},
+    "growth_target": {"value": "10%", "claim": "Annual growth TÜRSAB targets in tourism revenue and per-visitor spending in US dollar terms", "source": "aa-tursab"},
+    "pax_11m": {"value": "234.7 million", "claim": "Passengers at Türkiye's airports, January–November 2026, including direct transit (DHMİ)", "source": "hdn-dhmi"},
+    "pax_change": {"value": "2.1%", "claim": "Year-on-year growth in total passenger traffic at Türkiye's airports, January–November 2026", "source": "aa-dhmi"},
+    "ist_11m": {"value": "78.5 million", "claim": "Passengers at Istanbul Airport, January–November 2026", "source": "hdn-dhmi"},
+    "saw_change": {"value": "6%", "claim": "Year-on-year growth in passengers at Istanbul Sabiha Gökçen Airport, January–November 2026", "source": "hdn-dhmi"},
+    "ayt_11m": {"value": "36.43 million", "claim": "Passengers at Antalya Airport, January–November 2026", "source": "aa-dhmi"},
+    "adb_11m": {"value": "12.42 million", "claim": "Passengers at Izmir Adnan Menderes Airport, January–November 2026", "source": "aa-dhmi"},
+    "ltn_ist": {"value": "28 March 2027", "claim": "Date Wizz Air plans to restart London Luton–Istanbul flights", "source": "tg-wizz"},
+    "ltn_ayt": {"value": "five a week", "claim": "Wizz Air London Luton–Antalya frequency planned for summer 2027", "source": "tg-wizz"},
+    "bud_bjv": {"value": "10 June 2027", "claim": "Planned start of Wizz Air's first Budapest–Bodrum flights (subject to official approval)", "source": "tg-wizz"},
+    "ru_apply": {"value": "20 January 2027", "claim": "Deadline proposed by Russia's deputy transport minister for airlines to apply for summer 2027 flights to Türkiye", "source": "hdn-russia"},
+    "ru_final": {"value": "10 February 2027", "claim": "Target date for finalising Türkiye–Russia summer 2027 flight decisions", "source": "hdn-russia"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-tursab", "name": "Anadolu Ajansı, \"Türkiye kongre turizminde sahip olduğu potansiyeli büyütmek istiyor\" (Türkiye wants to grow its congress tourism potential), interview with TÜRSAB vice-chair Hasan Eker (in Turkish)",
+     "url": "https://www.aa.com.tr/tr/gundem/turkiye-kongre-turizminde-sahip-oldugu-potansiyeli-buyutmek-istiyor/4160926",
+     "published": "16 December 2026", "accessed": "2026-12-20"},
+    {"id": "aa-dhmi", "name": "Anadolu Ajansı, \"Hava yolu yolcu sayısı 11 ayda 234,7 milyona ulaştı\", citing State Airports Authority (DHMİ) data (in Turkish)",
+     "url": "https://www.aa.com.tr/tr/ekonomi/hava-yolu-yolcu-sayisi-11-ayda-234-7-milyona-ulasti/4149360",
+     "published": "6 December 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-dhmi", "name": "Hürriyet Daily News, \"Passenger traffic at Türkiye's airports reaches 234.7 million in January-November\"",
+     "url": "https://www.hurriyetdailynews.com/passenger-traffic-at-turkiyes-airports-reaches-234-7-million-in-january-november-230243",
+     "published": "7 December 2026", "accessed": "2026-12-20"},
+    {"id": "tg-wizz", "name": "Turizm Güncel, \"Wizz Air'dan Türkiye hamlesi! Bodrum başlıyor, İstanbul dönüyor, Antalya'ya sefer sayısı artıyor\" (in Turkish)",
+     "url": "https://www.turizmguncel.com/haber/wizz-airdan-turkiye-hamlesi-bodrum-basliyor-istanbul-donuyor-antalyaya-sefer-sayisi-artiyor",
+     "published": "11 December 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-russia", "name": "Hürriyet Daily News, \"Türkiye, Russia plan more flights and new routes for 2027\"",
+     "url": "https://www.hurriyetdailynews.com/turkiye-russia-plan-more-flights-and-new-routes-for-2027-230686",
+     "published": "17 December 2026", "accessed": "2026-12-20"}
+  ],
+  "sections": [
+    {"h2": "Türkiye Congress Tourism: The Headline Figures",
+     "list": [
+       "Potential versus results: {{cong_potential}} in the world for congress potential, {{cong_rank}} by congresses actually hosted, in TÜRSAB's assessment.",
+       "Congress and meetings tourism is estimated at {{mice_share}} of Türkiye's tourism; Eker stressed this is an estimate without firm data.",
+       "The association targets {{growth_target}} annual growth in tourism revenue and spending per visitor, measured in US dollars.",
+       "Air traffic: Türkiye's airports handled {{pax_11m}} passengers in January–November 2026, up {{pax_change}}. Istanbul Airport handled {{ist_11m}}, Antalya {{ayt_11m}} and Izmir {{adb_11m}}; Sabiha Gökçen grew {{saw_change}}."
+     ]},
+    {"h2": "Why Türkiye Wins Fewer Congresses Than It Could",
+     "paragraphs": [
+       "Eker's point is that the infrastructure is there: congress centres, the EXPO grounds in Antalya and resort hotels with large ballrooms, where thousands of delegates can stay across a handful of properties within reach of one venue. What is missing is the number of international association congresses that actually choose Türkiye.",
+       "He also described a division of roles that matches what planners see in practice. Istanbul is usually the first choice for international congresses because of its city brand and social programme; Antalya competes on price and quality and on its ability to house very large groups. Eker said Antalya is often the first choice when TÜRSAB members bid for association congresses, and called it the best value in Europe for congress tourism — a claim from an industry body, not an independent ranking."
+     ]},
+    {"h2": "Winter Congresses in Antalya: The December to February Window",
+     "paragraphs": [
+       "The most practical line in the interview is about timing. Congresses fill hotels in December, January and February, Eker said, which keeps resorts open through the winter, spreads employment across the year and saves hotels the cost of reopening in spring. He also noted that incentives exist to support bringing international participants to Türkiye, for which TÜRSAB thanked the Ministry of Trade.",
+       "For planners, that alignment of interests is the opportunity. Hotels that want to stay open in winter are more willing to tailor room blocks, meeting space and terms for a congress or a large corporate meeting than they are in July. Ask about any support schemes for international participants early, through your DMC or the congress organiser, rather than assuming they apply."
+     ]},
+    {"h2": "What This Means for Group and MICE Planning in 2027",
+     "paragraphs": [
+       "Air access decides whether a congress city works for an international audience, and the latest figures show the network is holding up. Istanbul's two airports remain the main gateway, with Sabiha Gökçen still growing. Antalya stays the second-busiest airport, and Izmir is large enough to matter for Aegean programmes.",
+       "Several route announcements point in the same direction for 2027. Wizz Air plans to restart London Luton–Istanbul flights on {{ltn_ist}}, to fly Luton–Antalya {{ltn_ayt}} in summer and to open Budapest–Bodrum from {{bud_bjv}}, pending approvals. Türkiye and Russia are also working on more summer flights, with airlines asked to apply by {{ru_apply}} and decisions targeted for {{ru_final}}; the tourism minister said he wants Izmir included more widely in the network.",
+       "Low-cost and seasonal routes help delegates who pay their own way, but they change with each schedule. For a congress, plan around the year-round network into Istanbul and Antalya and treat new seasonal routes as a bonus, not the basis of the delegate travel plan."
+     ]},
+    {"h2": "Practical Steps for a 2027 Congress or Large Meeting in Türkiye",
+     "list": [
+       "Price winter and shoulder dates in Antalya alongside spring: December to February is when hotels most want congress business.",
+       "Choose the city by programme, not only by cost: Istanbul for city brand and social programme, Antalya for large delegations housed close to one venue.",
+       "Map delegate origins against the year-round network before signing a venue; check seasonal routes again when airlines publish schedules.",
+       "Ask early about support schemes for international participants and what documentation they require.",
+       "Put option and release dates for room blocks into the contract, especially for dates near major fairs or holidays."
+     ]}
+  ],
+  "faq": [
+    ["How does Türkiye rank in congress tourism?", "According to TÜRSAB vice-chair Hasan Eker, Türkiye ranks {{cong_potential}} in the world for congress potential but {{cong_rank}} by the number of congresses it hosts."],
+    ["When is the best time to hold a congress in Antalya?", "Winter months work well: TÜRSAB says congresses fill Antalya hotels in December, January and February, when resorts want group business and are more flexible on space and terms."],
+    ["Is Istanbul or Antalya better for an international congress?", "Istanbul is usually first for city brand and social programme; Antalya suits large delegations that need several hotels near one venue at a competitive price. The right choice depends on delegate origins, size and programme."]
+  ],
+  "related": [["Conference Organizer Turkey", "/services/meetings-conferences/"], ["MICE Turkey", "/mice-turkey/"], ["Off-Season Events Turkey", "/off-season-events-turkey/"], ["Antalya Conference Venues", "/guides/antalya-conference-venues/"]]
+}
