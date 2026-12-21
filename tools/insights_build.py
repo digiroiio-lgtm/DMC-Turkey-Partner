@@ -52,6 +52,8 @@ MONTHS = {
            "November", "Dezember"],
     "pl": ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień",
            "październik", "listopad", "grudzień"],
+    "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım",
+           "Aralık"],
 }
 MONTHS_GENITIVE = {
     "pl": ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września",
@@ -95,11 +97,26 @@ LANGS = {
         lead="News Hub PL", english_link='<a href="/dmc-turkey/" hreflang="en" lang="en">English</a>',
         hub_h2="Najnowsze artykuły", hub_anchor='    <section class="page-section">\n      <h2>Najczęstsze pytania</h2>',
     ),
+    "tr": dict(
+        prefix="/tr/analizler/", chrome="tr/dmc-turkiye/index.html",
+        crumbs=[("Ana Sayfa", "/"), ("DMC Türkiye", "/tr/dmc-turkiye/")], hub_file="tr/dmc-turkiye/index.html",
+        published="Yayın tarihi", updated="Güncelleme", sources_h="Kaynaklar", faq_h="Sık Sorulan Sorular",
+        cta_h="Türkiye'de bir grup programı veya etkinlik mi planlıyorsunuz?",
+        cta_p="Tarihleri, kişi sayısını ve destinasyonu paylaşın. 1 iş günü içinde dönüş yapıyor, ayrıntılı teklifi 3–5 iş günü içinde gönderiyoruz.",
+        cta_btn=("Teklif İsteyin", "/tr/dmc-turkiye/#teklif"),
+        partner=('Ajans veya incentive firması mısınız? Müşteri ilişkisi sizde kalırken Türkiye operasyonunu biz yürütürüz: '
+                 '<a href="/tr/kurumsal-etkinlik-organizasyonu/">kurumsal etkinlik organizasyonu</a>.'),
+        note="Rakamlar aşağıdaki kaynaklardan alınmış ve belirtilen tarihte kontrol edilmiştir; aksi belirtilmedikçe DMC Turkey Partner verisi değildir.",
+        lead="News Hub TR", english_link='<a href="/dmc-turkey/" hreflang="en" lang="en">English</a>',
+        hub_h2="Son analizler", hub_anchor='    <section class="page-section">\n      <h2>Sık Sorulan Sorular</h2>',
+    ),
 }
+ACCESSED = {"en": "accessed", "de": "abgerufen", "pl": "dostęp", "tr": "erişim"}
 
 HUB_MARKERS = {"en": ("<!-- news-hub:begin -->", "<!-- news-hub:end -->"),
                "de": ("<!-- news-hub-de:begin -->", "<!-- news-hub-de:end -->"),
-               "pl": ("<!-- news-hub-pl:begin -->", "<!-- news-hub-pl:end -->")}
+               "pl": ("<!-- news-hub-pl:begin -->", "<!-- news-hub-pl:end -->"),
+               "tr": ("<!-- news-hub-tr:begin -->", "<!-- news-hub-tr:end -->")}
 
 
 # --- loading and validation ----------------------------------------------------
@@ -204,7 +221,7 @@ def human_date(iso, lang):
     d = date.fromisoformat(iso)
     if lang in MONTHS_GENITIVE:
         return "%d %s %d" % (d.day, MONTHS_GENITIVE[lang][d.month - 1], d.year)
-    return "%d %s %d" % (d.day, MONTHS[lang][d.month - 1], d.year) if lang == "en" else \
+    return "%d %s %d" % (d.day, MONTHS[lang][d.month - 1], d.year) if lang in ("en", "tr") else \
         "%d. %s %d" % (d.day, MONTHS[lang][d.month - 1], d.year)
 
 
@@ -301,7 +318,7 @@ def render(spec, alternates):
         '<li id="source-%d">%s — <a href="%s" rel="noopener" target="_blank">%s</a>%s (%s %s)</li>'
         % (i + 1, esc(s["name"]), esc(s["url"]), esc(urlparse(s["url"]).hostname),
            (", " + esc(s["published"])) if s.get("published") else "",
-           "accessed" if spec["lang"] == "en" else "abgerufen", s["accessed"])
+           ACCESSED[spec["lang"]], s["accessed"])
         for i, s in enumerate(spec["sources"]))
     parts.append('    <section class="page-section" id="sources">\n      <h2>%s</h2>\n      <ol class="source-list">%s</ol>\n    </section>'
                  % (L["sources_h"], items))

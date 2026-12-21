@@ -50,6 +50,8 @@ import site_seo  # noqa: E402
 
 UPDATED_ISO = "2026-12-15"
 HUB = "/tr/dmc-turkiye/"
+NEWS_B, NEWS_E = "<!-- news-hub-tr:begin -->", "<!-- news-hub-tr:end -->"
+FAQ_ANCHOR = '    <section class="page-section">\n      <h2>Sık Sorulan Sorular</h2>'
 
 # English page -> Turkish page (menu and footer links)
 PEERS = {c["en"]: c["tr"] for c in hc.CLUSTERS if "tr" in c}
@@ -798,11 +800,27 @@ LABEL.update({p["path"]: p["crumb"] for p in PAGES})
 
 # --- write -----------------------------------------------------------------------
 
+def existing_news(path):
+    """Keep the news-hub block that tools/insights_build.py writes into the hub."""
+    f = os.path.join(ROOT, path.strip("/"), "index.html")
+    if not os.path.exists(f):
+        return None
+    with open(f, encoding="utf-8") as handle:
+        text = handle.read()
+    m = re.search(re.escape(NEWS_B) + r".*?" + re.escape(NEWS_E), text, re.S)
+    return m.group(0) if m else None
+
+
 def main():
     header, footer = chrome()
     identity = site_seo.identity_block()
     for p in PAGES:
         html = render(p, header, footer)
+        if p["path"] == HUB:
+            kept = existing_news(HUB)
+            if kept:  # same place tools/insights_build.py puts it: before the FAQ
+                anchor = html.index(FAQ_ANCHOR)
+                html = html[:anchor] + "    " + kept + "\n" + html[anchor:]
         path = os.path.join(ROOT, p["path"].strip("/"), "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as handle:

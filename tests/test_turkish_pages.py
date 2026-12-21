@@ -120,6 +120,20 @@ class TurkishPages(unittest.TestCase):
         self.assertIn("    tr: {", js)
         self.assertIn("    pl: {", js)
 
+    def test_turkish_news_articles_listed_on_hub(self):
+        hub = read(tr.HUB)
+        self.assertIn("<!-- news-hub-tr:begin -->", hub)
+        articles = sorted(os.listdir(os.path.join(ROOT, "tr", "analizler")))
+        self.assertGreaterEqual(len(articles), 2)
+        for slug in articles:
+            with self.subTest(article=slug):
+                path = "/tr/analizler/%s/" % slug
+                self.assertIn('href="%s"' % path, hub)
+                html = read(path)
+                self.assertIn('<html lang="tr">', html)
+                self.assertIn('hreflang="en"', html)
+                self.assertNotIn("abgerufen", html)
+
     def test_audit_clean_for_turkish_pages(self):
         _, issues = seo_audit.audit()
         bad = [i for i in issues if i["page"].startswith("/tr/") and i["severity"] != "notice"]
