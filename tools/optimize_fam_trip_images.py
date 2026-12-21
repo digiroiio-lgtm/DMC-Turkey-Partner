@@ -5,7 +5,8 @@
 Usage: python3 tools/optimize_fam_trip_images.py SOURCE.png [SOURCE2.png ...]
 
 For each source writes assets/img/fam-trip/<name>.webp (full size, max 1600 px wide for the hero,
-otherwise 1200 px) and <name>-640.webp (640 px wide), RGB, no metadata, quality 80. Idempotent.
+otherwise 1200 px), <name>-960.webp (960 px wide, for phones and tablets)
+and <name>-640.webp (640 px wide), RGB, no metadata, quality 80. Idempotent.
 Point campaign/fam-trip-images.json at the result (src without the extension, with the printed
 width/height of the full-size file).
 """
@@ -25,7 +26,7 @@ def convert(path):
     with Image.open(path) as source:
         image = source.convert("RGB")
     os.makedirs(OUT, exist_ok=True)
-    for suffix, width in (("", full_width), ("-640", 640)):
+    for suffix, width in (("", full_width), ("-960", 960), ("-640", 640)):
         target = image if image.width <= width else image.resize((width, round(image.height * width / image.width)), Image.LANCZOS)
         out = os.path.join(OUT, "%s%s.webp" % (name, suffix))
         target.save(out, "WEBP", quality=80, method=6)

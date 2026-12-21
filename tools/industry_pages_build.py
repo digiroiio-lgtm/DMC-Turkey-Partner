@@ -16,6 +16,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import industry_data as data  # noqa: E402
+import site_seo  # noqa: E402
 from cop31_common import SITE, esc  # noqa: E402
 from cop31_render import FOOTER, HEADER, ROOT  # noqa: E402
 
@@ -59,7 +60,8 @@ def head(title, description, url, schema_blocks):
         '  <meta name="dmc:lead-source" content="Website">',
         '  <meta name="dmc:page-type" content="industry">',
         '  <link rel="stylesheet" href="/assets/css/main.css">',
-        schema_blocks, "</head>",
+        # Site identity: Organization/WebSite graph and the consent-gated GA4 loader (tools/site_seo.py).
+        schema_blocks + "\n" + site_seo.identity_block() + "</head>",
     ])
 
 

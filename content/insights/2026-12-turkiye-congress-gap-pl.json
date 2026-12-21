@@ -1,0 +1,88 @@
+{
+  "key": "2026-12-turkiye-congress-gap",
+  "lang": "pl",
+  "slug": "turcja-turystyka-kongresowa-luka-2027-organizatorzy",
+  "type": "Analiza",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "title": "Turcja i kongresy: {{cong_potential}} pod względem potencjału, {{cong_rank}} w wynikach",
+  "description": "Według TÜRSAB Turcja jest {{cong_potential}} pod względem potencjału kongresowego, ale dopiero {{cong_rank}} pod względem liczby kongresów. Co to oznacza.",
+  "h1": "Luka kongresowa Turcji: dlaczego walka o więcej spotkań ma znaczenie dla organizatorów w 2027 roku",
+  "crumb": "Turystyka kongresowa w Turcji",
+  "card": "Turcja jest {{cong_potential}} pod względem potencjału kongresowego, ale dopiero {{cong_rank}} pod względem liczby organizowanych kongresów – mówi TÜRSAB. Co to oznacza dla organizatorów.",
+  "lede": "Turcja mogłaby być {{cong_potential}} destynacją kongresową świata, ale pod względem liczby organizowanych kongresów zajmuje dopiero {{cong_rank}} miejsce – powiedział w grudniu 2026 roku agencji Anadolu Hasan Eker, wiceprzewodniczący Związku Tureckich Biur Podróży (TÜRSAB). Branża chce zmniejszyć tę lukę. Dla organizatorów kongresów stowarzyszeń i spotkań firmowych na 2027 rok najważniejsze jest to, na co kładzie się nacisk: terminy zimowe, duże możliwości Antalyi i lepsze połączenia lotnicze.",
+  "facts": {
+    "cong_potential": {"value": "piąta", "claim": "Miejsce Turcji na świecie pod względem potencjału turystyki kongresowej (wiceprzewodniczący TÜRSAB Hasan Eker)", "source": "aa-tursab"},
+    "cong_rank": {"value": "20.", "claim": "Miejsce Turcji pod względem liczby organizowanych kongresów (wiceprzewodniczący TÜRSAB Hasan Eker)", "source": "aa-tursab"},
+    "mice_share": {"value": "około 15%", "claim": "Szacowany udział turystyki kongresowej i spotkań w całej turystyce Turcji (szacunek Ekera, bez twardych danych)", "source": "aa-tursab"},
+    "growth_target": {"value": "10%", "claim": "Roczny cel wzrostu TÜRSAB dla przychodów z turystyki i wydatków na gościa w dolarach USA", "source": "aa-tursab"},
+    "pax_11m": {"value": "234,7 mln", "claim": "Pasażerowie tureckich lotnisk, styczeń–listopad 2026, z tranzytem bezpośrednim (DHMİ)", "source": "hdn-dhmi"},
+    "pax_change": {"value": "2,1%", "claim": "Wzrost ruchu pasażerskiego na tureckich lotniskach rok do roku, styczeń–listopad 2026", "source": "aa-dhmi"},
+    "ist_11m": {"value": "78,5 mln", "claim": "Pasażerowie lotniska w Stambule, styczeń–listopad 2026", "source": "hdn-dhmi"},
+    "saw_change": {"value": "6%", "claim": "Wzrost liczby pasażerów lotniska Sabiha Gökçen rok do roku, styczeń–listopad 2026", "source": "hdn-dhmi"},
+    "ayt_11m": {"value": "36,43 mln", "claim": "Pasażerowie lotniska w Antalyi, styczeń–listopad 2026", "source": "aa-dhmi"},
+    "adb_11m": {"value": "12,42 mln", "claim": "Pasażerowie lotniska Izmir Adnan Menderes, styczeń–listopad 2026", "source": "aa-dhmi"},
+    "ltn_ist": {"value": "28 marca 2027", "claim": "Planowana data wznowienia lotów Wizz Air Londyn Luton–Stambuł", "source": "tg-wizz"},
+    "ltn_ayt": {"value": "pięć razy w tygodniu", "claim": "Planowana częstotliwość lotów Wizz Air Londyn Luton–Antalya latem 2027", "source": "tg-wizz"},
+    "bud_bjv": {"value": "10 czerwca 2027", "claim": "Planowany start pierwszych lotów Wizz Air Budapeszt–Bodrum (po uzyskaniu zgód)", "source": "tg-wizz"},
+    "ru_apply": {"value": "20 stycznia 2027", "claim": "Termin składania wniosków na letnie loty 2027 do Turcji zaproponowany przez wiceministra transportu Rosji", "source": "hdn-russia"},
+    "ru_final": {"value": "10 lutego 2027", "claim": "Docelowa data ostatecznych decyzji w sprawie letnich lotów 2027 między Turcją a Rosją", "source": "hdn-russia"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-tursab", "name": "Anadolu Ajansı, \"Türkiye kongre turizminde sahip olduğu potansiyeli büyütmek istiyor\", wywiad z wiceprzewodniczącym TÜRSAB Hasanem Ekerem (po turecku)",
+     "url": "https://www.aa.com.tr/tr/gundem/turkiye-kongre-turizminde-sahip-oldugu-potansiyeli-buyutmek-istiyor/4160926",
+     "published": "16 grudnia 2026", "accessed": "2026-12-20"},
+    {"id": "aa-dhmi", "name": "Anadolu Ajansı, \"Hava yolu yolcu sayısı 11 ayda 234,7 milyona ulaştı\", na podstawie danych DHMİ (po turecku)",
+     "url": "https://www.aa.com.tr/tr/ekonomi/hava-yolu-yolcu-sayisi-11-ayda-234-7-milyona-ulasti/4149360",
+     "published": "6 grudnia 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-dhmi", "name": "Hürriyet Daily News, \"Passenger traffic at Türkiye's airports reaches 234.7 million in January-November\"",
+     "url": "https://www.hurriyetdailynews.com/passenger-traffic-at-turkiyes-airports-reaches-234-7-million-in-january-november-230243",
+     "published": "7 grudnia 2026", "accessed": "2026-12-20"},
+    {"id": "tg-wizz", "name": "Turizm Güncel, \"Wizz Air'dan Türkiye hamlesi! Bodrum başlıyor, İstanbul dönüyor, Antalya'ya sefer sayısı artıyor\" (po turecku)",
+     "url": "https://www.turizmguncel.com/haber/wizz-airdan-turkiye-hamlesi-bodrum-basliyor-istanbul-donuyor-antalyaya-sefer-sayisi-artiyor",
+     "published": "11 grudnia 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-russia", "name": "Hürriyet Daily News, \"Türkiye, Russia plan more flights and new routes for 2027\"",
+     "url": "https://www.hurriyetdailynews.com/turkiye-russia-plan-more-flights-and-new-routes-for-2027-230686",
+     "published": "17 grudnia 2026", "accessed": "2026-12-20"}
+  ],
+  "sections": [
+    {"h2": "Turystyka kongresowa w Turcji: najważniejsze liczby",
+     "list": [
+       "Potencjał a wyniki: {{cong_potential}} na świecie pod względem potencjału kongresowego, {{cong_rank}} pod względem liczby faktycznie organizowanych kongresów – według oceny TÜRSAB.",
+       "Turystyka kongresowa i spotkań to szacunkowo {{mice_share}} tureckiej turystyki; Eker podkreślił, że to szacunek bez twardych danych.",
+       "Związek dąży do {{growth_target}} rocznego wzrostu przychodów z turystyki i wydatków na gościa, liczonych w dolarach USA.",
+       "Ruch lotniczy: tureckie lotniska obsłużyły w okresie styczeń–listopad 2026 {{pax_11m}} pasażerów, o {{pax_change}} więcej. Lotnisko w Stambule – {{ist_11m}}, Antalya – {{ayt_11m}}, Izmir – {{adb_11m}}; Sabiha Gökçen urosło o {{saw_change}}."
+     ]},
+    {"h2": "Dlaczego Turcja zdobywa mniej kongresów, niż mogłaby",
+     "paragraphs": [
+       "Według Ekera infrastruktura jest gotowa: centra kongresowe, tereny EXPO w Antalyi i hotele resortowe z dużymi salami balowymi, w których tysiące uczestników mogą mieszkać w kilku obiektach blisko jednego miejsca obrad. Brakuje natomiast liczby międzynarodowych kongresów stowarzyszeń, które faktycznie wybierają Turcję.",
+       "Opisał też podział ról znany organizatorom z praktyki. Stambuł jest zwykle pierwszym wyborem dla kongresów międzynarodowych dzięki marce miasta i programowi towarzyszącemu; Antalya konkuruje relacją ceny do jakości i możliwością zakwaterowania bardzo dużych grup. Eker powiedział, że Antalya często jest pierwszym wyborem w ofertach składanych przez członków TÜRSAB, i nazwał ją najlepszą w Europie pod względem ceny do jakości – to opinia organizacji branżowej, a nie niezależny ranking."
+     ]},
+    {"h2": "Zimowe kongresy w Antalyi: okno od grudnia do lutego",
+     "paragraphs": [
+       "Najbardziej praktyczna informacja dotyczy terminów. Kongresy wypełniają hotele w grudniu, styczniu i lutym – powiedział Eker – co pozwala resortom działać zimą, rozkłada zatrudnienie na cały rok i oszczędza hotelom kosztów ponownego otwarcia wiosną. Wspomniał też o zachętach wspierających przyjazd międzynarodowych uczestników do Turcji, za które TÜRSAB podziękował Ministerstwu Handlu.",
+       "Dla organizatorów to szansa. Hotele, które chcą pracować zimą, chętniej dopasowują pule pokoi, przestrzeń konferencyjną i warunki dla kongresu lub dużego spotkania firmowego niż w lipcu. O programy wsparcia dla międzynarodowych uczestników warto zapytać wcześnie, przez DMC lub organizatora kongresu, zamiast zakładać, że mają zastosowanie."
+     ]},
+    {"h2": "Co to oznacza dla wyjazdów grupowych i MICE w 2027 roku",
+     "paragraphs": [
+       "Połączenia lotnicze decydują o tym, czy miasto kongresowe sprawdzi się dla międzynarodowej publiczności, a najnowsze dane pokazują stabilną sieć. Dwa lotniska w Stambule pozostają główną bramą, a Sabiha Gökçen nadal rośnie. Antalya jest drugim co do wielkości lotniskiem, a Izmir jest wystarczająco duży dla programów nad Morzem Egejskim.",
+       "Kilka zapowiedzi tras wskazuje ten sam kierunek na 2027 rok. Wizz Air planuje wznowić loty Londyn Luton–Stambuł {{ltn_ist}}, latać latem na trasie Luton–Antalya {{ltn_ayt}} i od {{bud_bjv}} uruchomić połączenie Budapeszt–Bodrum, po uzyskaniu zgód. Turcja i Rosja pracują też nad większą liczbą letnich lotów: wnioski mają wpłynąć do {{ru_apply}}, a decyzje zapaść do {{ru_final}}; minister turystyki chce szerzej włączyć Izmir do siatki połączeń.",
+       "Trasy tanich i sezonowych przewoźników pomagają uczestnikom, którzy sami kupują bilety, ale zmieniają się z każdym rozkładem. Kongres warto planować w oparciu o całoroczną siatkę do Stambułu i Antalyi, a nowe trasy sezonowe traktować jako dodatek."
+     ]},
+    {"h2": "Praktyczne kroki przy planowaniu kongresu lub dużego spotkania w Turcji w 2027 roku",
+     "list": [
+       "Zapytaj o terminy zimowe i poza sezonem w Antalyi obok wiosennych: od grudnia do lutego hotele najbardziej zależy na kongresach.",
+       "Wybieraj miasto według programu, nie tylko kosztów: Stambuł dla marki miasta i programu towarzyszącego, Antalya dla dużych delegacji blisko jednego miejsca obrad.",
+       "Porównaj pochodzenie uczestników z całoroczną siatką lotów przed podpisaniem umowy z obiektem; trasy sezonowe sprawdź ponownie po publikacji rozkładów.",
+       "Wcześnie zapytaj o programy wsparcia dla międzynarodowych uczestników i wymagane dokumenty.",
+       "Wpisz do umowy terminy opcji i zwolnienia pul pokoi, zwłaszcza przy datach bliskich dużym targom lub świętom."
+     ]}
+  ],
+  "faq": [
+    ["Jakie miejsce zajmuje Turcja w turystyce kongresowej?", "Według wiceprzewodniczącego TÜRSAB Hasana Ekera Turcja jest {{cong_potential}} na świecie pod względem potencjału kongresowego, ale {{cong_rank}} pod względem liczby organizowanych kongresów."],
+    ["Kiedy najlepiej zorganizować kongres w Antalyi?", "Zimą: według TÜRSAB kongresy wypełniają hotele w Antalyi w grudniu, styczniu i lutym, gdy resorty szukają grup i są bardziej elastyczne w kwestii sal i warunków."],
+    ["Stambuł czy Antalya na kongres międzynarodowy?", "Stambuł to zwykle pierwszy wybór ze względu na markę miasta i program towarzyszący; Antalya sprawdza się przy dużych delegacjach, które potrzebują kilku hoteli blisko jednego miejsca obrad w konkurencyjnej cenie."]
+  ],
+  "related": [["MICE Turcja", "/pl/mice-turcja/"], ["Eventy firmowe", "/pl/eventy-firmowe-turcja/"], ["DMC Antalya", "/pl/dmc-antalya/"], ["DMC Turcja", "/pl/dmc-turcja/"]]
+}
