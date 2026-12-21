@@ -1,8 +1,8 @@
-# News Hub (Tavily) — runbook
+# News Hub — runbook
 
 ## Özet (Türkçe)
 
-Sektör haberleri Tavily ile taranır; rakamlar kaynağına kilitlenir; DMC Turkey
+Sektör haberleri Tavily ile (Tavily limitteyse Exa ile) taranır; rakamlar kaynağına kilitlenir; DMC Turkey
 Partner'a özgü bir analiz/rehber yazılır (önce İngilizce, sonra Almanca); site
 araçlarıyla sayfa üretilir, testler çalışır ve **taslak PR** açılır. Yayına
 almak = PR'ı birleştirmek (insan onayı). Hiçbir şey otomatik yayınlanmaz.
@@ -26,12 +26,23 @@ The rest of this file is the instruction set for the scheduled runs.
 | `tools/insights_build.py` | Validates (fact lock) and renders specs; updates hubs, `sitemap-insights.xml`, `llms.txt` |
 | `tests/test_insights_hub.py` | Enforces the rules below |
 
-## Tavily access
+## Research tools
 
-Use the Tavily MCP tools (`tavily_search`, `tavily_extract`) when the session
-has them. Scheduled sessions usually do not: use `tools/tavily_client.py`
-(`search`, `extract`, `theme <id>`). The environment's network proxy adds the
-API key for `api.tavily.com`; never write a key into the repository.
+Try them in this order:
+
+1. **Tavily** – `tools/tavily_client.py` (`search`, `extract`, `theme <id>`), or the
+   Tavily MCP tools (`tavily_search`, `tavily_extract`) when the session has them.
+   The environment's network proxy adds the API key for `api.tavily.com`; never
+   write a key into the repository.
+2. **Exa** – if Tavily fails (HTTP 432 plan limit, 401, network error), use the Exa
+   MCP tools: `web_search_exa` to find stories and `web_fetch_exa` to read every
+   source page. At most about 40 calls per run; never start `agent_run`.
+   `tavily_client.py` exits with code 3 and says so when the plan limit is hit.
+3. If neither works, publish nothing and say which tool failed.
+
+The rules below apply to every tool. A search snippet or Exa highlight is never
+a source: read the page itself (`tavily_extract` or `web_fetch_exa`). Say in the
+pull request which tool the run used.
 
 ## Rules (non-negotiable)
 
