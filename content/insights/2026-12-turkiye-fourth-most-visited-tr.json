@@ -1,0 +1,77 @@
+{
+  "key": "2026-12-turkiye-fourth-most-visited",
+  "lang": "tr",
+  "slug": "turkiye-dunyanin-en-cok-ziyaret-edilen-dorduncu-ulkesi-2025-mice",
+  "type": "Analiz",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "title": "Türkiye Turist Sayısında Dünya Dördüncüsü: MICE İçin Anlamı",
+  "description": "Türkiye 2025'te {{tr_2025}} yabancı turistle dünyada dördüncü oldu, ancak turizm gelirinde {{rev_rank}} sırada kaldı. Kongre ve incentive için anlamı.",
+  "h1": "Türkiye Dünyanın En Çok Ziyaret Edilen Dördüncü Ülkesi: Sıradaki Hedef Neden Kongre ve Incentive Gruplarına Yarıyor",
+  "crumb": "Türkiye dünya dördüncüsü, 2025",
+  "card": "Türkiye 2025'te {{tr_2025}} yabancı turistle dünyada dördüncü oldu, ama gelirde {{rev_rank}} sırada. Bu farkın MICE organizatörlerine neden yaradığını anlatıyoruz.",
+  "lede": "Türkiye 2025'te dünyanın en çok ziyaret edilen dördüncü ülkesi oldu: {{tr_2025}} yabancı turist ağırladı ve yalnızca Fransa, İspanya ve ABD'nin gerisinde kaldı. Bu bilgi, Anadolu Ajansı'nın aktardığı BM Turizm ve ulusal istatistik verilerine dayanıyor. Turizm gelirinde ise Türkiye ancak {{rev_rank}} sırada. Şirketler ve ajanslar için haberin daha ilginç kısmı bu fark; çünkü Türk turizm sektörünün şimdi büyütmek istediği segmentler kongreler, incentive gezileri ve harcaması yüksek diğer gruplar.",
+  "facts": {
+    "tr_2025": {"value": "62 milyon", "claim": "2025'te Türkiye'ye gelen yabancı turist sayısı (dünyada dördüncü)", "source": "dailysabah-rank"},
+    "tr_2000": {"value": "yaklaşık 9,6 milyon", "claim": "2000 yılında Türkiye'ye gelen yabancı turist sayısı; Türkiye o yıl dünyada ilk on beşin dışındaydı", "source": "dailysabah-rank"},
+    "world_2000": {"value": "674 milyon", "claim": "2000 yılında dünyadaki uluslararası turist gelişi", "source": "dailysabah-rank"},
+    "world_2025": {"value": "1,52 milyar", "claim": "2025'te dünyadaki uluslararası turist gelişi", "source": "dailysabah-rank"},
+    "fr_2025": {"value": "yaklaşık 102 milyon", "claim": "2025'te Fransa'ya gelen yabancı turist sayısı (birinci)", "source": "dailysabah-rank"},
+    "es_2025": {"value": "96,8 milyon", "claim": "2025'te İspanya'ya gelen yabancı turist sayısı (ikinci)", "source": "dailysabah-rank"},
+    "us_2025": {"value": "68,3 milyon", "claim": "2025'te ABD'ye gelen yabancı turist sayısı (üçüncü)", "source": "dailysabah-rank"},
+    "it_2025": {"value": "61,5 milyon", "claim": "2025'te İtalya'ya gelen yabancı turist sayısı (beşinci, Türkiye'nin hemen ardından)", "source": "dailysabah-rank"},
+    "rev_rank": {"value": "yedinci", "claim": "2025'te turizm gelirinde Türkiye'nin dünya sıralaması", "source": "hdn-rank"},
+    "rev_target": {"value": "100 milyar dolar", "claim": "Türkiye'nin yıllık turizm geliri hedefi (hedef, tahmin değil)", "source": "dailysabah-rank"},
+    "high_value": {"value": "iki ila üç kat", "claim": "Sağlık, kongre ve fuar, kruvaziyer, spor ve yat turizminde gecelik harcamanın tipik tatilciye göre olası farkı (sektör tahmini)", "source": "dailysabah-rank"},
+    "rev_2025": {"value": "65,2 milyar dolar", "claim": "Türkiye'nin 2025 turizm geliri", "source": "aa-record"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "dailysabah-rank", "name": "Daily Sabah, \"Türkiye ranks 4th among world's most visited countries in 2025\", BM Turizm ve ulusal istatistiklere dayanarak (İngilizce)",
+     "url": "https://www.dailysabah.com/turkiye/turkiye-ranks-4th-among-worlds-most-visited-countries-in-2025/news",
+     "published": "6 Aralık 2026", "accessed": "2026-12-08"},
+    {"id": "hdn-rank", "name": "Hürriyet Daily News ve Anadolu Ajansı, \"Türkiye climbs up in most visited countries list\" (İngilizce)",
+     "url": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+     "published": "6 Aralık 2026", "accessed": "2026-12-08"},
+    {"id": "aa-record", "name": "Anadolu Ajansı, \"Türkiye posts record high tourism revenue and tourist count despite geopolitical challenges\" (İngilizce)",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-posts-record-high-tourism-revenue-and-tourist-count-despite-geopolitical-challenges/3825285",
+     "published": "9 Şubat 2026", "accessed": "2026-12-08"}
+  ],
+  "sections": [
+    {"h2": "Dünyanın en çok ziyaret edilen ülkeleri: 2025 sıralaması",
+     "list": [
+       "Fransa: {{fr_2025}} yabancı turist; hâlâ dünyanın en çok ziyaret edilen ülkesi.",
+       "İspanya: {{es_2025}}; ABD: {{us_2025}}.",
+       "Türkiye: {{tr_2025}}, dördüncü; İtalya'nın ({{it_2025}}) hemen önünde.",
+       "2000 yılında Türkiye {{tr_2000}} turist ağırlamış ve dünyada ilk on beşe girememişti. Aynı çeyrek yüzyılda dünyadaki uluslararası turist gelişi {{world_2000}} seviyesinden {{world_2025}} seviyesine çıktı.",
+       "Turizm gelirinde Türkiye {{rev_rank}} sırada, yani geliş sıralamasının gerisinde. 2025 turizm geliri {{rev_2025}} oldu."
+     ]},
+    {"h2": "Türkiye turist başına neden sıralamanın gösterdiğinden az kazanıyor",
+     "paragraphs": [
+       "Ziyaretçi sayısı Türkiye'nin hiçbir zaman sorunu olmadı. Antalya kıyısındaki büyük her şey dahil oteller, güçlü uçuş bağlantıları ve rekabetçi fiyatlar on milyonlarca tatilciyi çekiyor. Ancak otelden çıkmayan bir misafir dışarıda az harcıyor ve kıyı yılın büyük bölümünde sakin geçiyor. Haberlerde görüşüne yer verilen ekonomistler ve sektör temsilcileri, ülkenin gelir tablosunda geliş tablosuna göre daha geride olmasının nedenini burada görüyor.",
+       "Açıklanan hedef yıllık {{rev_target}} turizm geliri. Bu bir tahmin değil hedef; sektörün işaret ettiği yol ise daha fazla yatak değil, misafir başına daha yüksek harcama: şehir ve kültür turizmi, gastronomi, kış ve doğa programları, yaz haftalarındaki plaj tatili yerine bütün bölgelere ve bütün aylara yayılan seyahatler.",
+       "2025'in toplam turist sayıları kaynağa ve sayım yöntemine göre farklılık gösteriyor; müşteri teklifinde rakam kullanırken kaynağını belirtmek doğru olur."
+     ]},
+    {"h2": "Türkiye'de grup seyahatleri ve MICE için ne anlama geliyor",
+     "paragraphs": [
+       "Organizatörler için haberin en faydalı kısmı, Türk turizm sektörünün en değerli gördüğü segmentlerin listesi: sağlık turizmi, kongre ve fuarlar, kruvaziyer, spor ve yat turizmi. Aktarılan sektör tahminine göre bu segmentlerde gecelik harcama tipik tatilciye göre {{high_value}} daha yüksek olabiliyor. Kongre ve incentive grupları, destinasyonların, otellerin ve mekânların daha fazlasını istediği iş tam olarak bu.",
+       "Pratikte bu, indirimden çok esneklik olarak karşılığını buluyor. Büyük toplantı alanı olan oteller sezon dışı ve kış tarihlerini gruplarla doldurmak istiyor; Türk turizm temsilcileri uzun zamandır kongre trafiğinin kıyıda tatil talebinin düşük olduğu kış ve ilkbaharda en güçlü olduğunu vurguluyor. Organizatör için bu, yaz zirvesi dışında daha fazla salon, oda bloğu ve tedarikçi seçeneği ile programı uyarlamaya daha istekli oteller demek.",
+       "Şehir, kültür ve gastronomi tarafının gelişmesi de önemli. Incentive programları bu tür unsurlarla kurulur: İstanbul'daki tarihi mekânlara özel giriş, gastronomi ve şarap akşamları, Boğaz'da veya Turkuaz Kıyı'da tekne günleri ve iç bölgelerde aktif programlar. Destinasyonlar bu deneyimlere yatırım yaptıkça, yalnızca otelde konaklama ve gala yemeğinden ibaret olmayan, gerçekten ayrıcalıklı bir program tasarlamak kolaylaşıyor.",
+       "Haberler Kuzey Amerika, Uzak Doğu ve Körfez ülkelerinden daha fazla direkt uçuş ihtiyacının da altını çiziyor. Bu uçuşlar gelirse uzak pazarlardaki katılımcılar Türkiye'ye aktarmasız daha kolay ulaşır; bu da uluslararası kongreler ve çok ülkeli bayi toplantıları için Türkiye'nin elini güçlendirir."
+     ]},
+    {"h2": "2027'de Türkiye'de toplantı veya incentive planlarken pratik adımlar",
+     "list": [
+       "Önce sezon dışı ve kış tarihlerine bakın: Ekim–Nisan arasında kıyıda salon seçeneği genellikle en geniş, oteller en esnek.",
+       "Otellere ve mekânlara yalnızca oda fiyatını değil, sezon dışında gruba ne ekleyebileceklerini sorun: salon, oda yükseltmesi veya aktiviteler gibi.",
+       "Programın her şey dahile bağlı kalmaması için her gün en az bir otel dışı deneyim planlayın; rehberli tarihi gezi veya gastronomi akşamı gibi.",
+       "Uzak pazarlardan gelen katılımcılar için önce İstanbul'a direkt uçuşları kontrol edin, kıyı resortunu sonra seçin; gerekirse iç hat uçuşu veya bölünmüş program planlayın.",
+       "Teklifte turist veya pazar verisi kullanırken kaynağını ve kontrol tarihini mutlaka belirtin."
+     ]}
+  ],
+  "faq": [
+    ["2025'te dünyanın en çok ziyaret edilen ülkeleri hangileri?", "BM Turizm ve ulusal istatistiklere göre Fransa {{fr_2025}}, İspanya {{es_2025}}, ABD {{us_2025}}, Türkiye {{tr_2025}} ve İtalya {{it_2025}} yabancı turistle ilk beşte."],
+    ["Türkiye gelirde neden turist sayısına göre daha geride?", "Pek çok misafir her şey dahil tatile geliyor ve otel dışında az harcıyor. Türkiye 2025'te turizm gelirinde {{rev_rank}} sırada; bu yüzden sektör kongre, sağlık turizmi ve kruvaziyer gibi harcaması yüksek segmentleri büyütmek istiyor."],
+    ["Türkiye sezon dışında toplantılar için uygun mu?", "Evet. Kongre trafiği, kıyıdaki otellerin en çok salona sahip ve en esnek olduğu kış ve ilkbaharda en güçlü. Transferleri, hava koşullarından etkilenmeyen mekânları ve her gün en az bir otel dışı deneyimi planlayın."]
+  ],
+  "related": [["DMC Türkiye", "/tr/dmc-turkiye/"], ["Kongre ve toplantı organizasyonu", "/tr/kongre-ve-toplanti-organizasyonu/"], ["Incentive gezisi", "/tr/incentive-odul-gezisi/"], ["Kurumsal etkinlik", "/tr/kurumsal-etkinlik-organizasyonu/"]]
+}

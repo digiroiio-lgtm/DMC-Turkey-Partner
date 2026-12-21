@@ -1,0 +1,88 @@
+{
+  "key": "2026-12-turkiye-congress-gap",
+  "lang": "tr",
+  "slug": "turkiye-kongre-turizmi-potansiyel-farki-2027",
+  "type": "Analiz",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "title": "Kongre Turizmi: Türkiye Potansiyelde {{cong_potential}}, Sonuçta {{cong_rank}}",
+  "description": "TÜRSAB'a göre Türkiye kongre turizmi potansiyelinde dünyada {{cong_potential}}, düzenlenen kongre sayısında ise {{cong_rank}}. Organizatörler için anlamı.",
+  "h1": "Türkiye'nin Kongre Açığı: Daha Fazla Toplantı Kazanma Çabası 2027'de Organizatörler İçin Neden Önemli",
+  "crumb": "Türkiye'de kongre turizmi",
+  "card": "TÜRSAB'a göre Türkiye kongre turizmi potansiyelinde dünyada {{cong_potential}}, düzenlenen kongre sayısında ise {{cong_rank}}. Kongre ve kurumsal toplantı planlayanlar için ne anlama geliyor?",
+  "lede": "Türkiye kongre turizminde dünyanın {{cong_potential}} destinasyonu olabilecekken, düzenlenen kongre sayısında ancak {{cong_rank}} sırada. Türkiye Seyahat Acentaları Birliği (TÜRSAB) Başkan Yardımcısı Hasan Eker, Aralık 2026'da Anadolu Ajansı'na bunu söyledi. Sektör bu açığı kapatmak istiyor. 2027 için dernek kongresi veya kurumsal toplantı planlayanlar açısından asıl önemli olan, öne çıkarılan başlıklar: kış tarihleri, Antalya'nın büyük kapasitesi ve güçlenen uçuş bağlantıları.",
+  "facts": {
+    "cong_potential": {"value": "beşinci", "claim": "Kongre turizmi potansiyelinde Türkiye'nin dünya sıralaması (TÜRSAB Başkan Yardımcısı Hasan Eker)", "source": "aa-tursab"},
+    "cong_rank": {"value": "20.", "claim": "Düzenlenen kongre sayısında Türkiye'nin sırası (TÜRSAB Başkan Yardımcısı Hasan Eker)", "source": "aa-tursab"},
+    "mice_share": {"value": "yaklaşık %15", "claim": "Kongre ve toplantı turizminin Türkiye turizmi içindeki tahmini payı (Eker'in, kesin veriye dayanmayan tahmini)", "source": "aa-tursab"},
+    "growth_target": {"value": "%10", "claim": "TÜRSAB'ın ABD doları bazında turizm geliri ve kişi başı harcama için yıllık büyüme hedefi", "source": "aa-tursab"},
+    "pax_11m": {"value": "234,7 milyon", "claim": "Türkiye havalimanlarında Ocak–Kasım 2026 yolcu sayısı, direkt transit dahil (DHMİ)", "source": "hdn-dhmi"},
+    "pax_change": {"value": "%2,1", "claim": "Türkiye havalimanlarında yolcu trafiğinin yıllık artışı, Ocak–Kasım 2026", "source": "aa-dhmi"},
+    "ist_11m": {"value": "78,5 milyon", "claim": "İstanbul Havalimanı yolcu sayısı, Ocak–Kasım 2026", "source": "hdn-dhmi"},
+    "saw_change": {"value": "%6", "claim": "Sabiha Gökçen Havalimanı yolcu sayısındaki yıllık artış, Ocak–Kasım 2026", "source": "hdn-dhmi"},
+    "ayt_11m": {"value": "36,43 milyon", "claim": "Antalya Havalimanı yolcu sayısı, Ocak–Kasım 2026", "source": "aa-dhmi"},
+    "adb_11m": {"value": "12,42 milyon", "claim": "İzmir Adnan Menderes Havalimanı yolcu sayısı, Ocak–Kasım 2026", "source": "aa-dhmi"},
+    "ltn_ist": {"value": "28 Mart 2027", "claim": "Wizz Air'ın Londra Luton–İstanbul seferlerini yeniden başlatmayı planladığı tarih", "source": "tg-wizz"},
+    "ltn_ayt": {"value": "haftada beş", "claim": "Wizz Air'ın 2027 yazında Londra Luton–Antalya hattında planladığı sefer sıklığı", "source": "tg-wizz"},
+    "bud_bjv": {"value": "10 Haziran 2027", "claim": "Wizz Air'ın Budapeşte–Bodrum seferlerine izinlerin ardından başlamayı planladığı tarih", "source": "tg-wizz"},
+    "ru_apply": {"value": "20 Ocak 2027", "claim": "Rusya Ulaştırma Bakan Yardımcısı'nın 2027 yaz dönemi Türkiye uçuşları için önerdiği başvuru tarihi", "source": "hdn-russia"},
+    "ru_final": {"value": "10 Şubat 2027", "claim": "Türkiye–Rusya 2027 yaz uçuşları için kesin kararların hedeflendiği tarih", "source": "hdn-russia"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-tursab", "name": "Anadolu Ajansı, \"Türkiye kongre turizminde sahip olduğu potansiyeli büyütmek istiyor\", TÜRSAB Başkan Yardımcısı Hasan Eker ile görüşme",
+     "url": "https://www.aa.com.tr/tr/gundem/turkiye-kongre-turizminde-sahip-oldugu-potansiyeli-buyutmek-istiyor/4160926",
+     "published": "16 Aralık 2026", "accessed": "2026-12-20"},
+    {"id": "aa-dhmi", "name": "Anadolu Ajansı, \"Hava yolu yolcu sayısı 11 ayda 234,7 milyona ulaştı\", DHMİ verilerine dayanarak",
+     "url": "https://www.aa.com.tr/tr/ekonomi/hava-yolu-yolcu-sayisi-11-ayda-234-7-milyona-ulasti/4149360",
+     "published": "6 Aralık 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-dhmi", "name": "Hürriyet Daily News, \"Passenger traffic at Türkiye's airports reaches 234.7 million in January-November\" (İngilizce)",
+     "url": "https://www.hurriyetdailynews.com/passenger-traffic-at-turkiyes-airports-reaches-234-7-million-in-january-november-230243",
+     "published": "7 Aralık 2026", "accessed": "2026-12-20"},
+    {"id": "tg-wizz", "name": "Turizm Güncel, \"Wizz Air'dan Türkiye hamlesi! Bodrum başlıyor, İstanbul dönüyor, Antalya'ya sefer sayısı artıyor\"",
+     "url": "https://www.turizmguncel.com/haber/wizz-airdan-turkiye-hamlesi-bodrum-basliyor-istanbul-donuyor-antalyaya-sefer-sayisi-artiyor",
+     "published": "11 Aralık 2026", "accessed": "2026-12-20"},
+    {"id": "hdn-russia", "name": "Hürriyet Daily News, \"Türkiye, Russia plan more flights and new routes for 2027\" (İngilizce)",
+     "url": "https://www.hurriyetdailynews.com/turkiye-russia-plan-more-flights-and-new-routes-for-2027-230686",
+     "published": "17 Aralık 2026", "accessed": "2026-12-20"}
+  ],
+  "sections": [
+    {"h2": "Türkiye'de kongre turizmi: öne çıkan rakamlar",
+     "list": [
+       "Potansiyel ve sonuç: TÜRSAB'ın değerlendirmesine göre kongre potansiyelinde dünyada {{cong_potential}}, fiilen düzenlenen kongre sayısında {{cong_rank}}.",
+       "Kongre ve toplantı turizminin Türkiye turizmindeki payı {{mice_share}}; Eker bunun kesin veriye dayanmayan bir tahmin olduğunu vurguladı.",
+       "Birlik, ABD doları bazında turizm geliri ve kişi başı harcamada yıllık {{growth_target}} büyüme hedefliyor.",
+       "Hava trafiği: Türkiye havalimanları Ocak–Kasım 2026'da {{pax_11m}} yolcuya hizmet verdi, artış {{pax_change}}. İstanbul Havalimanı {{ist_11m}}, Antalya {{ayt_11m}}, İzmir {{adb_11m}}; Sabiha Gökçen {{saw_change}} büyüdü."
+     ]},
+    {"h2": "Türkiye neden potansiyelinden az kongre alıyor",
+     "paragraphs": [
+       "Eker'e göre altyapı hazır: kongre merkezleri, Antalya'daki EXPO alanı ve binlerce katılımcının tek bir kongre mekânına yakın birkaç otelde kalabildiği büyük balo salonlu resortlar. Eksik olan, Türkiye'yi fiilen seçen uluslararası dernek kongresi sayısı.",
+       "Eker, organizatörlerin sahadan bildiği iş bölümünü de anlattı. İstanbul, şehir markası ve sosyal programı sayesinde uluslararası kongrelerde genellikle ilk tercih; Antalya ise fiyat-performans ve çok büyük grupları ağırlayabilme kapasitesiyle rekabet ediyor. Eker, TÜRSAB üyelerinin verdiği tekliflerde Antalya'nın çoğu zaman ilk sırada olduğunu söyledi ve Antalya'yı fiyat-performansta Avrupa'nın en iyisi olarak nitelendirdi; bu bağımsız bir sıralama değil, bir sektör kuruluşunun görüşü."
+     ]},
+    {"h2": "Antalya'da kış kongreleri: Aralık–Şubat penceresi",
+     "paragraphs": [
+       "En pratik bilgi tarihlerle ilgili. Eker'e göre kongreler otelleri Aralık, Ocak ve Şubat'ta dolduruyor; bu da resortların kışın açık kalmasını, istihdamın yıla yayılmasını ve otellerin ilkbaharda yeniden açılış maliyetinden kurtulmasını sağlıyor. Eker ayrıca uluslararası katılımcıların Türkiye'ye gelişini destekleyen teşviklere değindi ve TÜRSAB olarak Ticaret Bakanlığı'na teşekkür etti.",
+       "Organizatörler için bu bir fırsat. Kışın çalışmak isteyen oteller, bir kongre veya büyük kurumsal toplantı için oda bloğu, toplantı alanı ve koşulları Temmuz'a göre daha kolay esnetiyor. Uluslararası katılımcılara yönelik destek programlarını, geçerli olduğunu varsaymak yerine DMC veya kongre organizatörü üzerinden erkenden sormakta fayda var."
+     ]},
+    {"h2": "2027'de grup seyahatleri ve MICE için ne anlama geliyor",
+     "paragraphs": [
+       "Bir kongre şehrinin uluslararası katılımcıya uygun olup olmadığını uçuş bağlantıları belirler ve son veriler istikrarlı bir ağ gösteriyor. İstanbul'un iki havalimanı ana kapı olmaya devam ediyor, Sabiha Gökçen büyümeyi sürdürüyor. Antalya en büyük ikinci havalimanı, İzmir ise Ege programları için yeterince büyük.",
+       "Birkaç hat duyurusu 2027 için aynı yönü gösteriyor. Wizz Air, Londra Luton–İstanbul seferlerini {{ltn_ist}} tarihinde yeniden başlatmayı, yazın Luton–Antalya hattında {{ltn_ayt}} sefer yapmayı ve izinlerin ardından {{bud_bjv}} tarihinden itibaren Budapeşte–Bodrum hattını açmayı planlıyor. Türkiye ve Rusya da daha fazla yaz uçuşu üzerinde çalışıyor: başvuruların {{ru_apply}} tarihine kadar yapılması, kararların {{ru_final}} tarihine kadar verilmesi hedefleniyor; Turizm Bakanı İzmir'in uçuş ağına daha fazla dahil edilmesini istiyor.",
+       "Düşük maliyetli ve sezonluk hatlar biletini kendisi alan katılımcılara yardımcı olur, ama her tarifeyle değişir. Kongreyi İstanbul ve Antalya'ya yıl boyu uçan ağa göre planlamak, yeni sezonluk hatları ise ek bir avantaj olarak görmek doğru olur."
+     ]},
+    {"h2": "2027'de Türkiye'de kongre veya büyük toplantı planlarken pratik adımlar",
+     "list": [
+       "İlkbahar tarihlerinin yanında Antalya'da kış ve sezon dışı tarihleri de sorun: Aralık–Şubat arası oteller kongreye en çok ihtiyaç duyduğu dönem.",
+       "Şehri yalnızca maliyete göre değil programa göre seçin: şehir markası ve sosyal program için İstanbul, tek kongre mekânına yakın büyük delegasyonlar için Antalya.",
+       "Mekân sözleşmesinden önce katılımcıların nereden geleceğini yıl boyu uçan ağla karşılaştırın; sezonluk hatları tarifeler yayımlandıktan sonra yeniden kontrol edin.",
+       "Uluslararası katılımcılara yönelik destek programlarını ve gerekli belgeleri erkenden sorun.",
+       "Opsiyon ve oda bloğu iade tarihlerini sözleşmeye yazın; özellikle büyük fuarlara veya bayramlara yakın tarihlerde."
+     ]}
+  ],
+  "faq": [
+    ["Türkiye kongre turizminde kaçıncı sırada?", "TÜRSAB Başkan Yardımcısı Hasan Eker'e göre Türkiye kongre potansiyelinde dünyada {{cong_potential}}, düzenlenen kongre sayısında ise {{cong_rank}} sırada."],
+    ["Antalya'da kongre için en uygun dönem hangisi?", "Kış: TÜRSAB'a göre kongreler Antalya otellerini Aralık, Ocak ve Şubat'ta dolduruyor; bu dönemde resortlar grup arıyor ve salon ile koşullar konusunda daha esnek."],
+    ["Uluslararası kongre için İstanbul mu Antalya mı?", "İstanbul şehir markası ve sosyal programı nedeniyle genellikle ilk tercih; Antalya, tek kongre mekânına yakın birkaç otele ihtiyaç duyan büyük delegasyonlar için rekabetçi fiyatla öne çıkıyor."]
+  ],
+  "related": [["Kongre ve toplantı organizasyonu", "/tr/kongre-ve-toplanti-organizasyonu/"], ["Kurumsal etkinlik", "/tr/kurumsal-etkinlik-organizasyonu/"], ["Antalya organizasyon firması", "/tr/antalya-organizasyon-firmasi/"], ["İstanbul kongre organizasyonu", "/tr/istanbul-kongre-organizasyonu/"]]
+}

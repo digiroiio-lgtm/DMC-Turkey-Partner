@@ -9,8 +9,8 @@ almak = PR'ı birleştirmek (insan onayı). Hiçbir şey otomatik yayınlanmaz.
 
 | Takvim | Ne üretir |
 | --- | --- |
-| Haftalık (Salı) | 1 haber analizi (EN + DE + PL) — son 7 günün en önemli gelişmesi |
-| Aylık (ayın 2'si) | 1 veri rehberi (EN + DE + PL) — resmi aylık turizm verisi + eski yazılardaki rakamların kontrolü |
+| Haftalık (Salı) | 1 haber analizi (EN + DE + PL + TR) — son 7 günün en önemli gelişmesi |
+| Aylık (ayın 2'si) | 1 veri rehberi (EN + DE + PL + TR) — resmi aylık turizm verisi + eski yazılardaki rakamların kontrolü |
 | Günlük | Kullanılmıyor: günlük yapay zekâ yazısı "ince içerik" riski taşır; tarama haftalık çalışmanın içinde yapılır |
 
 ---
@@ -81,6 +81,13 @@ API key for `api.tavily.com`; never write a key into the repository.
    `51,3 mld USD`, Polish month names in source dates, links to `/pl/` pages,
    e.g. `/pl/dmc-turcja/`, `/pl/mice-turcja/`). Articles go to `/pl/analizy/…`
    and are listed on `/pl/dmc-turcja/`.
+   Then the Turkish spec, same `key` (`lang: "tr"`, Turkish slug, type
+   `Analiz`, Turkish number formats such as `5,4 milyon`, `%5,2`,
+   `51,3 milyar dolar`, Turkish month names in source dates (`16 Aralık 2026`),
+   links to `/tr/` pages, e.g. `/tr/dmc-turkiye/`,
+   `/tr/kongre-ve-toplanti-organizasyonu/`). Write numbers that are not facts
+   as words (`ilk on beş`). Articles go to `/tr/analizler/…` and are listed on
+   `/tr/dmc-turkiye/`.
 7. Build and check:
    ```
    python3 tools/insights_build.py --check
@@ -88,7 +95,7 @@ API key for `api.tavily.com`; never write a key into the repository.
    python3 tools/sitemaps.py
    python3 tools/llms_full_build.py
    python3 tools/seo_audit.py
-   cd tests && python3 -m unittest test_insights_hub test_seo_structure test_german_pages test_polish_pages
+   cd tests && python3 -m unittest test_insights_hub test_seo_structure test_german_pages test_polish_pages test_turkish_pages
    ```
 8. Branch `claude/news-hub-YYYY-MM-DD` from `main`, commit, push, open a
    **draft** PR titled `News hub: <headline>` with a table of every fact, its
