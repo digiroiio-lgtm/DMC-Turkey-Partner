@@ -23,6 +23,7 @@ OWNER = {
     "dmc istanbul": "destinations/istanbul/",
     "dmc bodrum": "destinations/bodrum/",
     "dmc cappadocia": "destinations/cappadocia/",
+    "dmc izmir": "destinations/izmir/",
     "mice turkey": "mice-turkey/",
     "incentive travel turkey": "incentive-travel-turkey/",
     "corporate event management turkey": "corporate-events-turkey/",
