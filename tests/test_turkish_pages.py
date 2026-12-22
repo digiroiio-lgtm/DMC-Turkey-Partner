@@ -57,6 +57,18 @@ class TurkishPages(unittest.TestCase):
                 with self.subTest(page=path):
                     self.assertEqual(alternates(read(path)), expected)
 
+    def test_every_translated_page_links_its_translations(self):
+        for c in hc.CLUSTERS:
+            for lang, path in c.items():
+                with self.subTest(page=path):
+                    html = read(path)
+                    block = html[html.index(hc.LB):html.index(hc.LE)]
+                    self.assertLess(html.index(hc.LE), html.rindex("</main>"))
+                    for other, target in c.items():
+                        if other != lang:
+                            self.assertIn('href="%s" hreflang="%s"' % (target, other), block)
+                    self.assertNotIn('href="%s"' % path, block)
+
     def test_registry_is_in_sync(self):
         result = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "hreflang_clusters.py"), "--check"],
                                 capture_output=True, text=True)
