@@ -1,0 +1,81 @@
+{
+  "key": "2026-12-summer-2027-flights",
+  "lang": "de",
+  "slug": "sommer-2027-fluege-tuerkei-dalaman-bodrum-gruppenreisen",
+  "type": "Marktanalyse",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "title": "Flüge Türkei Sommer 2027: Neue Strecken nach Dalaman und Bodrum",
+  "description": "AJet und SunExpress fliegen im Sommer 2027 neu ab Deutschland nach Dalaman, Bodrum und Antalya. Was das für Gruppen-, Incentive- und MICE-Planer bedeutet.",
+  "h1": "Flüge in die Türkei im Sommer 2027: Was neue Strecken nach Dalaman, Bodrum und Antalya für Gruppenplaner bedeuten",
+  "crumb": "Türkei-Flüge Sommer 2027",
+  "card": "AJet plant {{ajet_aegean}} neue Strecken ab Dalaman und Bodrum nach Deutschland, SunExpress {{xq_new}} neue Verbindungen für Sommer 2027. Was das für Gruppen heißt.",
+  "lede": "Zwei türkische Airlines haben ihre Pläne für den Sommer 2027 vorgestellt, und beide zielen auf die Ägäis. AJet, die Low-Cost-Tochter von Turkish Airlines, eröffnet {{ajet_aegean}} neue Direktstrecken zwischen Dalaman, Bodrum und {{ajet_de_cities}} deutschen Städten mit {{ajet_aegean_freq}} Hin- und Rückflügen pro Woche – Teil eines Kapazitätswachstums von {{ajet_cap}} im Jahr 2027. SunExpress, das Gemeinschaftsunternehmen von Lufthansa und Turkish Airlines, behält sein Sommernetz und ergänzt {{xq_new}} neue Verbindungen, darunter nach Dalaman, Bodrum und Antalya. Für Planer von Gruppen, Incentives und Tagungen zählt weniger die einzelne Strecke als der bessere Zugang zur Ägäisküste aus Deutschland und Mitteleuropa.",
+  "facts": {
+    "ajet_cap": {"value": "15 %", "claim": "Für 2027 geplantes Kapazitätswachstum von AJet", "source": "aa-ajet"},
+    "ajet_pax": {"value": "26 Millionen", "claim": "Von AJet für 2026 erwartete Passagiere", "source": "aa-ajet"},
+    "ajet_intl": {"value": "10", "claim": "Neue internationale AJet-Strecken 2027 (ab Istanbul und Ankara)", "source": "aa-ajet"},
+    "ajet_aegean": {"value": "acht", "claim": "Neue AJet-Direktstrecken zwischen Dalaman bzw. Bodrum und deutschen Städten im Sommer 2027", "source": "aa-ajet"},
+    "ajet_de_cities": {"value": "fünf", "claim": "Deutsche Städte im neuen AJet-Programm ab Dalaman und Bodrum (Düsseldorf, Frankfurt, Stuttgart, Hannover, München)", "source": "ds-ajet"},
+    "ajet_aegean_freq": {"value": "16", "claim": "Wöchentliche Hin- und Rückflüge auf den neuen AJet-Strecken ab Dalaman und Bodrum nach Deutschland", "source": "ds-ajet"},
+    "ajet_anatolia": {"value": "17", "claim": "Neue AJet-Direktstrecken von fünf anatolischen Städten in sechs deutsche Städte im Sommer 2027", "source": "aa-ajet"},
+    "ajet_anatolia_freq": {"value": "34", "claim": "Wöchentliche Hin- und Rückflüge auf den neuen AJet-Strecken Anatolien–Deutschland", "source": "ds-ajet"},
+    "xq_new": {"value": "neun", "claim": "Neue Verbindungen im SunExpress-Sommerflugplan 2027", "source": "xq-oct"},
+    "xq_dach": {"value": "6,5 Millionen", "claim": "SunExpress-Passagiere zwischen der Türkei und Deutschland, Österreich und der Schweiz, April–September 2026", "source": "xq-oct"},
+    "xq_dach_change": {"value": "3 %", "claim": "Wachstum der SunExpress-Passagiere DACH–Türkei im Sommer 2026 gegenüber Sommer 2025", "source": "xq-oct"},
+    "xq_aircraft": {"value": "elf", "claim": "Neue Flugzeuge, die SunExpress 2027 erwartet", "source": "xq-oct"},
+    "xq_winter_seats": {"value": "4,5 Millionen", "claim": "Sitzplätze im gesamten SunExpress-Netz im Winter 2026/27", "source": "xq-oct"},
+    "xq_winter_share": {"value": "rund 80 %", "claim": "Anteil der Türkei-Reisenden aus Deutschland an die Türkische Riviera und nach Anatolien, den SunExpress im Winter 2026/27 befördert", "source": "xq-oct"},
+    "xq_dlm_airports": {"value": "zehn", "claim": "Abflughäfen in Deutschland und Österreich im SunExpress-Dalaman-Programm Sommer 2027", "source": "xq-dlm"},
+    "xq_dlm_freq": {"value": "bis zu 28", "claim": "Wöchentliche SunExpress-Flüge nach Dalaman aus Deutschland und Österreich im Sommer 2027", "source": "xq-dlm"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-ajet", "name": "Anadolu Agency, \"Türkiye's AJet targets 15% capacity growth in 2027, eyes youngest fleet\" (Englisch)",
+     "url": "https://www.aa.com.tr/en/economy/-turkiye-s-ajet-targets-15-capacity-growth-in-2027-eyes-youngest-fleet/4152811",
+     "published": "9. Dezember 2026", "accessed": "2026-12-22"},
+    {"id": "ds-ajet", "name": "Daily Sabah, \"AJet says it will have Türkiye's youngest fleet in 2027\" (Englisch)",
+     "url": "https://www.dailysabah.com/business/economy/ajet-says-it-will-have-turkiyes-youngest-fleet-in-2027",
+     "published": "9. Dezember 2026", "accessed": "2026-12-22"},
+    {"id": "xq-oct", "name": "SunExpress, Pressemeldung \"SunExpress Airlines begrüßt seit Jahresbeginn rund 12,5 Millionen Gäste an Bord\"",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-airlines-begruesst-seit-jahresbeginn-rund-12-5-millionen-gaeste-an-bord/",
+     "published": "21. Oktober 2026", "accessed": "2026-12-22"},
+    {"id": "xq-dlm", "name": "SunExpress, Pressemeldung \"SunExpress baut Dalaman-Programm 2027 deutlich aus\"",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-baut-dalaman-programm-2027-deutlich-aus-neue-strecken-hoehere-frequenzen-rueckkehr-nach-wien",
+     "published": "12. August 2026", "accessed": "2026-12-22"}
+  ],
+  "sections": [
+    {"h2": "Türkei-Flüge Sommer 2027: Die wichtigsten Zahlen",
+     "list": [
+       "AJet: {{ajet_aegean}} neue Strecken ab Dalaman und Bodrum in {{ajet_de_cities}} deutsche Städte (Düsseldorf, Frankfurt, Stuttgart, Hannover und München), {{ajet_aegean_freq}} Hin- und Rückflüge pro Woche.",
+       "Dazu kommen {{ajet_anatolia}} AJet-Strecken von fünf anatolischen Städten in sechs deutsche Städte ({{ajet_anatolia_freq}} Umläufe pro Woche) und {{ajet_intl}} neue internationale Strecken ab Istanbul und Ankara. AJet plant {{ajet_cap}} mehr Kapazität für 2027, nach erwarteten {{ajet_pax}} Passagieren 2026.",
+       "SunExpress behält sein Sommernetz und ergänzt {{xq_new}} Verbindungen, darunter Weeze–Antalya, Hannover–Dalaman, Wien–Dalaman und Köln/Bonn–Bodrum. Zwischen der Türkei und Deutschland, Österreich und der Schweiz flogen im Sommer 2026 {{xq_dach}} Gäste mit SunExpress, {{xq_dach_change}} mehr als im Vorjahr.",
+       "Das SunExpress-Dalaman-Programm für Sommer 2027 umfasst {{xq_dlm_airports}} Abflughäfen in Deutschland und Österreich mit {{xq_dlm_freq}} Flügen pro Woche; 2027 erwartet die Airline {{xq_aircraft}} neue Flugzeuge."
+     ]},
+    {"h2": "Warum die Ägäis mehr Direktflüge bekommt",
+     "paragraphs": [
+       "Antalya bleibt das größte Tor für Reisende aus dem deutschsprachigen Raum, doch die neueste Kapazität geht nach Dalaman und Bodrum. Die AJet-Strecken verbinden die fünf deutschen Flughäfen mit der größten Türkei-Nachfrage mit der Küste um Fethiye, Göcek, Marmaris und die Halbinsel Bodrum. SunExpress setzt an anderer Stelle an: mehr Abflughäfen in Deutschland und Österreich nach Dalaman und die Rückkehr von Köln/Bonn–Bodrum.",
+       "Beide Airlines bleiben vorsichtig. SunExpress hat seine Kapazität in diesem Jahr wegen gestiegener Kerosinpreise angepasst, und das AJet-Management spricht von vorsichtigem Optimismus. Saisonale Strecken können bei Flugplanänderungen gekürzt werden; die Ankündigungen sind eine Absicht, keine Garantie für jedes Datum."
+     ]},
+    {"h2": "Was das für Gruppen- und MICE-Planung bedeutet",
+     "paragraphs": [
+       "Für Incentive- und Firmengruppen aus Deutschland machen mehr Direktsitze nach Bodrum und Dalaman die Ägäis zu einer echten Alternative zu Antalya, vor allem für kleinere, hochwertige Programme. Bodrum passt zu Incentives mit Boutique-Hotels, einem Tag auf der Gulet und einem Abendessen am Wasser; auf der Dalaman-Seite locken die Buchten von Göcek und die Küste von Fethiye. Unsere Seite <a href=\"/de/dmc-bodrum/\">DMC Bodrum</a> zeigt, was dort funktioniert und wo die Kapazitätsgrenzen liegen.",
+       "Für Gruppen entscheidet die Frequenz. Viele neue Strecken fliegen ein- oder zweimal pro Woche – gut für Urlauber, schwierig, wenn hundert Teilnehmer an einem Tag reisen sollen. Planen Sie größere Gruppen über Flughäfen mit täglichen oder fast täglichen Flügen, nutzen Sie die neuen Strecken für kleinere Gruppen oder als zweites Gateway und verteilen Sie die Anreise bei Bedarf auf zwei Tage.",
+       "Antalya bleibt die Basis für große Tagungen und Kongresse. Die tägliche Verbindung Weeze–Antalya ergänzt das Angebot für Gruppen vom Niederrhein und aus den Niederlanden. Im Winter, wenn SunExpress nach eigenen Angaben {{xq_winter_share}} der Türkei-Reisenden aus Deutschland an die Riviera und nach Anatolien bringt und {{xq_winter_seats}} Sitze anbietet, zählt das Netz für Veranstaltungen außerhalb der Saison."
+     ]},
+    {"h2": "Gruppenflüge in die Türkei 2027 buchen: Praktische Schritte",
+     "list": [
+       "Gruppenkontingente früh anfragen: Saisonstrecken mit wenigen Flügen pro Woche sind im Mai, Juni und September zuerst ausgebucht.",
+       "Die Flugtage jeder neuen Strecke mit den Programmdaten abgleichen, bevor der Hotelvertrag steht.",
+       "Antalya oder Istanbul als Ausweich-Gateway für Ägäis-Programme einplanen, falls eine Saisonstrecke gekürzt wird.",
+       "Das Gateway zum Programm passend wählen: Bodrum für Boutique- und Yacht-Incentives, Dalaman für Göcek und Fethiye, Antalya und Belek für große Gruppen.",
+       "Flugpläne erneut prüfen, sobald die Airlines ihre endgültigen Sommerflugpläne veröffentlichen."
+     ]}
+  ],
+  "faq": [
+    ["Welche neuen Türkei-Flüge starten im Sommer 2027?", "AJet plant {{ajet_aegean}} neue Strecken ab Dalaman und Bodrum nach Düsseldorf, Frankfurt, Stuttgart, Hannover und München. SunExpress ergänzt {{xq_new}} Verbindungen, darunter Weeze–Antalya, Hannover–Dalaman, Wien–Dalaman und Köln/Bonn–Bodrum."],
+    ["Ist Bodrum oder Dalaman 2027 für Gruppen aus Deutschland besser erreichbar?", "Beide gewinnen Direktstrecken. SunExpress fliegt Dalaman ab {{xq_dlm_airports}} Flughäfen in Deutschland und Österreich mit {{xq_dlm_freq}} Flügen pro Woche an; AJet ergänzt Strecken nach Bodrum und Dalaman. Für große Gruppen zählt die tägliche Frequenz."],
+    ["Sollte eine große Gruppe lieber nach Antalya fliegen?", "Für Gruppen ab etwa hundert Personen bietet Antalya meist mehr tägliche Flüge und größere Hotels. Die Ägäis passt zu kleineren Incentive-Gruppen; eine DMC kann die Anreise auf mehrere Flughäfen verteilen."]
+  ],
+  "related": [["DMC Bodrum", "/de/dmc-bodrum/"], ["Incentive-Reisen Türkei", "/de/incentive-reisen-tuerkei/"], ["Gruppenreisen Türkei", "/de/gruppenreisen-tuerkei/"], ["MICE Türkei", "/de/mice-tuerkei/"]]
+}
