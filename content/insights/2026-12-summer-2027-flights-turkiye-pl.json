@@ -1,0 +1,81 @@
+{
+  "key": "2026-12-summer-2027-flights",
+  "lang": "pl",
+  "slug": "loty-turcja-lato-2027-dalaman-bodrum-wyjazdy-grupowe",
+  "type": "Analiza",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "title": "Loty do Turcji latem 2027: nowe trasy do Dalamanu i Bodrum",
+  "description": "AJet i SunExpress dodają na lato 2027 trasy do Dalamanu, Bodrum i Antalyi. Co nowe połączenia oznaczają dla organizatorów wyjazdów grupowych i MICE.",
+  "h1": "Loty do Turcji latem 2027: co nowe trasy do Dalamanu, Bodrum i Antalyi oznaczają dla organizatorów grup",
+  "crumb": "Loty do Turcji lato 2027",
+  "card": "AJet planuje {{ajet_aegean}} nowych tras z Dalamanu i Bodrum do Niemiec, a SunExpress {{xq_new}} nowych połączeń na lato 2027. Co to oznacza dla grup.",
+  "lede": "Dwie tureckie linie lotnicze przedstawiły plany na lato 2027 i obie stawiają na wybrzeże Morza Egejskiego. AJet, tania linia grupy Turkish Airlines, otworzy {{ajet_aegean}} nowych tras bezpośrednich między Dalamanem, Bodrum a {{ajet_de_cities}} miastami w Niemczech, z {{ajet_aegean_freq}} rejsami w obie strony tygodniowo, w ramach wzrostu przepustowości o {{ajet_cap}} w 2027 roku. SunExpress, wspólne przedsięwzięcie Lufthansy i Turkish Airlines, utrzymuje letnią siatkę i dodaje {{xq_new}} nowych połączeń, m.in. do Dalamanu, Bodrum i Antalyi. Dla organizatorów wyjazdów grupowych, motywacyjnych i konferencji ważniejsza od pojedynczej trasy jest łatwiejsza dostępność wybrzeża egejskiego z Europy Środkowej.",
+  "facts": {
+    "ajet_cap": {"value": "15%", "claim": "Planowany wzrost przepustowości AJet w 2027 roku", "source": "aa-ajet"},
+    "ajet_pax": {"value": "26 mln", "claim": "Liczba pasażerów, których AJet spodziewa się przewieźć w 2026 roku", "source": "aa-ajet"},
+    "ajet_intl": {"value": "10", "claim": "Nowe międzynarodowe trasy AJet w 2027 roku (ze Stambułu i Ankary)", "source": "aa-ajet"},
+    "ajet_aegean": {"value": "osiem", "claim": "Nowe bezpośrednie trasy AJet łączące Dalaman i Bodrum z miastami w Niemczech latem 2027", "source": "aa-ajet"},
+    "ajet_de_cities": {"value": "pięcioma", "claim": "Miasta w Niemczech w nowym programie AJet z Dalamanu i Bodrum (Düsseldorf, Frankfurt, Stuttgart, Hanower, Monachium)", "source": "ds-ajet"},
+    "ajet_aegean_freq": {"value": "16", "claim": "Tygodniowe rejsy w obie strony na nowych trasach AJet z Dalamanu i Bodrum do Niemiec", "source": "ds-ajet"},
+    "ajet_anatolia": {"value": "17", "claim": "Nowe bezpośrednie trasy AJet z pięciu miast Anatolii do sześciu miast w Niemczech latem 2027", "source": "aa-ajet"},
+    "ajet_anatolia_freq": {"value": "34", "claim": "Tygodniowe rejsy w obie strony na nowych trasach AJet Anatolia–Niemcy", "source": "ds-ajet"},
+    "xq_new": {"value": "dziewięć", "claim": "Nowe połączenia w letnim rozkładzie SunExpress na 2027 rok", "source": "xq-oct"},
+    "xq_dach": {"value": "6,5 mln", "claim": "Pasażerowie SunExpress między Turcją a Niemcami, Austrią i Szwajcarią, kwiecień–wrzesień 2026", "source": "xq-oct"},
+    "xq_dach_change": {"value": "3%", "claim": "Wzrost liczby pasażerów SunExpress na trasach DACH–Turcja latem 2026 wobec lata 2025", "source": "xq-oct"},
+    "xq_aircraft": {"value": "11", "claim": "Nowe samoloty, których dostawy SunExpress oczekuje w 2027 roku", "source": "xq-oct"},
+    "xq_winter_seats": {"value": "4,5 mln", "claim": "Miejsca w całej siatce SunExpress zimą 2026/27", "source": "xq-oct"},
+    "xq_winter_share": {"value": "ok. 80%", "claim": "Udział podróżnych z Niemiec na Riwierę Turecką i do Anatolii, których według SunExpress linia przewozi zimą 2026/27", "source": "xq-oct"},
+    "xq_dlm_airports": {"value": "dziesięciu", "claim": "Lotniska wylotowe w Niemczech i Austrii w programie SunExpress do Dalamanu latem 2027", "source": "xq-dlm"},
+    "xq_dlm_freq": {"value": "do 28", "claim": "Tygodniowe loty SunExpress do Dalamanu z Niemiec i Austrii latem 2027", "source": "xq-dlm"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-ajet", "name": "Anadolu Agency, \"Türkiye's AJet targets 15% capacity growth in 2027, eyes youngest fleet\" (po angielsku)",
+     "url": "https://www.aa.com.tr/en/economy/-turkiye-s-ajet-targets-15-capacity-growth-in-2027-eyes-youngest-fleet/4152811",
+     "published": "9 grudnia 2026", "accessed": "2026-12-22"},
+    {"id": "ds-ajet", "name": "Daily Sabah, \"AJet says it will have Türkiye's youngest fleet in 2027\" (po angielsku)",
+     "url": "https://www.dailysabah.com/business/economy/ajet-says-it-will-have-turkiyes-youngest-fleet-in-2027",
+     "published": "9 grudnia 2026", "accessed": "2026-12-22"},
+    {"id": "xq-oct", "name": "SunExpress, komunikat prasowy \"SunExpress Airlines begrüßt seit Jahresbeginn rund 12,5 Millionen Gäste an Bord\" (po niemiecku)",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-airlines-begruesst-seit-jahresbeginn-rund-12-5-millionen-gaeste-an-bord/",
+     "published": "21 października 2026", "accessed": "2026-12-22"},
+    {"id": "xq-dlm", "name": "SunExpress, komunikat prasowy \"SunExpress baut Dalaman-Programm 2027 deutlich aus\" (po niemiecku)",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-baut-dalaman-programm-2027-deutlich-aus-neue-strecken-hoehere-frequenzen-rueckkehr-nach-wien",
+     "published": "12 sierpnia 2026", "accessed": "2026-12-22"}
+  ],
+  "sections": [
+    {"h2": "Loty do Turcji latem 2027: najważniejsze liczby",
+     "list": [
+       "AJet: {{ajet_aegean}} nowych tras z Dalamanu i Bodrum do miast w Niemczech (Düsseldorf, Frankfurt, Stuttgart, Hanower i Monachium), {{ajet_aegean_freq}} rejsów w obie strony tygodniowo.",
+       "AJet dodaje też {{ajet_anatolia}} tras z pięciu miast Anatolii do sześciu miast w Niemczech ({{ajet_anatolia_freq}} rejsów tygodniowo) oraz {{ajet_intl}} nowych tras międzynarodowych ze Stambułu i Ankary, w tym do Warszawy i Krakowa z Ankary. Linia planuje o {{ajet_cap}} większą przepustowość w 2027 roku po spodziewanych {{ajet_pax}} pasażerów w 2026 roku.",
+       "SunExpress utrzymuje letnią siatkę i dodaje {{xq_new}} połączeń, m.in. Weeze–Antalya, Hanower–Dalaman, Wiedeń–Dalaman i Kolonia/Bonn–Bodrum. Latem 2026 linia przewiozła {{xq_dach}} pasażerów między Turcją a Niemcami, Austrią i Szwajcarią, o {{xq_dach_change}} więcej niż rok wcześniej.",
+       "Program SunExpress do Dalamanu na lato 2027 obejmuje {{xq_dlm_airports}} lotnisk wylotowych w Niemczech i Austrii i {{xq_dlm_freq}} lotów tygodniowo; w 2027 roku linia oczekuje {{xq_aircraft}} nowych samolotów."
+     ]},
+    {"h2": "Dlaczego wybrzeże egejskie dostaje więcej lotów bezpośrednich",
+     "paragraphs": [
+       "Antalya pozostaje największą bramą do Turcji, ale nowa przepustowość trafia do Dalamanu i Bodrum. Trasy AJet łączą pięć niemieckich lotnisk o największym popycie na Turcję z wybrzeżem wokół Fethiye, Göcek, Marmaris i półwyspu Bodrum. SunExpress działa z innej strony: dodaje lotniska wylotowe do Dalamanu i przywraca trasę Kolonia/Bonn–Bodrum.",
+       "Obie linie zachowują ostrożność. SunExpress dostosował w tym roku przepustowość do wyższych cen paliwa, a zarząd AJet mówi o ostrożnym optymizmie. Trasy sezonowe mogą zostać ograniczone przy zmianach rozkładu, więc zapowiedzi są deklaracją zamiarów, a nie gwarancją każdego terminu."
+     ]},
+    {"h2": "Co to oznacza dla wyjazdów grupowych i MICE",
+     "paragraphs": [
+       "Dla grup z Polski najważniejsze pozostają bezpośrednie loty do Antalyi i Stambułu, ale nowe trasy z Ankary do Warszawy i Krakowa dodają opcję przesiadki do wnętrza kraju, a większa liczba lotów na wybrzeże egejskie ułatwia programy łączone. Bodrum pasuje do wyjazdów motywacyjnych z butikowymi hotelami, dniem na gulecie i kolacją nad wodą; strona Dalamanu to zatoki Göcek i wybrzeże Fethiye. Na stronie <a href=\"/pl/dmc-bodrum/\">DMC Bodrum</a> opisujemy, co tam działa i gdzie są limity pojemności.",
+       "Dla grup decyduje częstotliwość. Wiele nowych tras lata raz lub dwa razy w tygodniu, co wystarcza turystom, ale utrudnia przewiezienie stu uczestników jednego dnia. Większe grupy warto planować przez lotniska z codziennymi lotami, nowe trasy wykorzystać dla mniejszych grup lub jako drugą bramę, a przylot w razie potrzeby rozłożyć na dwa dni.",
+       "Antalya pozostaje bazą dla dużych konferencji i kongresów. Zimą, gdy według SunExpress linia przewozi {{xq_winter_share}} podróżnych z Niemiec na Riwierę i do Anatolii i oferuje {{xq_winter_seats}} miejsc, siatka połączeń ma znaczenie dla wydarzeń poza sezonem."
+     ]},
+    {"h2": "Rezerwacja lotów grupowych do Turcji na 2027 rok: praktyczne kroki",
+     "list": [
+       "Pytaj linie o pule grupowe wcześnie: trasy sezonowe z kilkoma lotami tygodniowo wyprzedają się najpierw w maju, czerwcu i wrześniu.",
+       "Sprawdź dni operowania każdej nowej trasy względem dat programu, zanim podpiszesz umowę z hotelem.",
+       "Zaplanuj Antalyę lub Stambuł jako bramę zapasową dla programów egejskich na wypadek ograniczenia trasy sezonowej.",
+       "Dobierz bramę do programu: Bodrum dla wyjazdów butikowych i jachtowych, Dalaman dla Göcek i Fethiye, Antalya i Belek dla dużych grup.",
+       "Sprawdź rozkłady ponownie, gdy linie opublikują ostateczne rozkłady letnie."
+     ]}
+  ],
+  "faq": [
+    ["Jakie nowe loty do Turcji ruszają latem 2027?", "AJet planuje {{ajet_aegean}} nowych tras z Dalamanu i Bodrum do Düsseldorfu, Frankfurtu, Stuttgartu, Hanoweru i Monachium. SunExpress dodaje {{xq_new}} połączeń, m.in. Weeze–Antalya, Hanower–Dalaman, Wiedeń–Dalaman i Kolonia/Bonn–Bodrum."],
+    ["Czy AJet poleci z Polski do Turcji w 2027 roku?", "Tak, według zapowiedzi AJet doda w 2027 roku loty z Ankary do Warszawy i Krakowa, w ramach {{ajet_intl}} nowych tras międzynarodowych. Daty i częstotliwości warto sprawdzić po publikacji rozkładu."],
+    ["Czy duża grupa powinna lecieć do Antalyi zamiast na wybrzeże egejskie?", "Dla grup powyżej około stu osób Antalya zwykle oferuje więcej codziennych lotów i większe hotele. Wybrzeże egejskie pasuje do mniejszych grup motywacyjnych; DMC może rozłożyć przyloty na kilka lotnisk."]
+  ],
+  "related": [["DMC Bodrum", "/pl/dmc-bodrum/"], ["Wyjazdy motywacyjne", "/pl/wyjazdy-motywacyjne-turcja/"], ["Wyjazdy grupowe", "/pl/wyjazdy-grupowe-turcja/"], ["MICE Turcja", "/pl/mice-turcja/"]]
+}

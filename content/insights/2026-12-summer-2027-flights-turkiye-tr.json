@@ -1,0 +1,81 @@
+{
+  "key": "2026-12-summer-2027-flights",
+  "lang": "tr",
+  "slug": "2027-yaz-ucuslari-dalaman-bodrum-grup-seyahati",
+  "type": "Analiz",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "title": "2027 Yazı Türkiye Uçuşları: Dalaman ve Bodrum'a Yeni Hatlar",
+  "description": "AJet ve SunExpress 2027 yazında Almanya'dan Dalaman, Bodrum ve Antalya'ya yeni hatlar açıyor. Grup, teşvik ve MICE planlaması için ne anlama geliyor?",
+  "h1": "2027 Yazı Türkiye Uçuşları: Dalaman, Bodrum ve Antalya'ya Yeni Hatlar Grup Organizatörleri İçin Ne Anlama Geliyor?",
+  "crumb": "2027 yazı Türkiye uçuşları",
+  "card": "AJet 2027 yazında Dalaman ve Bodrum'dan Almanya'ya {{ajet_aegean}} yeni hat, SunExpress {{xq_new}} yeni bağlantı açıyor. Gruplar için anlamı.",
+  "lede": "İki Türk havayolu 2027 yaz planlarını açıkladı ve ikisi de Ege'yi öne çıkarıyor. Türk Hava Yolları'nın düşük maliyetli markası AJet, Dalaman ve Bodrum ile Almanya'nın {{ajet_de_cities}} kenti arasında haftada {{ajet_aegean_freq}} karşılıklı seferle {{ajet_aegean}} yeni direkt hat açacak; bu, şirketin 2027'de hedeflediği {{ajet_cap}} kapasite artışının bir parçası. Lufthansa ile THY'nin ortak kuruluşu SunExpress yaz ağını koruyor ve Dalaman, Bodrum ve Antalya'ya da uzanan {{xq_new}} yeni bağlantı ekliyor. Grup, teşvik ve toplantı organizatörleri için asıl haber tek bir hat değil, Almanya ve Orta Avrupa'dan Ege kıyısına erişimin kolaylaşması.",
+  "facts": {
+    "ajet_cap": {"value": "%15", "claim": "AJet'in 2027 için planladığı kapasite artışı", "source": "aa-ajet"},
+    "ajet_pax": {"value": "26 milyon", "claim": "AJet'in 2026'da taşımayı beklediği yolcu sayısı", "source": "aa-ajet"},
+    "ajet_intl": {"value": "10", "claim": "AJet'in 2027'de açacağı yeni dış hat sayısı (İstanbul ve Ankara'dan)", "source": "aa-ajet"},
+    "ajet_aegean": {"value": "sekiz", "claim": "AJet'in 2027 yazında Dalaman ve Bodrum'u Almanya'ya bağlayacak yeni direkt hat sayısı", "source": "aa-ajet"},
+    "ajet_de_cities": {"value": "beş", "claim": "AJet'in Dalaman ve Bodrum programındaki Alman kentleri (Düsseldorf, Frankfurt, Stuttgart, Hannover, Münih)", "source": "ds-ajet"},
+    "ajet_aegean_freq": {"value": "16", "claim": "AJet'in Dalaman ve Bodrum–Almanya hatlarında haftalık karşılıklı sefer sayısı", "source": "ds-ajet"},
+    "ajet_anatolia": {"value": "17", "claim": "AJet'in 2027 yazında beş Anadolu kentinden altı Alman kentine açacağı yeni direkt hat sayısı", "source": "aa-ajet"},
+    "ajet_anatolia_freq": {"value": "34", "claim": "AJet'in Anadolu–Almanya hatlarında haftalık karşılıklı sefer sayısı", "source": "ds-ajet"},
+    "xq_new": {"value": "dokuz", "claim": "SunExpress'in 2027 yaz programına eklediği yeni bağlantı sayısı", "source": "xq-oct"},
+    "xq_dach": {"value": "6,5 milyon", "claim": "SunExpress'in Nisan–Eylül 2026'da Türkiye ile Almanya, Avusturya ve İsviçre arasında taşıdığı yolcu", "source": "xq-oct"},
+    "xq_dach_change": {"value": "%3", "claim": "SunExpress DACH–Türkiye yolcu sayısının 2026 yazında 2025 yazına göre artışı", "source": "xq-oct"},
+    "xq_aircraft": {"value": "11", "claim": "SunExpress'in 2027'de teslim almayı beklediği yeni uçak sayısı", "source": "xq-oct"},
+    "xq_winter_seats": {"value": "4,5 milyon", "claim": "SunExpress'in 2026/27 kış sezonunda tüm ağında sunduğu koltuk", "source": "xq-oct"},
+    "xq_winter_share": {"value": "yaklaşık %80", "claim": "SunExpress'e göre 2026/27 kışında Almanya'dan Türk Rivierası ve Anadolu'ya giden yolcuların şirketin taşıdığı payı", "source": "xq-oct"},
+    "xq_dlm_airports": {"value": "on", "claim": "SunExpress'in 2027 yazı Dalaman programındaki Almanya ve Avusturya kalkış havalimanı sayısı", "source": "xq-dlm"},
+    "xq_dlm_freq": {"value": "28'e kadar", "claim": "SunExpress'in 2027 yazında Almanya ve Avusturya'dan Dalaman'a haftalık sefer sayısı", "source": "xq-dlm"}
+  },
+  "own_figures": [],
+  "sources": [
+    {"id": "aa-ajet", "name": "Anadolu Ajansı, \"Türkiye's AJet targets 15% capacity growth in 2027, eyes youngest fleet\" (İngilizce)",
+     "url": "https://www.aa.com.tr/en/economy/-turkiye-s-ajet-targets-15-capacity-growth-in-2027-eyes-youngest-fleet/4152811",
+     "published": "9 Aralık 2026", "accessed": "2026-12-22"},
+    {"id": "ds-ajet", "name": "Daily Sabah, \"AJet says it will have Türkiye's youngest fleet in 2027\" (İngilizce)",
+     "url": "https://www.dailysabah.com/business/economy/ajet-says-it-will-have-turkiyes-youngest-fleet-in-2027",
+     "published": "9 Aralık 2026", "accessed": "2026-12-22"},
+    {"id": "xq-oct", "name": "SunExpress basın bülteni, \"SunExpress Airlines begrüßt seit Jahresbeginn rund 12,5 Millionen Gäste an Bord\" (Almanca)",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-airlines-begruesst-seit-jahresbeginn-rund-12-5-millionen-gaeste-an-bord/",
+     "published": "21 Ekim 2026", "accessed": "2026-12-22"},
+    {"id": "xq-dlm", "name": "SunExpress basın bülteni, \"SunExpress baut Dalaman-Programm 2027 deutlich aus\" (Almanca)",
+     "url": "https://www.sunexpress.com/de-de/unternehmen/pressebereich/pressemeldungen/sunexpress-baut-dalaman-programm-2027-deutlich-aus-neue-strecken-hoehere-frequenzen-rueckkehr-nach-wien",
+     "published": "12 Ağustos 2026", "accessed": "2026-12-22"}
+  ],
+  "sections": [
+    {"h2": "2027 Yazı Türkiye Uçuşları: Öne Çıkan Rakamlar",
+     "list": [
+       "AJet: Dalaman ve Bodrum'dan Almanya'nın {{ajet_de_cities}} kentine (Düsseldorf, Frankfurt, Stuttgart, Hannover ve Münih) {{ajet_aegean}} yeni hat, haftada {{ajet_aegean_freq}} karşılıklı sefer.",
+       "AJet ayrıca beş Anadolu kentinden altı Alman kentine {{ajet_anatolia}} hat (haftada {{ajet_anatolia_freq}} karşılıklı sefer) ve İstanbul ile Ankara'dan {{ajet_intl}} yeni dış hat açıyor. 2026'da {{ajet_pax}} yolcu beklenen şirket, 2027'de kapasitesini {{ajet_cap}} artırmayı planlıyor.",
+       "SunExpress yaz ağını koruyup Weeze–Antalya, Hannover–Dalaman, Viyana–Dalaman ve Köln/Bonn–Bodrum dahil {{xq_new}} bağlantı ekliyor. Şirket 2026 yazında Türkiye ile Almanya, Avusturya ve İsviçre arasında {{xq_dach}} yolcu taşıdı; bu, bir önceki yıla göre {{xq_dach_change}} artış.",
+       "SunExpress'in 2027 yazı Dalaman programı Almanya ve Avusturya'da {{xq_dlm_airports}} kalkış havalimanını ve haftada {{xq_dlm_freq}} seferi kapsıyor; şirket 2027'de {{xq_aircraft}} yeni uçak bekliyor."
+     ]},
+    {"h2": "Ege Neden Daha Fazla Direkt Uçuş Alıyor?",
+     "paragraphs": [
+       "Antalya Almanca konuşulan pazarlar için en büyük kapı olmayı sürdürüyor, ancak yeni kapasitenin önemli kısmı Dalaman ve Bodrum'a gidiyor. AJet'in Ege hatları, Türkiye talebi en yüksek beş Alman havalimanını Fethiye, Göcek, Marmaris ve Bodrum yarımadası kıyısına bağlıyor. SunExpress ise Dalaman'a yeni kalkış noktaları ekliyor ve Köln/Bonn–Bodrum hattını geri getiriyor.",
+       "İki şirket de temkinli. SunExpress bu yıl artan yakıt fiyatları nedeniyle kapasitesini piyasaya göre ayarladığını, AJet yönetimi de stratejisini temkinli iyimserlik olarak tanımlıyor. Sezonluk hatlar tarife revizyonlarında azaltılabilir; açıklamalar her tarih için garanti değil, bir niyet beyanı."
+     ]},
+    {"h2": "Grup ve MICE Planlaması İçin Ne Anlama Geliyor?",
+     "paragraphs": [
+       "Almanya'dan gelen teşvik ve kurumsal gruplar için Bodrum ve Dalaman'a artan direkt koltuk, Ege'yi özellikle küçük ve üst segment programlarda Antalya'ya gerçek bir alternatif yapıyor. Bodrum butik otel, gulet günü ve deniz kenarında akşam yemeği isteyen teşvik gruplarına uyuyor; Dalaman tarafında Göcek koyları ve Fethiye kıyısı öne çıkıyor. <a href=\"/tr/bodrum-kurumsal-etkinlik/\">Bodrum kurumsal etkinlik</a> sayfamızda orada neyin işlediğini ve kapasite sınırlarını anlatıyoruz.",
+       "Gruplar için belirleyici olan sefer sıklığı. Yeni hatların çoğu haftada bir ya da iki sefer yapıyor; bu tatilci için yeterli, ancak yüz kişilik bir grubu aynı gün taşımayı zorlaştırıyor. Büyük grupları günlük ya da neredeyse günlük seferi olan havalimanları üzerinden planlayın, yeni hatları küçük gruplar ya da ikinci kapı olarak kullanın, gerekirse varışı iki güne yayın.",
+       "Antalya büyük toplantı ve kongrelerin üssü olmaya devam ediyor. Kış aylarında SunExpress'in Almanya'dan Riviera ve Anadolu'ya giden yolcuların {{xq_winter_share}} kadarını {{xq_winter_seats}} koltukla taşıdığını söylemesi, sezon dışı etkinlikler için uçuş ağının önemini gösteriyor."
+     ]},
+    {"h2": "2027'de Türkiye'ye Grup Uçuşu Planlarken Pratik Adımlar",
+     "list": [
+       "Havayollarından grup kontenjanını erken isteyin: haftada az seferi olan sezonluk hatlar mayıs, haziran ve eylülde ilk dolan hatlar oluyor.",
+       "Otel sözleşmesini imzalamadan önce her yeni hattın uçuş günlerini program tarihleriyle karşılaştırın.",
+       "Sezonluk bir hat azaltılırsa diye Ege programları için Antalya ya da İstanbul'u yedek kapı olarak planlayın.",
+       "Kapıyı programa göre seçin: butik ve yat odaklı teşvikler için Bodrum, Göcek ve Fethiye için Dalaman, büyük gruplar için Antalya ve Belek.",
+       "Havayolları kesin yaz tarifelerini yayımladığında uçuşları yeniden kontrol edin."
+     ]}
+  ],
+  "faq": [
+    ["2027 yazında Türkiye'ye hangi yeni uçuşlar başlıyor?", "AJet Dalaman ve Bodrum'dan Düsseldorf, Frankfurt, Stuttgart, Hannover ve Münih'e {{ajet_aegean}} yeni hat planlıyor. SunExpress ise Weeze–Antalya, Hannover–Dalaman, Viyana–Dalaman ve Köln/Bonn–Bodrum dahil {{xq_new}} bağlantı ekliyor."],
+    ["Almanya'dan gelen gruplar için 2027'de Bodrum mu Dalaman mı daha kolay ulaşılır?", "İkisi de yeni direkt hat kazanıyor. SunExpress Dalaman'a Almanya ve Avusturya'da {{xq_dlm_airports}} havalimanından haftada {{xq_dlm_freq}} sefer yapıyor; AJet de Bodrum ve Dalaman hatları ekliyor. Büyük gruplarda günlük sefer sıklığına bakın."],
+    ["Büyük bir grup Ege yerine Antalya'ya mı uçmalı?", "Yaklaşık yüz kişiyi aşan gruplar için Antalya genellikle daha fazla günlük uçuş ve daha büyük oteller sunar. Ege daha küçük teşvik gruplarına uygun; bir DMC varışları birden fazla havalimanına bölebilir."]
+  ],
+  "related": [["Bodrum kurumsal etkinlik", "/tr/bodrum-kurumsal-etkinlik/"], ["Incentive ödül gezisi", "/tr/incentive-odul-gezisi/"], ["Kongre ve toplantı organizasyonu", "/tr/kongre-ve-toplanti-organizasyonu/"], ["DMC Türkiye", "/tr/dmc-turkiye/"]]
+}
