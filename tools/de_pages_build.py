@@ -1029,6 +1029,7 @@ def main():
         print("wrote %s  (<- %s)" % (p["path"], p["en"]))
     patch_hub()
     print("hub %s: links to %d German pages" % (HUB, len(PAGES)))
+    hc.run()
 
 
 if __name__ == "__main__":
