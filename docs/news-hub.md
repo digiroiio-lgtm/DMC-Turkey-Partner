@@ -2,7 +2,7 @@
 
 ## Özet (Türkçe)
 
-Sektör haberleri Tavily ile (Tavily limitteyse Exa ile) taranır; rakamlar kaynağına kilitlenir; DMC Turkey
+Sektör haberleri Tavily ile taranır (Tavily limitteyse Exa, o da çalışmazsa Firecrawl ile); rakamlar kaynağına kilitlenir; DMC Turkey
 Partner'a özgü bir analiz/rehber yazılır (önce İngilizce, sonra Almanca); site
 araçlarıyla sayfa üretilir, testler çalışır ve **taslak PR** açılır. Yayına
 almak = PR'ı birleştirmek (insan onayı). Hiçbir şey otomatik yayınlanmaz.
@@ -38,11 +38,20 @@ Try them in this order:
    MCP tools: `web_search_exa` to find stories and `web_fetch_exa` to read every
    source page. At most about 40 calls per run; never start `agent_run`.
    `tavily_client.py` exits with code 3 and says so when the plan limit is hit.
-3. If neither works, publish nothing and say which tool failed.
+3. **Firecrawl** – if Exa also fails (out of credit, 402/429, tools missing), use
+   the Firecrawl MCP tools: `firecrawl_search` to find stories (`lane: "instant"`,
+   `sources: ["web", "news"]`, a query per theme with `site:` or
+   `includeDomains` from the `allowed` list, and `tbs: "qdr:w"` for the last
+   week, `qdr:m` for the monthly run) and `firecrawl_scrape` (markdown) to read
+   every source page. Same budget: at most about 40 calls per run. Never use the
+   paid extras: `firecrawl_batch_*`, `alexandria_library_read`,
+   `people_company_*`, or the default `ultra` search lane.
+4. If none of the three works, publish nothing and say which tools failed.
 
-The rules below apply to every tool. A search snippet or Exa highlight is never
-a source: read the page itself (`tavily_extract` or `web_fetch_exa`). Say in the
-pull request which tool the run used.
+The rules below apply to every tool. A search snippet, Exa highlight or
+Firecrawl description is never a source: read the page itself (`tavily_extract`,
+`web_fetch_exa` or `firecrawl_scrape`). Say in the pull request which tool the
+run used.
 
 ## Rules (non-negotiable)
 
@@ -50,7 +59,8 @@ pull request which tool the run used.
    entry (`value`, `claim`, `source`) and appears in prose only as `{{fact_id}}`.
    Other digits are allowed only for years and `own_figures` that are already
    published on this site (e.g. `€500–750`). Write "five-star", not "5-star".
-2. **Confirm every figure on the source page itself** with `tavily_extract`.
+2. **Confirm every figure on the source page itself** with `tavily_extract`
+   (or `web_fetch_exa` / `firecrawl_scrape` when the run uses the fallback).
    A search snippet is not a source. If the page cannot be read, drop the figure.
 3. **Sources only from `allowed` domains**; never social media, forums or
    competitor DMC sites. Prefer the primary source (ministry, TurkStat, airport
@@ -73,11 +83,13 @@ pull request which tool the run used.
 2. Research: for each theme in `sources.json`, run its queries with
    `tavily_search` (`time_range: "week"`, `exclude_domains`: the blocked list,
    `include_published_date: true`). Replace `{year}`, `{next_year}`, `{month}`.
+   With a fallback tool, run the same queries with its search (see Research tools).
    Retry thin themes with `include_domains` set to the allowed list.
 3. Choose **one** story that a group/MICE buyer for Türkiye would care about
    (arrivals data, new air routes to AYT/IST/BJV, hotel or venue openings,
    congress news, travel advice changes, buyer-trend reports).
-4. Read the sources with `tavily_extract`; record each figure as a fact.
+4. Read the sources with `tavily_extract` (or the fallback tool's page reader);
+   record each figure as a fact.
 5. Write the English spec (`content/insights/YYYY-MM-<topic>-en.json`):
    type `News Analysis`; 600–1,100 words; title ≤ 65 characters; description
    70–160 characters; H2s that use the search terms a buyer would type;
