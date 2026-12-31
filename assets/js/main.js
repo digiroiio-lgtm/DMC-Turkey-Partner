@@ -965,6 +965,7 @@
           submitting = false;
           button.removeAttribute("aria-busy");
           trackEvent("generate_lead", {
+            lead_type:        "proposal_form",
             source:           form.elements.source_page.value,
             lead_source:      form.elements.lead_source      ? form.elements.lead_source.value      : "",
             campaign:         form.elements.campaign         ? form.elements.campaign.value         : "",

@@ -7,6 +7,22 @@
   var key = "dmc_cookie_choice_v1";
   var lifetime = 180 * 24 * 60 * 60 * 1000;
   var choice = null;
+  // Only the live site reports to GA4: preview deployments, local test servers and translation
+  // proxies stay out of the data.
+  var LIVE_HOST = /^(?:www\.)?dmcturkeypartner\.com$/;
+  // Event parameters named like campaign fields overwrite the session's traffic source in GA4
+  // (form events used to send source/campaign, which showed up as "Unassigned" traffic). They are
+  // renamed before sending; landing UTMs are already read by GA4 from the page URL.
+  var RESERVED = { source: "form_source", medium: "form_medium", campaign: "form_campaign", term: "form_term", content: "form_content" };
+  function safeParams(params) {
+    var out = {};
+    Object.keys(params).forEach(function (name) {
+      var target = RESERVED[name] ||
+        (/^utm_/.test(name) ? "lead_" + name : /^campaign_/.test(name) ? "promo_" + name.slice(9) : name);
+      out[target] = params[name];
+    });
+    return out;
+  }
   var loaded = false;
   var banner;
   var returnFocus;
@@ -45,7 +61,7 @@
   }
 
   function startAnalytics() {
-    if (choice !== true || loaded || (!gaId && !gtmId)) { return; }
+    if (choice !== true || loaded || (!gaId && !gtmId) || !LIVE_HOST.test(location.hostname)) { return; }
     loaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
@@ -60,7 +76,9 @@
       window["ga-disable-" + gaId] = false;
       window.gtag("js", new Date());
       window.gtag("config", gaId, { allow_google_signals: false, allow_ad_personalization_signals: false,
-        page_location: safeUrl(location.href), page_referrer: safeUrl(document.referrer) });
+        page_location: safeUrl(location.href), page_referrer: safeUrl(document.referrer),
+        // Language of the page (en, de, pl, tr, cs), for comparing the translated sections.
+        page_language: (document.documentElement.lang || "en").slice(0, 2) });
       tag.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(gaId);
     }
     document.head.appendChild(tag);
@@ -92,7 +110,7 @@
     hasChoice: function () { return choice !== null; },
     trackEvent: function (name, params) {
       if (choice !== true) { return; }
-      var clean = Object.assign({}, params || {});
+      var clean = safeParams(params || {});
       ["page_location", "page_referrer", "landing_page", "submission_page"].forEach(function (field) {
         if (clean[field]) { clean[field] = safeUrl(clean[field]); }
       });
