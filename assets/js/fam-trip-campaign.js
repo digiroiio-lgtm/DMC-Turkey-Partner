@@ -188,6 +188,7 @@
         submitting = false;
         markApplied();
         track("fam_lead_success");
+        track("generate_lead", { lead_type: "fam_trip" }); // the one key event for every lead form
         form.hidden = true;
         success.hidden = false;
         var heading = success.querySelector("h2");
