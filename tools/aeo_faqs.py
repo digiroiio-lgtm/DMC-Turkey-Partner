@@ -110,7 +110,11 @@ def event_faqs(text):
     if facts.get("Dates"):
         faqs.append(("When is %s?" % name, "%s runs %s." % (name, facts["Dates"].replace(" – ", " to "))))
     if facts.get("Venue"):
-        faqs.append(("Where is %s held?" % name, "At %s, %s." % (facts["Venue"], facts.get("City / Country", ""))))
+        venue, city = facts["Venue"], facts.get("City / Country", "")
+        parts = [p.strip() for p in city.split(",")]
+        if len(parts) > 1 and venue.lower().endswith(parts[0].lower()):  # "ExCeL London" + "London, UK"
+            city = ", ".join(parts[1:])
+        faqs.append(("Where is %s held?" % name, "At %s, %s." % (venue, city)))
     if overview:
         first = re.split(r"(?<=[.!?])\s", plain(overview.group(1)))[0]
         faqs.append(("What is %s?" % name, first))

@@ -75,3 +75,19 @@ class OutcomeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NoRepeatedPlaceNames(unittest.TestCase):
+    """'Titanic Deluxe Golf Belek, Belek, Antalya' and 'Turkey, Turkey' read as typos."""
+
+    def test_project_and_event_pages_do_not_repeat_a_place(self):
+        import glob
+        import os
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        pattern = re.compile(r"\b(Belek|Antalya|Korkuteli|Turkey|London|Lara|Bodrum|Istanbul), \1\b")
+        for f in glob.glob(os.path.join(root, "selected-works", "*", "index.html")) + \
+                glob.glob(os.path.join(root, "events", "*", "index.html")):
+            with open(f, encoding="utf-8") as handle:
+                found = pattern.findall(handle.read())
+            with self.subTest(page=os.path.relpath(f, root)):
+                self.assertEqual(found, [])

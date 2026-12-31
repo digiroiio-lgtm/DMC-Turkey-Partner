@@ -81,13 +81,21 @@ def sentence(text):
     return re.split(r"(?<=[.!?])\s", text.strip())[0]
 
 
+def place(venue, dest):
+    """'Sueno Belek' + 'Belek, Antalya, Turkey' -> 'Sueno Belek, Antalya, Turkey' (district not repeated)."""
+    parts = [p.strip() for p in dest.split(",")]
+    if len(parts) > 1 and venue.lower().rstrip(". ").endswith(parts[0].lower()):
+        return "%s, %s" % (venue, ", ".join(parts[1:]))
+    return "%s, %s" % (venue, dest)
+
+
 def faqs_for(f):
     r, n, name = f["rows"], f["narrative"], f["name"].split(" — ")[0]
     out = []
     dest = r.get("Destination", "").replace("Turkey, Turkey", "Türkiye")
     venue = r.get("Venue", "")
     if venue and dest and venue.split(",")[0].strip().lower() != dest.split(",")[0].strip().lower():
-        out.append(("Where was %s held?" % name, "At %s, %s." % (venue, dest)))
+        out.append(("Where was %s held?" % name, "At %s." % place(venue, dest)))
     elif dest:
         out.append(("Where did %s take place?" % name, "In %s." % dest))
     when = r.get("_dates") or human_date(r.get("Year / Date", ""))
