@@ -41,12 +41,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-rapid-response-services/",
+      "destination": "/last-minute-event-services-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-rapid-response-services/:path*",
       "destination": "/last-minute-event-services-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-emergency-event-support",
+      "destination": "/last-minute-event-services-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-emergency-event-support/",
       "destination": "/last-minute-event-services-antalya/",
       "statusCode": 301
     },
@@ -61,12 +71,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/germany/",
+      "destination": "/events/imex-frankfurt/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/germany/:path*",
       "destination": "/events/imex-frankfurt/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-dates",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-dates/",
       "destination": "/destinations/antalya/",
       "statusCode": 301
     },
@@ -81,12 +101,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-antalya-program/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-antalya-program/:path*",
       "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-registration",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-registration/",
       "destination": "/destinations/antalya/",
       "statusCode": 301
     },
@@ -101,22 +131,37 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-antalya-expo-center/",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-antalya-expo-center/:path*",
       "destination": "/destinations/antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-accommodation",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-accommodation/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-accommodation/:path*",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-airport-transfer",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-airport-transfer/",
       "destination": "/antalya-airport-transfers-group-transport/",
       "statusCode": 301
     },
@@ -131,12 +176,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-private-transfers/",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-private-transfers/:path*",
       "destination": "/antalya-airport-transfers-group-transport/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-restaurants",
+      "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-antalya-restaurants/",
       "destination": "/destinations/antalya/",
       "statusCode": 301
     },
@@ -151,12 +206,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-exhibition-stands/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-exhibition-stands/:path*",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-booth-builder-antalya",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-booth-builder-antalya/",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
@@ -171,12 +236,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-pavilion-services/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-pavilion-services/:path*",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-furniture-rental",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-furniture-rental/",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
@@ -191,12 +266,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-coffee-machine-rental/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-coffee-machine-rental/:path*",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-branding-signage",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-branding-signage/",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
@@ -211,12 +296,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-printing-services/",
+      "destination": "/exhibition-stands-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-printing-services/:path*",
       "destination": "/exhibition-stands-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-av-equipment-rental",
+      "destination": "/antalya-event-production/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-av-equipment-rental/",
       "destination": "/antalya-event-production/",
       "statusCode": 301
     },
@@ -231,12 +326,22 @@
       "statusCode": 301
     },
     {
+      "source": "/cop31-hostess-staff/",
+      "destination": "/event-staff-antalya/",
+      "statusCode": 301
+    },
+    {
       "source": "/cop31-hostess-staff/:path*",
       "destination": "/event-staff-antalya/",
       "statusCode": 301
     },
     {
       "source": "/cop31-interpreters",
+      "destination": "/event-staff-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cop31-interpreters/",
       "destination": "/event-staff-antalya/",
       "statusCode": 301
     },
@@ -251,12 +356,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/imex-frankfurt-2026/",
+      "destination": "/events/imex-frankfurt/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/imex-frankfurt-2026/:path*",
       "destination": "/events/imex-frankfurt/",
       "statusCode": 301
     },
     {
       "source": "/events/imex-frankfurt-2027",
+      "destination": "/events/imex-frankfurt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/imex-frankfurt-2027/",
       "destination": "/events/imex-frankfurt/",
       "statusCode": 301
     },
@@ -271,12 +386,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/frankfurt/",
+      "destination": "/events/imex-frankfurt/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/frankfurt/:path*",
       "destination": "/events/imex-frankfurt/",
       "statusCode": 301
     },
     {
       "source": "/events/berlin",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/berlin/",
       "destination": "/events/itb-berlin/",
       "statusCode": 301
     },
@@ -291,12 +416,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/london/",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/london/:path*",
       "destination": "/events/wtm-london/",
       "statusCode": 301
     },
     {
       "source": "/events/2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -311,12 +446,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/2027/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/2027/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/mice",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/mice/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -331,12 +476,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/conferences/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/conferences/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/incentive-travel",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/incentive-travel/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -351,12 +506,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/business-travel/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/business-travel/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/aime-2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/aime-2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -371,12 +536,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/atm-dubai-2026/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/atm-dubai-2026/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/business-travel-show-europe-2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/business-travel-show-europe-2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -391,12 +566,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/international-confex-2026/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/international-confex-2026/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/itb-asia-2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-asia-2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -411,12 +596,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/imex-america-2026/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/imex-america-2026/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/money20-20-europe-2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/money20-20-europe-2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -431,12 +626,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/the-meetings-show-2026/",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/the-meetings-show-2026/:path*",
       "destination": "/events/",
       "statusCode": 301
     },
     {
       "source": "/events/web-summit-2026",
+      "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/web-summit-2026/",
       "destination": "/events/",
       "statusCode": 301
     },
@@ -451,12 +656,22 @@
       "statusCode": 301
     },
     {
+      "source": "/group-hotel-offers-turkey/trendy-lara/",
+      "destination": "/group-hotel-offers-turkey/lara/#trendy-lara",
+      "statusCode": 301
+    },
+    {
       "source": "/group-hotel-offers-turkey/trendy-lara/:path*",
       "destination": "/group-hotel-offers-turkey/lara/#trendy-lara",
       "statusCode": 301
     },
     {
       "source": "/group-hotel-offers-turkey/adalya-elit",
+      "destination": "/group-hotel-offers-turkey/lara/#adalya-elit",
+      "statusCode": 301
+    },
+    {
+      "source": "/group-hotel-offers-turkey/adalya-elit/",
       "destination": "/group-hotel-offers-turkey/lara/#adalya-elit",
       "statusCode": 301
     },
@@ -471,12 +686,22 @@
       "statusCode": 301
     },
     {
+      "source": "/group-hotel-offers-turkey/adam-eve-belek/",
+      "destination": "/group-hotel-offers-turkey/belek/#adam-eve-belek",
+      "statusCode": 301
+    },
+    {
       "source": "/group-hotel-offers-turkey/adam-eve-belek/:path*",
       "destination": "/group-hotel-offers-turkey/belek/#adam-eve-belek",
       "statusCode": 301
     },
     {
       "source": "/group-hotel-offers-turkey/titanic-deluxe-lara",
+      "destination": "/group-hotel-offers-turkey/lara/#titanic-deluxe-lara",
+      "statusCode": 301
+    },
+    {
+      "source": "/group-hotel-offers-turkey/titanic-deluxe-lara/",
       "destination": "/group-hotel-offers-turkey/lara/#titanic-deluxe-lara",
       "statusCode": 301
     },
@@ -491,12 +716,22 @@
       "statusCode": 301
     },
     {
+      "source": "/group-hotel-offers-turkey/ducale-lara/",
+      "destination": "/group-hotel-offers-turkey/lara/#ducale-lara",
+      "statusCode": 301
+    },
+    {
       "source": "/group-hotel-offers-turkey/ducale-lara/:path*",
       "destination": "/group-hotel-offers-turkey/lara/#ducale-lara",
       "statusCode": 301
     },
     {
       "source": "/group-hotel-offers-turkey/voyage-lara",
+      "destination": "/group-hotel-offers-turkey/lara/#voyage-lara",
+      "statusCode": 301
+    },
+    {
+      "source": "/group-hotel-offers-turkey/voyage-lara/",
       "destination": "/group-hotel-offers-turkey/lara/#voyage-lara",
       "statusCode": 301
     },
@@ -511,12 +746,22 @@
       "statusCode": 301
     },
     {
+      "source": "/group-hotel-offers-turkey/voyage-belek/",
+      "destination": "/group-hotel-offers-turkey/belek/#voyage-belek",
+      "statusCode": 301
+    },
+    {
       "source": "/group-hotel-offers-turkey/voyage-belek/:path*",
       "destination": "/group-hotel-offers-turkey/belek/#voyage-belek",
       "statusCode": 301
     },
     {
       "source": "/group-hotel-offers-turkey/mardan-palace",
+      "destination": "/group-hotel-offers-turkey/lara/#mardan-palace",
+      "statusCode": 301
+    },
+    {
+      "source": "/group-hotel-offers-turkey/mardan-palace/",
       "destination": "/group-hotel-offers-turkey/lara/#mardan-palace",
       "statusCode": 301
     },
@@ -531,12 +776,22 @@
       "statusCode": 301
     },
     {
+      "source": "/group-hotel-offers-turkey/titanic-deluxe-belek/",
+      "destination": "/group-hotel-offers-turkey/belek/#titanic-deluxe-belek",
+      "statusCode": 301
+    },
+    {
       "source": "/group-hotel-offers-turkey/titanic-deluxe-belek/:path*",
       "destination": "/group-hotel-offers-turkey/belek/#titanic-deluxe-belek",
       "statusCode": 301
     },
     {
       "source": "/event-costs/antalya/60-person-corporate-event",
+      "destination": "/event-costs/antalya/#60-person-corporate-event",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-costs/antalya/60-person-corporate-event/",
       "destination": "/event-costs/antalya/#60-person-corporate-event",
       "statusCode": 301
     },
@@ -551,12 +806,22 @@
       "statusCode": 301
     },
     {
+      "source": "/event-costs/antalya/100-person-incentive-trip/",
+      "destination": "/event-costs/antalya/#100-person-incentive-trip",
+      "statusCode": 301
+    },
+    {
       "source": "/event-costs/antalya/100-person-incentive-trip/:path*",
       "destination": "/event-costs/antalya/#100-person-incentive-trip",
       "statusCode": 301
     },
     {
       "source": "/event-costs/antalya/200-person-conference",
+      "destination": "/event-costs/antalya/#200-person-conference",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-costs/antalya/200-person-conference/",
       "destination": "/event-costs/antalya/#200-person-conference",
       "statusCode": 301
     },
@@ -571,12 +836,22 @@
       "statusCode": 301
     },
     {
+      "source": "/event-costs/belek/100-person-corporate-retreat/",
+      "destination": "/event-costs/belek/#100-person-corporate-retreat",
+      "statusCode": 301
+    },
+    {
       "source": "/event-costs/belek/100-person-corporate-retreat/:path*",
       "destination": "/event-costs/belek/#100-person-corporate-retreat",
       "statusCode": 301
     },
     {
       "source": "/event-costs/istanbul/100-person-corporate-event",
+      "destination": "/event-costs/istanbul/#100-person-corporate-event",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-costs/istanbul/100-person-corporate-event/",
       "destination": "/event-costs/istanbul/#100-person-corporate-event",
       "statusCode": 301
     },
@@ -591,12 +866,22 @@
       "statusCode": 301
     },
     {
+      "source": "/event-costs/corporate-events/",
+      "destination": "/event-costs/#corporate-events",
+      "statusCode": 301
+    },
+    {
       "source": "/event-costs/corporate-events/:path*",
       "destination": "/event-costs/#corporate-events",
       "statusCode": 301
     },
     {
       "source": "/event-costs/incentive-travel",
+      "destination": "/event-costs/#incentive-travel",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-costs/incentive-travel/",
       "destination": "/event-costs/#incentive-travel",
       "statusCode": 301
     },
@@ -611,12 +896,22 @@
       "statusCode": 301
     },
     {
+      "source": "/event-costs/conferences/",
+      "destination": "/event-costs/#conferences",
+      "statusCode": 301
+    },
+    {
       "source": "/event-costs/conferences/:path*",
       "destination": "/event-costs/#conferences",
       "statusCode": 301
     },
     {
       "source": "/selected-works/swarovski-b2b-incentive-trip",
+      "destination": "/selected-works/swarovski-meeting-akra-antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/selected-works/swarovski-b2b-incentive-trip/",
       "destination": "/selected-works/swarovski-meeting-akra-antalya/",
       "statusCode": 301
     },
@@ -631,12 +926,22 @@
       "permanent": true
     },
     {
+      "source": "/cop31-event-production/",
+      "destination": "/antalya-event-production/",
+      "permanent": true
+    },
+    {
       "source": "/cop31-event-production/:path*",
       "destination": "/antalya-event-production/",
       "permanent": true
     },
     {
       "source": "/cop31-exhibition-services",
+      "destination": "/exhibition-stands-antalya/",
+      "permanent": true
+    },
+    {
+      "source": "/cop31-exhibition-services/",
       "destination": "/exhibition-stands-antalya/",
       "permanent": true
     },
@@ -651,6 +956,11 @@
       "permanent": true
     },
     {
+      "source": "/cop31-event-staff/",
+      "destination": "/event-staff-antalya/",
+      "permanent": true
+    },
+    {
       "source": "/cop31-event-staff/:path*",
       "destination": "/event-staff-antalya/",
       "permanent": true
@@ -661,12 +971,22 @@
       "permanent": true
     },
     {
+      "source": "/cop31-antalya-transport/",
+      "destination": "/antalya-airport-transfers-group-transport/",
+      "permanent": true
+    },
+    {
       "source": "/cop31-antalya-transport/:path*",
       "destination": "/antalya-airport-transfers-group-transport/",
       "permanent": true
     },
     {
       "source": "/cop31-last-minute-services",
+      "destination": "/last-minute-event-services-antalya/",
+      "permanent": true
+    },
+    {
+      "source": "/cop31-last-minute-services/",
       "destination": "/last-minute-event-services-antalya/",
       "permanent": true
     },
@@ -707,17 +1027,17 @@
     },
     {
       "source": "/cop31-news/cop31-antalya-hotels-accommodation-update",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-news/cop31-antalya-hotels-accommodation-update/",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-news/cop31-antalya-hotels-accommodation-update/:path*",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
@@ -782,17 +1102,17 @@
     },
     {
       "source": "/cop31-antalya-hotels",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-hotels/",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
       "source": "/cop31-antalya-hotels/:path*",
-      "destination": "/group-hotel-offers-turkey/",
+      "destination": "/services/hotel-sourcing/",
       "statusCode": 301
     },
     {
@@ -866,12 +1186,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/itb-berlin-2026/",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/itb-berlin-2026/:path*",
       "destination": "/events/itb-berlin/",
       "statusCode": 301
     },
     {
       "source": "/events/itb-berlin-2027",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-berlin-2027/",
       "destination": "/events/itb-berlin/",
       "statusCode": 301
     },
@@ -886,12 +1216,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/wtm-london-2026/",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/wtm-london-2026/:path*",
       "destination": "/events/wtm-london/",
       "statusCode": 301
     },
     {
       "source": "/events/wtm-london-2027",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wtm-london-2027/",
       "destination": "/events/wtm-london/",
       "statusCode": 301
     },
@@ -906,12 +1246,22 @@
       "statusCode": 301
     },
     {
+      "source": "/events/ibtm-world-2026/",
+      "destination": "/events/ibtm-world/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/ibtm-world-2026/:path*",
       "destination": "/events/ibtm-world/",
       "statusCode": 301
     },
     {
       "source": "/events/ibtm-world-2027",
+      "destination": "/events/ibtm-world/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ibtm-world-2027/",
       "destination": "/events/ibtm-world/",
       "statusCode": 301
     },
