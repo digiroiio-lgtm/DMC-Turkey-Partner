@@ -47,7 +47,8 @@ class HotelOfferTests(unittest.TestCase):
             self.assertEqual(page.count("<h1"), 1, sub)
             self.assertIn('<link rel="canonical" href="%s%s%s">' % (SITE, data.HUB, sub), page)
             self.assertIn('content="hotel-offer"', page)
-            self.assertIn('name="robots" content="index, follow"', page)
+            robots = "index, follow" if data.PUBLISHED else "noindex, follow"  # hidden while no windows are current
+            self.assertIn('name="robots" content="%s"' % robots, page)
 
     def test_no_prices_or_percentages_are_published(self):
         for sub in SLUGS:
@@ -90,20 +91,26 @@ class HotelOfferTests(unittest.TestCase):
             self.assertIn(htmllib.escape(w["label"]), page.replace("&#x27;", "'"))
         self.assertEqual(len(re.findall(r'<td><span class="offer-badge[^>]*>', page)) >= 13, True)
 
-    def test_every_page_is_in_the_offers_sitemap(self):
+    def test_offers_sitemap_follows_the_publish_flag(self):
         sitemap = (ROOT / "sitemap-offers.xml").read_text(encoding="utf-8")
         for sub in SLUGS:
-            self.assertIn("<loc>%s%s%s</loc>" % (SITE, data.HUB, sub), sitemap)
+            loc = "<loc>%s%s%s</loc>" % (SITE, data.HUB, sub)
+            (self.assertIn if data.PUBLISHED else self.assertNotIn)(loc, sitemap)
         self.assertIn("sitemap-offers.xml", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
         self.assertIn("sitemap-offers.xml", (ROOT / "robots.txt").read_text(encoding="utf-8"))
         self.assertIn("/sitemap-offers.xml", (ROOT / "_headers").read_text(encoding="utf-8"))
 
-    def test_hub_is_linked_from_footer_home_and_llms(self):
+    def test_hub_links_follow_the_publish_flag(self):
+        """Linked from the footer, home and llms.txt while published; linked from nowhere while hidden."""
         for rel in ("index.html", "services/hotel-sourcing/index.html", "destinations/antalya/index.html"):
             page = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn('href="%s"' % data.HUB, page, rel)
-            self.assertEqual(page.count("<!-- hotel-offers:begin -->"), 1, rel)
-        self.assertIn("%s%s" % (SITE, data.HUB), (ROOT / "llms.txt").read_text(encoding="utf-8"))
+            if data.PUBLISHED:
+                self.assertIn('href="%s"' % data.HUB, page, rel)
+                self.assertEqual(page.count("<!-- hotel-offers:begin -->"), 1, rel)
+            else:
+                self.assertNotIn("/group-hotel-offers-turkey/", page, rel)
+        llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
+        (self.assertIn if data.PUBLISHED else self.assertNotIn)("%s%s" % (SITE, data.HUB), llms)
 
     def test_closed_windows_leave_offer_schema(self):
         ws = data.windows(__import__("datetime").date(2026, 11, 2))

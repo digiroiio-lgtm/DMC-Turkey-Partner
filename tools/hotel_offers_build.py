@@ -410,7 +410,11 @@ def main():
     write_page("group-hotel-offers-turkey/index.html", render_hub(ws, today))
     for key in data.AREAS:
         write_page("group-hotel-offers-turkey/%s/index.html" % data.AREAS[key]["slug"], render_area(key, ws, today))
-    link_blocks(ws)
+    if data.PUBLISHED:
+        link_blocks(ws)
+    else:
+        import hotel_offers_visibility
+        hotel_offers_visibility.main()
     print("today=%s open/upcoming=%d closed=%d" % (today, len(live(ws)), len(ws) - len(live(ws))))
 
 

@@ -15,6 +15,10 @@ Rules
 import datetime as dt
 
 HUB = "/group-hotel-offers-turkey/"
+# False while no current offer windows exist (the Oct–Dec 2026 windows ended): the pages stay online for
+# visitors who still have the link but carry noindex, drop out of the sitemap, and no other page links to
+# them (tools/hotel_offers_visibility.py, site_footer.py, related_guides.py). Set True with new windows.
+PUBLISHED = False
 SEASON_LABEL = "Oct – Dec 2026"
 UPDATED_ISO = "2026-10-25"
 UPDATED_LABEL = "October 2026"
