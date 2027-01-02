@@ -17,6 +17,10 @@ Usage: python3 tools/related_guides.py
 
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import hotel_offers_data  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BEGIN, END = "<!-- related-guides:begin -->", "<!-- related-guides:end -->"
@@ -84,7 +88,8 @@ TARGETS = {
 
 
 def block(rel):
-    links = "".join('<a href="%s">%s</a>' % G[k] for k in TARGETS[rel] if G[k][0] != "/" + rel + "/")
+    keys = [k for k in TARGETS[rel] if hotel_offers_data.PUBLISHED or not k.startswith("hotels")]
+    links = "".join('<a href="%s">%s</a>' % G[k] for k in keys if G[k][0] != "/" + rel + "/")
     return ('    %s\n    <section class="page-section related-guides">\n      <h2>Related Planning Guides</h2>\n'
             '      <div class="cluster-links">%s</div>\n    </section>\n    %s\n') % (BEGIN, links, END)
 

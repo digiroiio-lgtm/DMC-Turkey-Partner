@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 
 import site_config as cfg
+import hotel_offers_data
 
 ROOT = Path(__file__).resolve().parent.parent
 FOOTER = re.compile(r'<footer class="site-footer">.*?</footer>', re.S)
@@ -36,7 +37,7 @@ COLUMNS = (
         ("/event-costs/", "Event Cost Guide"),
         ("/guides/corporate-retreats-team-building-turkey/", "Corporate Retreats"),
         ("/off-season-events-turkey/", "Off-Season Events"),
-        ("/group-hotel-offers-turkey/", "Group Hotel Offers"),
+        ("/group-hotel-offers-turkey/", "Group Hotel Offers") if hotel_offers_data.PUBLISHED else None,
         ("/events/", "MICE Events Calendar"),
         ("/why-turkey/", "Why Turkey"),
     )),
@@ -64,7 +65,7 @@ def render():
     for title, links in COLUMNS:
         items = "\n".join(
             f'            <li><a href="{escape(href)}">{escape(label)}</a></li>'
-            for href, label in links
+            for href, label in filter(None, links)
         )
         columns.append(
             '        <div class="site-footer__col">\n'
