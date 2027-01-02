@@ -23,6 +23,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://dmcturkeypartner.com"
 TODAY = ("2026-11-10", "10 November 2026")
 HUB_TODAY = ("2026-11-30", "30 November 2026")
+# Event pages moved to the 2027 edition (tools/events_2027_migrate.py) were reviewed later.
+PAGE_TODAY = {"events/itb-berlin": ("2027-01-02", "2 January 2027"), "events/wtm-london": ("2027-01-02", "2 January 2027"),
+              "events/ibtm-world": ("2027-01-02", "2 January 2027")}
 BEGIN, END = "<!-- aeo-faq:begin -->", "<!-- aeo-faq:end -->"
 LD_BEGIN, LD_END = "<!-- aeo-faq-schema:begin -->", "<!-- aeo-faq-schema:end -->"
 
@@ -81,7 +84,7 @@ COSTS = {
     ],
 }
 
-EVENTS = ["events/wtm-london-2026", "events/ibtm-world-2026", "events/itb-berlin-2026", "events/imex-frankfurt"]
+EVENTS = ["events/wtm-london", "events/ibtm-world", "events/itb-berlin", "events/imex-frankfurt"]
 
 
 def read(rel):
@@ -108,7 +111,10 @@ def event_faqs(text):
     facts = dict((plain(k), plain(v)) for k, v in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", text, re.S))
     faqs = []
     if facts.get("Dates"):
-        faqs.append(("When is %s?" % name, "%s runs %s." % (name, facts["Dates"].replace(" – ", " to "))))
+        if re.search(r"\d", facts["Dates"]):
+            faqs.append(("When is %s?" % name, "%s runs %s." % (name, facts["Dates"].replace(" – ", " to "))))
+        else:  # e.g. "Dates not yet announced by the organiser"
+            faqs.append(("When is %s?" % name, "The organiser has not yet announced the dates of %s." % name))
     if facts.get("Venue"):
         venue, city = facts["Venue"], facts.get("City / Country", "")
         parts = [p.strip() for p in city.split(",")]
@@ -175,8 +181,9 @@ def apply(rel, faqs):
         end = "<!-- %s:end -->" % name
         if text[:at].rstrip().endswith(end):
             at = text.rfind("\n", 0, text.rindex("<!-- %s:begin -->" % name, 0, at)) + 1
-    text = text[:at] + faq_html(faqs, heading_text) + text[at:]
-    text = text.replace("</head>", faq_schema(rel, faqs) + "</head>", 1)
+    day = PAGE_TODAY.get(rel, TODAY)
+    text = text[:at] + faq_html(faqs, heading_text).replace(TODAY[0], day[0]).replace(TODAY[1], day[1]) + text[at:]
+    text = text.replace("</head>", faq_schema(rel, faqs).replace('"dateModified": "%s"' % TODAY[0], '"dateModified": "%s"' % day[0]) + "</head>", 1)
     write(rel, text)
 
 

@@ -12,16 +12,16 @@ UPDATED_ISO, UPDATED_LABEL = "2026-12-07", "7 December 2026"
 # Checked on the organiser's site (url) on 7 December 2026. None = not yet announced there.
 SHOWS_2027 = [
     dict(name="ITB Berlin 2027", start="2027-03-16", end="2027-03-18", label="16 – 18 March 2027",
-         city="Berlin, Germany", venue="Berlin Exhibition Grounds (Messe Berlin)", page="/events/itb-berlin-2026/",
+         city="Berlin, Germany", venue="Berlin Exhibition Grounds (Messe Berlin)", page="/events/itb-berlin/",
          source="https://www.itb.com/en/", category="conferences", city_key="Berlin"),
     dict(name="IMEX Frankfurt 2027", start="2027-05-11", end="2027-05-13", label="11 – 13 May 2027",
          city="Frankfurt, Germany", venue="Messe Frankfurt", page="/events/imex-frankfurt/",
          source="https://www.imex-frankfurt.com/", category="mice", city_key="Frankfurt"),
     dict(name="World Travel Market (WTM) London 2027", start="2027-11-02", end="2027-11-04", label="2 – 4 November 2027",
-         city="London, United Kingdom", venue="ExCeL London", page="/events/wtm-london-2026/",
+         city="London, United Kingdom", venue="ExCeL London", page="/events/wtm-london/",
          source="https://www.wtm.com/london/en-gb/visit.html", category="business-travel", city_key="London"),
     dict(name="IBTM World 2027", start=None, end=None, label="Dates not yet announced by the organiser",
-         city="Barcelona, Spain", venue="Fira Barcelona Gran Via", page="/events/ibtm-world-2026/",
+         city="Barcelona, Spain", venue="Fira Barcelona Gran Via", page="/events/ibtm-world/",
          source="https://www.ibtmworld.com/", category="mice", city_key="Barcelona"),
 ]
 

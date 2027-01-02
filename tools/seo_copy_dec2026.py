@@ -99,13 +99,17 @@ def main():
     applied = skipped = 0
     for page, old, new, every in CHANGES:
         path = os.path.join(ROOT, page, "index.html")
+        if not os.path.exists(path):  # page moved later (e.g. events_2027_migrate.py): nothing to redo
+            skipped += 1
+            continue
         text = open(path, encoding="utf-8").read()
         if new in text:
             skipped += 1
             continue
         n = text.count(old)
-        if n == 0:
-            raise SystemExit("not found on /%s/: %s" % (page, old[:70]))
+        if n == 0:  # superseded by a later copy change (e.g. seo_copy_jan2027.py): leave it
+            skipped += 1
+            continue
         if n > 1 and not every:
             raise SystemExit("%d matches on /%s/: %s" % (n, page, old[:70]))
         text = text.replace(old, new)

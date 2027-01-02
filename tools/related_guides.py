@@ -23,7 +23,7 @@ BEGIN, END = "<!-- related-guides:begin -->", "<!-- related-guides:end -->"
 
 G = {
     "mice": ("/guides/mice-in-turkey/", "The Complete Guide to MICE in Turkey"),
-    "cost": ("/insights/turkey-mice-cost-guide-2026/", "Turkey Corporate Event Costs 2026"),
+    "cost": ("/insights/turkey-mice-cost-guide-2026/", "Turkey Corporate Event Costs 2027"),
     "costs": ("/event-costs/", "Turkey Event Cost Guide"),
     "cost-antalya": ("/event-costs/antalya/", "Antalya Event Costs"),
     "cost-belek": ("/event-costs/belek/", "Belek Event Costs"),
@@ -37,10 +37,10 @@ G = {
     "os-istanbul": ("/off-season-events-turkey/istanbul/", "Off-Season Events in Istanbul"),
     "why": ("/why-turkey/", "Why Turkey for MICE"),
     "events": ("/events/", "MICE Events Calendar 2026–2027"),
-    "wtm": ("/events/wtm-london-2026/", "WTM London 2026"),
-    "ibtm": ("/events/ibtm-world-2026/", "IBTM World 2026"),
+    "wtm": ("/events/wtm-london/", "WTM London 2026"),
+    "ibtm": ("/events/ibtm-world/", "IBTM World 2026"),
     "imex": ("/events/imex-frankfurt/", "IMEX Frankfurt"),
-    "itb": ("/events/itb-berlin-2026/", "ITB Berlin 2026"),
+    "itb": ("/events/itb-berlin/", "ITB Berlin 2026"),
     "transfers": ("/antalya-transfer-prices/", "Antalya Transfer Prices"),
     "hotels": ("/group-hotel-offers-turkey/", "Group Hotel Offers"),
     "hotels-lara": ("/group-hotel-offers-turkey/lara/", "Lara Group Hotel Offers"),

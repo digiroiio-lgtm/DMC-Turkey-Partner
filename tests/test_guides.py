@@ -75,7 +75,25 @@ class Calendar2027Tests(unittest.TestCase):
             self.assertIn(show["source"], hub)
         unannounced = [s for s in data.SHOWS_2027 if not s["start"]]
         for show in unannounced:
-            self.assertIn("2027 dates not yet announced by the organiser", read(show["page"].strip("/")))
+            page = read(show["page"].strip("/"))
+            # A page still on a concluded edition carries a "Next edition" note; a page already moved to the
+            # 2027 edition (tools/events_2027_migrate.py) says so in its facts and has no Event schema.
+            self.assertTrue("2027 dates not yet announced by the organiser" in page
+                            or ("Dates not yet announced by the organiser" in page and '"@type": "Event"' not in page))
+
+    def test_trade_show_pages_are_year_free_and_on_the_2027_edition(self):
+        import json
+        redirects = {r["source"]: r["destination"] for r in json.loads((ROOT / "vercel.json").read_text())["redirects"]}
+        for old, new, name, dates in (("itb-berlin-2026", "itb-berlin", "ITB Berlin 2027", "16 March 2027"),
+                                      ("wtm-london-2026", "wtm-london", "London 2027", "2 November 2027"),
+                                      ("ibtm-world-2026", "ibtm-world", "IBTM World 2027", "not yet announced")):
+            with self.subTest(page=new):
+                html = read("events/" + new)
+                self.assertIn(name, re.search(r"<title>(.*?)</title>", html).group(1).replace("(WTM) ", ""))
+                self.assertIn(dates, html)
+                self.assertNotIn("Concluded", html)
+                self.assertEqual(redirects["/events/" + old], "/events/%s/" % new)
+                self.assertFalse((ROOT / "events" / old).exists())
 
 
 class GuideBrowserTests(unittest.TestCase):
