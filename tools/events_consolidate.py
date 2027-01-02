@@ -8,8 +8,8 @@ Melbourne, Money20/20, Web Summit...) plus three near-identical IMEX Frankfurt
 pages and year/category/city listing pages.
 
 Kept: /events/ (calendar hub), /events/imex-frankfurt/ (absorbs the 2026 and
-2027 editions), /events/wtm-london-2026/, /events/ibtm-world-2026/,
-/events/itb-berlin-2026/ — the major travel-trade shows where international
+2027 editions), /events/wtm-london/, /events/ibtm-world/,
+/events/itb-berlin/ (year-free since January 2027, see events_2027_migrate.py) — the major travel-trade shows where international
 MICE buyers source DMCs.
 
 Removed pages 301 to the closest kept page. Links to them are rewritten to that
@@ -27,14 +27,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://dmcturkeypartner.com"
 HUB = "/events/"
 
-KEPT = ["imex-frankfurt", "wtm-london-2026", "ibtm-world-2026", "itb-berlin-2026"]
+KEPT = ["imex-frankfurt", "wtm-london", "ibtm-world", "itb-berlin"]  # year-free since January 2027
 
 REMOVED = {
     "imex-frankfurt-2026": "/events/imex-frankfurt/",
     "imex-frankfurt-2027": "/events/imex-frankfurt/",
     "frankfurt": "/events/imex-frankfurt/",
-    "berlin": "/events/itb-berlin-2026/",
-    "london": "/events/wtm-london-2026/",
+    "berlin": "/events/itb-berlin/",
+    "london": "/events/wtm-london/",
     "2026": HUB,
     "2027": HUB,
     "mice": HUB,

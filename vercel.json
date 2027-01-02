@@ -277,22 +277,22 @@
     },
     {
       "source": "/events/berlin",
-      "destination": "/events/itb-berlin-2026/",
+      "destination": "/events/itb-berlin/",
       "statusCode": 301
     },
     {
       "source": "/events/berlin/:path*",
-      "destination": "/events/itb-berlin-2026/",
+      "destination": "/events/itb-berlin/",
       "statusCode": 301
     },
     {
       "source": "/events/london",
-      "destination": "/events/wtm-london-2026/",
+      "destination": "/events/wtm-london/",
       "statusCode": 301
     },
     {
       "source": "/events/london/:path*",
-      "destination": "/events/wtm-london-2026/",
+      "destination": "/events/wtm-london/",
       "statusCode": 301
     },
     {
@@ -858,6 +858,66 @@
     {
       "source": "/cop31-antalya/:path*",
       "destination": "/destinations/antalya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-berlin-2026",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-berlin-2026/:path*",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-berlin-2027",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/itb-berlin-2027/:path*",
+      "destination": "/events/itb-berlin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wtm-london-2026",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wtm-london-2026/:path*",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wtm-london-2027",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wtm-london-2027/:path*",
+      "destination": "/events/wtm-london/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ibtm-world-2026",
+      "destination": "/events/ibtm-world/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ibtm-world-2026/:path*",
+      "destination": "/events/ibtm-world/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ibtm-world-2027",
+      "destination": "/events/ibtm-world/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/ibtm-world-2027/:path*",
+      "destination": "/events/ibtm-world/",
       "statusCode": 301
     }
   ],

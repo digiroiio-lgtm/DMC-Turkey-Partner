@@ -6,8 +6,8 @@ organiser's own site. A show whose organiser has not announced 2027 dates
 is listed as "Dates not yet announced by the organiser" — never estimated.
 
   * /events/: a 2027 card per show (data-year="2027") and a 2027 year option.
-  * /events/itb-berlin-2026/, /events/wtm-london-2026/, /events/ibtm-world-2026/:
-    a "Next edition" line under the event facts, linking the organiser's site.
+  * An event page that still shows a concluded edition gets a "Next edition" line under the
+    event facts; pages already moved to the 2027 edition (events_2027_migrate.py) get none.
 
 Marker-delimited and idempotent. Usage: python3 tools/events_next_edition.py
 """
@@ -70,6 +70,13 @@ def pages():
         path = os.path.join(ROOT, show["page"].strip("/"), "index.html")
         original = open(path, encoding="utf-8").read()
         text = strip(original, NB, NE)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        if h1 and show["name"].split(" (")[0].replace("(WTM) ", "") in h1.group(1).replace("(WTM) ", ""):
+            # The page already is the 2027 edition (tools/events_2027_migrate.py): no "next edition" line.
+            if text != original:
+                open(path, "w", encoding="utf-8").write(text)
+                changed += 1
+            continue
         line = ("Next edition: <strong>%s</strong>, %s." % (show["label"], show["venue"]) if show["start"]
                 else "Next edition: 2027 dates not yet announced by the organiser.")
         note = ('      %s\n      <p class="reviewed-note">%s Source: <a href="%s" target="_blank" rel="noopener">organiser\'s '
